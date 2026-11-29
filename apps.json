@@ -281,7 +281,7 @@
       "homepage": "https://agentlytics.io",
       "language": "JavaScript",
       "stars": 597,
-      "forks": 89,
+      "forks": 87,
       "installCommand": "npx agentlytics",
       "requirements": "Node.js 20.19+ or 22.12+, macOS",
       "features": [
@@ -669,8 +669,8 @@
       "_store": "Mustafa Ergisi",
       "_storeUrl": "",
       "developer": "Mustafa Ergisi",
-      "stars": 4085,
-      "forks": 651,
+      "stars": 4090,
+      "forks": 650,
       "_generatedIcon": "https://raw.githubusercontent.com/f/wvw.dev/master/assets/icons/awesome-openclaw-agents.jpg"
     },
     {
@@ -1094,7 +1094,7 @@
       "homepage": null,
       "language": "JavaScript",
       "stars": 67,
-      "forks": 5,
+      "forks": 4,
       "installCommand": "npx check-ai",
       "requirements": "Node.js 18+",
       "features": [
@@ -1530,8 +1530,8 @@
       "_store": "Mustafa Ergisi",
       "_storeUrl": "",
       "developer": "Mustafa Ergisi",
-      "stars": 4085,
-      "forks": 651,
+      "stars": 4090,
+      "forks": 650,
       "_generatedIcon": "https://raw.githubusercontent.com/f/wvw.dev/master/assets/icons/crewclaw.jpg"
     },
     {
@@ -2077,7 +2077,7 @@
       "homepage": null,
       "language": "Swift",
       "stars": 172,
-      "forks": 7,
+      "forks": 6,
       "downloadUrl": null,
       "requirements": "macOS 14.0 or later",
       "features": [
@@ -16706,8 +16706,8 @@
       "github": "https://github.com/f/prompts.chat",
       "homepage": "https://prompts.chat",
       "language": "TypeScript",
-      "stars": 178764,
-      "forks": 22772,
+      "stars": 178791,
+      "forks": 22774,
       "requirements": "Any modern browser",
       "features": [
         "151K+ GitHub stars",
@@ -16750,8 +16750,8 @@
       "homepage": "https://prompts.chat/book",
       "buyUrl": "https://donate.stripe.com/aFa8wO4NF2S96jDfn4dMI09",
       "language": "TypeScript",
-      "stars": 178764,
-      "forks": 22772,
+      "stars": 178791,
+      "forks": 22774,
       "requirements": "Any modern browser",
       "features": [
         "25 interactive chapters",
@@ -18322,7 +18322,7 @@
       "github": "https://github.com/f/textream",
       "homepage": "https://textream.fka.dev",
       "language": "Swift",
-      "stars": 4434,
+      "stars": 4436,
       "forks": 320,
       "brew": "brew install f/textream/textream",
       "downloadUrl": "https://github.com/f/textream/releases/latest",
