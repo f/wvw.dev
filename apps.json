@@ -16497,8 +16497,8 @@
       "github": "https://github.com/f/prompts.chat",
       "homepage": "https://prompts.chat",
       "language": "TypeScript",
-      "stars": 179322,
-      "forks": 22797,
+      "stars": 179320,
+      "forks": 22798,
       "requirements": "Any modern browser",
       "features": [
         "151K+ GitHub stars",
@@ -16541,8 +16541,8 @@
       "homepage": "https://prompts.chat/book",
       "buyUrl": "https://donate.stripe.com/aFa8wO4NF2S96jDfn4dMI09",
       "language": "TypeScript",
-      "stars": 179322,
-      "forks": 22797,
+      "stars": 179320,
+      "forks": 22798,
       "requirements": "Any modern browser",
       "features": [
         "25 interactive chapters",
@@ -17841,49 +17841,6 @@
       "developer": "Philip Brocoum"
     },
     {
-      "id": "superportless",
-      "name": "superportless",
-      "subtitle": "Keep the exact same localhost origin while switching worktrees per tab.",
-      "description": "A local dev router that lets each browser tab connect to a different server without changing host or port.",
-      "longDescription": "vercel/portless is a clever idea, but subdomains change the origin and often force updates to CORS settings, OAuth redirect URLs, and environment configs. superportless takes a different approach: each browser tab can connect to a different local server while keeping the exact same host and port, such as localhost:3000. That means no subdomains, no origin change, and no application config changes. Just open multiple tabs and test multiple worktrees in parallel.",
-      "icon": "https://software-lab.shibukazu.com/products/superportless/icon.png",
-      "iconEmoji": "🧭",
-      "iconStyle": {
-        "objectFit": "contain",
-        "bgColor": "#E5E7EB",
-        "padding": "16%"
-      },
-      "category": [
-        "cli",
-        "developer-tools",
-        "utilities"
-      ],
-      "platform": "CLI",
-      "price": "Free",
-      "github": "https://github.com/shibukazu/superportless",
-      "homepage": "https://software-lab.shibukazu.com/products/superportless/",
-      "language": "Go",
-      "brew": "brew install shibukazu/tap/superportless --HEAD",
-      "requirements": "macOS or Linux. Source builds require Go 1.21+ and a C compiler.",
-      "features": [
-        "Each browser tab can route to a different local server while keeping the same localhost host and port",
-        "Avoids subdomains and origin changes that would otherwise affect CORS, OAuth redirects, and environment settings",
-        "Lets you test multiple worktrees in parallel without teaching the application about the routing tool",
-        "Includes Next.js-specific support for HMR and /api/* routing during development"
-      ],
-      "screenshots": [
-        "https://software-lab.shibukazu.com/products/superportless/wvw-preview.svg"
-      ],
-      "_source": "https://software-lab.shibukazu.com/apps.json",
-      "_owner": "software-lab.shibukazu.com",
-      "_developer": "Kazuki Shibutani",
-      "_store": "Shibutani Software Lab",
-      "_storeUrl": "",
-      "developer": "Kazuki Shibutani",
-      "stars": 3,
-      "forks": 0
-    },
-    {
       "id": "swipe-slip",
       "name": "Swipe Slip",
       "subtitle": "Tunnel Runner Game",
@@ -18200,7 +18157,7 @@
       "downloadUrl": "https://apps.apple.com/app/id6748356813",
       "requirements": "iOS 16.4+, watchOS 9+, macOS 13+, Android 8.0+",
       "features": [
-        "Prayer times with 12 calculation methods",
+        "Prayer times with 23 calculation methods",
         "Qibla compass",
         "Holy Quran (translation, tafsir, word-by-word analysis)",
         "36,000+ hadith from 7 major collections",
