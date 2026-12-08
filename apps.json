@@ -565,8 +565,8 @@
       "_store": "TDD Works",
       "_storeUrl": "",
       "developer": "tddworks",
-      "stars": 406,
-      "forks": 36
+      "stars": 407,
+      "forks": 35
     },
     {
       "id": "aso-screenshot-generator",
@@ -16497,8 +16497,8 @@
       "github": "https://github.com/f/prompts.chat",
       "homepage": "https://prompts.chat",
       "language": "TypeScript",
-      "stars": 179433,
-      "forks": 22806,
+      "stars": 179448,
+      "forks": 22805,
       "requirements": "Any modern browser",
       "features": [
         "151K+ GitHub stars",
@@ -16541,8 +16541,8 @@
       "homepage": "https://prompts.chat/book",
       "buyUrl": "https://donate.stripe.com/aFa8wO4NF2S96jDfn4dMI09",
       "language": "TypeScript",
-      "stars": 179433,
-      "forks": 22806,
+      "stars": 179448,
+      "forks": 22805,
       "requirements": "Any modern browser",
       "features": [
         "25 interactive chapters",
