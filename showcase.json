@@ -1,6 +1,23 @@
 {
-  "generated_at": "2026-12-07T09:01:34Z",
+  "generated_at": "2026-12-14T09:01:42Z",
   "highlights": [
+    {
+      "id": "rolecraft",
+      "name": "RoleCraft",
+      "subtitle": "The package manager for AI agents",
+      "icon": "https://raw.githubusercontent.com/rolecraft-sh/rolecraft/main/assets/rolecraft_logo.png",
+      "iconStyle": {
+        "objectFit": "contain",
+        "bgColor": "#ffffff",
+        "padding": "10%"
+      },
+      "iconEmoji": "📦",
+      "screenshot": "https://raw.githubusercontent.com/rolecraft-sh/rolecraft/main/assets/rolecraft-demo.gif",
+      "category": "cli",
+      "platform": "Node.js",
+      "stars": 99,
+      "showcase_image": "https://raw.githubusercontent.com/f/wvw.dev/master/assets/showcase/rolecraft.jpg"
+    },
     {
       "id": "ha-bluetooth-audio-manager",
       "name": "Bluetooth Audio Manager",
@@ -11,141 +28,27 @@
       "screenshot": "https://github.com/user-attachments/assets/a1dd24b9-9f99-4049-80fc-918e3a5f8909",
       "category": "music",
       "platform": "Docker",
-      "stars": 88,
+      "stars": 89,
       "showcase_image": "https://raw.githubusercontent.com/f/wvw.dev/master/assets/showcase/ha-bluetooth-audio-manager.jpg"
-    },
-    {
-      "id": "wallnetic",
-      "name": "Wallnetic",
-      "subtitle": "Live Video Wallpapers for Mac",
-      "icon": "https://raw.githubusercontent.com/fatihkan/wallnetic/main/docs/assets/icon.png",
-      "iconStyle": {
-        "scale": 1.3,
-        "objectFit": "cover",
-        "borderRadius": "22%"
-      },
-      "iconEmoji": "🌊",
-      "screenshot": "https://raw.githubusercontent.com/fatihkan/wallnetic/main/docs/assets/1.png",
-      "category": "entertainment",
-      "platform": "macOS",
-      "stars": 82,
-      "showcase_image": "https://raw.githubusercontent.com/f/wvw.dev/master/assets/showcase/wallnetic.jpg"
     }
   ],
   "picks": [
     {
-      "id": "deeper",
-      "name": "Deeper",
-      "subtitle": "Messaging Analytics for Beeper",
-      "icon": "https://raw.githubusercontent.com/f/deeper/main/icon.svg",
-      "iconStyle": {
-        "scale": 1,
-        "objectFit": "contain",
-        "bgColor": "#1c1c1e"
-      },
-      "iconEmoji": null,
-      "screenshot": "https://raw.githubusercontent.com/f/deeper/main/docs/screenshot.png",
-      "category": "macos",
-      "platform": "macOS",
-      "stars": 81
-    },
-    {
-      "id": "dodoservice",
-      "name": "DodoService",
-      "subtitle": "Manage your Mac services from the menu bar",
-      "icon": "",
+      "id": "dodoshot",
+      "name": "DodoShot",
+      "subtitle": "A beautiful screenshot tool for macOS",
+      "icon": "https://raw.githubusercontent.com/DodoApps/dodoshot/main/icon.png",
       "iconStyle": {
         "scale": 1.3,
         "objectFit": "cover",
         "borderRadius": "22%"
       },
       "iconEmoji": null,
-      "screenshot": null,
+      "screenshot": "https://github.com/user-attachments/assets/a24b9914-0aab-4a03-993a-144069790290",
       "category": "macos",
       "platform": "macOS",
-      "stars": 7,
-      "showcase_image": "https://raw.githubusercontent.com/f/wvw.dev/master/assets/showcase/dodoservice.jpg"
-    },
-    {
-      "id": "vakit",
-      "name": "Vakit",
-      "subtitle": "Quran, Dhikr & Worship Tracker",
-      "icon": "https://vakit.hakancelik.dev/assets/app-icon-32.png",
-      "iconStyle": {
-        "scale": 1.0,
-        "objectFit": "cover",
-        "borderRadius": "22%",
-        "bgColor": "#2A9D8F"
-      },
-      "iconEmoji": "🕌",
-      "screenshot": null,
-      "category": "ios",
-      "platform": "iOS, Android",
-      "stars": 0,
-      "showcase_image": "https://raw.githubusercontent.com/f/wvw.dev/master/assets/showcase/vakit.jpg"
-    },
-    {
-      "id": "moodjot",
-      "name": "MoodJot",
-      "subtitle": "Mood Tracker Journal",
-      "icon": "https://buhane.ams3.cdn.digitaloceanspaces.com/vynix/icons/moodjot-512.png",
-      "iconStyle": null,
-      "iconEmoji": null,
-      "screenshot": null,
-      "category": "ios",
-      "platform": "iOS & Android",
-      "stars": 1,
-      "showcase_image": "https://raw.githubusercontent.com/f/wvw.dev/master/assets/showcase/moodjot.jpg"
-    },
-    {
-      "id": "swipe-slip",
-      "name": "Swipe Slip",
-      "subtitle": "Tunnel Runner Game",
-      "icon": "https://buhane.ams3.cdn.digitaloceanspaces.com/vynix/icons/swipeslip-512.png",
-      "iconStyle": null,
-      "iconEmoji": null,
-      "screenshot": null,
-      "category": "android",
-      "platform": "iOS & Android",
-      "stars": 1,
-      "showcase_image": "https://raw.githubusercontent.com/f/wvw.dev/master/assets/showcase/swipe-slip.jpg"
-    },
-    {
-      "id": "vynix",
-      "name": "Vynix",
-      "subtitle": "AI Studio",
-      "icon": "https://buhane.ams3.cdn.digitaloceanspaces.com/vynix/icons/vynix-512.png",
-      "iconStyle": null,
-      "iconEmoji": null,
-      "screenshot": null,
-      "category": "android",
-      "platform": "iOS & Android",
-      "stars": 1,
-      "showcase_image": "https://raw.githubusercontent.com/f/wvw.dev/master/assets/showcase/vynix.jpg"
-    },
-    {
-      "id": "findutils-auto-loan-calculator",
-      "name": "Auto Loan Calculator",
-      "subtitle": "Calculate monthly car payments, total interest, and view amortization schedules.",
-      "icon": "https://raw.githubusercontent.com/olgunozoktas/findutils-tools/main/images/wvw-icons/auto-loan-calculator.svg",
-      "iconStyle": null,
-      "iconEmoji": null,
-      "screenshot": null,
-      "category": "web",
-      "platform": "Web",
-      "stars": 2
-    },
-    {
-      "id": "findutils-bookmarks-html-to-csv",
-      "name": "Bookmarks HTML to CSV",
-      "subtitle": "Turn a Chrome, Firefox, Edge or Safari bookmarks.html export into a CSV with ...",
-      "icon": null,
-      "iconStyle": null,
-      "iconEmoji": "📦",
-      "screenshot": null,
-      "category": "web",
-      "platform": "Web",
-      "stars": 2
+      "stars": 43,
+      "showcase_image": "https://raw.githubusercontent.com/f/wvw.dev/master/assets/showcase/dodoshot.jpg"
     },
     {
       "id": "poke-gate",
@@ -159,101 +62,211 @@
       },
       "iconEmoji": null,
       "screenshot": null,
-      "category": "cli",
+      "category": "macos",
       "platform": "macOS / Node.js",
       "stars": 79,
       "showcase_image": "https://raw.githubusercontent.com/f/wvw.dev/master/assets/showcase/poke-gate.jpg"
     },
     {
-      "id": "asc-cli",
-      "name": "asc",
-      "subtitle": "App Store Connect from your terminal & AI agents",
-      "icon": "https://raw.githubusercontent.com/tddworks/asc-cli/main/homepage/static/icon-512.png",
+      "id": "pinkcloud-timer",
+      "name": "PinkCloud Timer",
+      "subtitle": "Track your sobriety with precision",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/23/01/e4/2301e472-66ee-e5da-9857-4cd6252e956a/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/512x512bb.jpg",
+      "iconStyle": null,
+      "iconEmoji": "☁️",
+      "screenshot": null,
+      "category": "ios",
+      "platform": "iOS",
+      "stars": 0,
+      "showcase_image": "https://raw.githubusercontent.com/f/wvw.dev/master/assets/showcase/pinkcloud-timer.jpg"
+    },
+    {
+      "id": "breathe-wisely",
+      "name": "Breathe Wisely",
+      "subtitle": "Guided breathing and meditation exercises",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/fd/1c/dd/fd1cddd8-acb4-1db3-8031-6d3bfafa7aee/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
+      "iconStyle": null,
+      "iconEmoji": "🌬️",
+      "screenshot": null,
+      "category": "ios",
+      "platform": "iOS",
+      "stars": 0,
+      "showcase_image": "https://raw.githubusercontent.com/f/wvw.dev/master/assets/showcase/breathe-wisely.jpg"
+    },
+    {
+      "id": "gridzle",
+      "name": "Gridzle",
+      "subtitle": "Counts-First Puzzle Strategy",
+      "icon": "https://buhane.ams3.cdn.digitaloceanspaces.com/vynix/icons/gridzle-512.png",
+      "iconStyle": null,
+      "iconEmoji": "🧩",
+      "screenshot": null,
+      "category": "android",
+      "platform": "iOS & Android",
+      "stars": 1,
+      "showcase_image": "https://raw.githubusercontent.com/f/wvw.dev/master/assets/showcase/gridzle.jpg"
+    },
+    {
+      "id": "moodjot",
+      "name": "MoodJot",
+      "subtitle": "Mood Tracker Journal",
+      "icon": "https://buhane.ams3.cdn.digitaloceanspaces.com/vynix/icons/moodjot-512.png",
+      "iconStyle": null,
+      "iconEmoji": null,
+      "screenshot": null,
+      "category": "android",
+      "platform": "iOS & Android",
+      "stars": 1,
+      "showcase_image": "https://raw.githubusercontent.com/f/wvw.dev/master/assets/showcase/moodjot.jpg"
+    },
+    {
+      "id": "findutils-pdf-delete-pages",
+      "name": "PDF Delete Pages",
+      "subtitle": "Remove unwanted pages from your PDF documents.",
+      "icon": "https://raw.githubusercontent.com/olgunozoktas/findutils-tools/main/images/wvw-icons/pdf-delete-pages.svg",
+      "iconStyle": null,
+      "iconEmoji": null,
+      "screenshot": null,
+      "category": "web",
+      "platform": "Web",
+      "stars": 3
+    },
+    {
+      "id": "findutils-pdf-rotate",
+      "name": "PDF Rotate",
+      "subtitle": "Rotate PDF pages by 90, 180, or 270 degrees online.",
+      "icon": "https://raw.githubusercontent.com/olgunozoktas/findutils-tools/main/images/wvw-icons/pdf-rotate.svg",
+      "iconStyle": null,
+      "iconEmoji": null,
+      "screenshot": null,
+      "category": "web",
+      "platform": "Web",
+      "stars": 3
+    },
+    {
+      "id": "rolecraft",
+      "name": "RoleCraft",
+      "subtitle": "The package manager for AI agents",
+      "icon": "https://raw.githubusercontent.com/rolecraft-sh/rolecraft/main/assets/rolecraft_logo.png",
+      "iconStyle": {
+        "objectFit": "contain",
+        "bgColor": "#ffffff",
+        "padding": "10%"
+      },
+      "iconEmoji": "📦",
+      "screenshot": "https://raw.githubusercontent.com/rolecraft-sh/rolecraft/main/assets/rolecraft-demo.gif",
+      "category": "cli",
+      "platform": "Node.js",
+      "stars": 99,
+      "showcase_image": "https://raw.githubusercontent.com/f/wvw.dev/master/assets/showcase/rolecraft.jpg"
+    },
+    {
+      "id": "outlook365-cli",
+      "name": "Outlook CLI",
+      "subtitle": "Outlook 365 from your terminal",
+      "icon": null,
+      "iconStyle": null,
+      "iconEmoji": "📬",
+      "screenshot": "https://raw.githubusercontent.com/yusufaltunbicak/outlook-cli/main/docs/screenshot.jpeg",
+      "category": "cli",
+      "platform": "Python",
+      "stars": 31,
+      "showcase_image": "https://raw.githubusercontent.com/f/wvw.dev/master/assets/showcase/outlook365-cli.jpg"
+    },
+    {
+      "id": "runhq",
+      "name": "RunHQ",
+      "subtitle": "Run every project's commands from one window",
+      "icon": "https://raw.githubusercontent.com/erdembas/runhq/main/docs/icon.png",
       "iconStyle": {
         "scale": 1.3,
         "objectFit": "cover",
         "borderRadius": "22%"
       },
-      "iconEmoji": null,
-      "screenshot": null,
-      "category": "cli",
+      "iconEmoji": "🛰️",
+      "screenshot": "https://raw.githubusercontent.com/erdembas/runhq/main/docs/dashboard.png",
+      "category": "developer-tools",
       "platform": "macOS",
-      "stars": 406,
-      "showcase_image": "https://raw.githubusercontent.com/f/wvw.dev/master/assets/showcase/asc-cli.jpg"
+      "stars": 23,
+      "showcase_image": "https://raw.githubusercontent.com/f/wvw.dev/master/assets/showcase/runhq.jpg"
     },
     {
-      "id": "findutils-jwt-generator",
-      "name": "JWT Token Generator",
-      "subtitle": "Generate JSON Web Tokens (JWT) with custom claims and expiration.",
-      "icon": "https://raw.githubusercontent.com/olgunozoktas/findutils-tools/main/images/wvw-icons/jwt-generator.svg",
+      "id": "agent-chess",
+      "name": "Agent Chess",
+      "subtitle": "Local chess matches for AI agents",
+      "icon": "https://raw.githubusercontent.com/shametim/agent-chess/main/logo.png",
       "iconStyle": null,
-      "iconEmoji": null,
-      "screenshot": null,
+      "iconEmoji": "♟️",
+      "screenshot": "https://raw.githubusercontent.com/shametim/agent-chess/main/docs/agent-chess-cli.png",
       "category": "developer-tools",
-      "platform": "Web",
-      "stars": 2
+      "platform": "Node.js",
+      "stars": 0,
+      "showcase_image": "https://raw.githubusercontent.com/f/wvw.dev/master/assets/showcase/agent-chess.jpg"
     },
     {
-      "id": "findutils-password-strength-checker",
-      "name": "Password Strength Checker",
-      "subtitle": "Check password strength with crack time estimates, entropy analysis and tips.",
-      "icon": "https://raw.githubusercontent.com/olgunozoktas/findutils-tools/main/images/wvw-icons/password-strength-checker.svg",
+      "id": "booking-calendar",
+      "name": "Booking Calendar",
+      "subtitle": "Self-hosted appointment scheduling with PWA support.",
+      "icon": "https://booking-calendar-docs.vercel.app/android-chrome-512x512.png",
       "iconStyle": null,
-      "iconEmoji": null,
-      "screenshot": null,
-      "category": "developer-tools",
+      "iconEmoji": "📅",
+      "screenshot": "https://raw.githubusercontent.com/sametcn99/booking-calendar/refs/heads/main/src/docs/public/screenshots/dashboard/dashboard_monthly.png",
+      "category": "productivity",
       "platform": "Web",
-      "stars": 2
+      "stars": 12,
+      "showcase_image": "https://raw.githubusercontent.com/f/wvw.dev/master/assets/showcase/booking-calendar.jpg"
     },
     {
-      "id": "vynix",
-      "name": "Vynix",
-      "subtitle": "AI Studio",
-      "icon": "https://buhane.ams3.cdn.digitaloceanspaces.com/vynix/icons/vynix-512.png",
+      "id": "deep-work-zone",
+      "name": "Deep Work Zone",
+      "subtitle": "Website blocker & Pomodoro timer",
+      "icon": null,
       "iconStyle": null,
-      "iconEmoji": null,
+      "iconEmoji": "🎯",
       "screenshot": null,
       "category": "productivity",
+      "platform": "Chrome Extension",
+      "stars": 0
+    },
+    {
+      "id": "findutils-relationship-calculator",
+      "name": "Relationship Duration Calculator",
+      "subtitle": "Calculate how long you've been together with your partner.",
+      "icon": "https://raw.githubusercontent.com/olgunozoktas/findutils-tools/main/images/wvw-icons/relationship-calculator.svg",
+      "iconStyle": null,
+      "iconEmoji": null,
+      "screenshot": null,
+      "category": "utilities",
+      "platform": "Web",
+      "stars": 3
+    },
+    {
+      "id": "findutils-rtf-to-markdown",
+      "name": "RTF to Markdown",
+      "subtitle": "Drop a legacy .rtf file and get Markdown back.",
+      "icon": null,
+      "iconStyle": null,
+      "iconEmoji": "📦",
+      "screenshot": null,
+      "category": "utilities",
+      "platform": "Web",
+      "stars": 3
+    },
+    {
+      "id": "kpss",
+      "name": "KPSS Deneme Sınavları",
+      "subtitle": "KPSS 2025 Hazırlık & Güncel Bilgiler",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/e5/0a/b7/e50ab702-fa37-c0a9-3a19-eaf40ab341bc/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
+      "iconStyle": {
+        "objectFit": "cover",
+        "borderRadius": "22%"
+      },
+      "iconEmoji": null,
+      "screenshot": null,
+      "category": "education",
       "platform": "iOS & Android",
-      "stars": 1,
-      "showcase_image": "https://raw.githubusercontent.com/f/wvw.dev/master/assets/showcase/vynix.jpg"
-    },
-    {
-      "id": "claude-board",
-      "name": "Claude Board",
-      "subtitle": "Visual task management for Claude Code",
-      "icon": "https://raw.githubusercontent.com/bahri-hirfanoglu/claude-board/main/web/icon.png",
-      "iconStyle": null,
-      "iconEmoji": "📋",
-      "screenshot": "https://raw.githubusercontent.com/bahri-hirfanoglu/claude-board/main/web/demo.gif",
-      "category": "productivity",
-      "platform": "Web / Desktop",
-      "stars": 22,
-      "showcase_image": "https://raw.githubusercontent.com/f/wvw.dev/master/assets/showcase/claude-board.jpg"
-    },
-    {
-      "id": "findutils-port-reference-guide",
-      "name": "Port Reference Guide",
-      "subtitle": "Interactive reference for common network ports used by system administrators ...",
-      "icon": "https://raw.githubusercontent.com/olgunozoktas/findutils-tools/main/images/wvw-icons/port-reference-guide.svg",
-      "iconStyle": null,
-      "iconEmoji": null,
-      "screenshot": null,
-      "category": "utilities",
-      "platform": "Web",
-      "stars": 2
-    },
-    {
-      "id": "findutils-qr-code-generator",
-      "name": "QR Code Generator",
-      "subtitle": "Generate QR codes online instantly.",
-      "icon": "https://raw.githubusercontent.com/olgunozoktas/findutils-tools/main/images/wvw-icons/qr-code-generator.svg",
-      "iconStyle": null,
-      "iconEmoji": null,
-      "screenshot": null,
-      "category": "utilities",
-      "platform": "Web",
-      "stars": 2
+      "stars": 0,
+      "showcase_image": "https://raw.githubusercontent.com/f/wvw.dev/master/assets/showcase/kpss.jpg"
     },
     {
       "id": "tarih",
@@ -272,64 +285,6 @@
       "showcase_image": "https://raw.githubusercontent.com/f/wvw.dev/master/assets/showcase/tarih.jpg"
     },
     {
-      "id": "ehliyet",
-      "name": "Ehliyet Sınav Soruları",
-      "subtitle": "Sürücü Belgesi Sınavı Hazırlık",
-      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/03/2a/f6/032af692-9463-dc94-a4df-386172446451/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
-      "iconStyle": {
-        "objectFit": "cover",
-        "borderRadius": "22%"
-      },
-      "iconEmoji": null,
-      "screenshot": null,
-      "category": "education",
-      "platform": "iOS & Android",
-      "stars": 0,
-      "showcase_image": "https://raw.githubusercontent.com/f/wvw.dev/master/assets/showcase/ehliyet.jpg"
-    },
-    {
-      "id": "spin-eat",
-      "name": "SpinEat",
-      "subtitle": "Spin the wheel, choose your meal",
-      "icon": "https://presque.cool/spin-eat/icons/icon-512.png",
-      "iconStyle": null,
-      "iconEmoji": null,
-      "screenshot": "https://raw.githubusercontent.com/presquecool/apps/main/docs/screenshots/spin-eat/meal-wheel.jpg",
-      "category": "entertainment",
-      "platform": "Web",
-      "stars": 0,
-      "showcase_image": "https://raw.githubusercontent.com/f/wvw.dev/master/assets/showcase/spin-eat.jpg"
-    },
-    {
-      "id": "wallnetic",
-      "name": "Wallnetic",
-      "subtitle": "Live Video Wallpapers for Mac",
-      "icon": "https://raw.githubusercontent.com/fatihkan/wallnetic/main/docs/assets/icon.png",
-      "iconStyle": {
-        "scale": 1.3,
-        "objectFit": "cover",
-        "borderRadius": "22%"
-      },
-      "iconEmoji": "🌊",
-      "screenshot": "https://raw.githubusercontent.com/fatihkan/wallnetic/main/docs/assets/1.png",
-      "category": "entertainment",
-      "platform": "macOS",
-      "stars": 82,
-      "showcase_image": "https://raw.githubusercontent.com/f/wvw.dev/master/assets/showcase/wallnetic.jpg"
-    },
-    {
-      "id": "pdx-punk",
-      "name": "PDX Punk Game",
-      "subtitle": "A noir detective murder mystery in Cyberpunk Portland",
-      "icon": "https://raw.githubusercontent.com/stedwick/wvw.dev.apps/main/screenshots/pdx-punk-icon.png",
-      "iconStyle": null,
-      "iconEmoji": "🔪",
-      "screenshot": "https://raw.githubusercontent.com/stedwick/wvw.dev.apps/main/screenshots/pdx-punk-1.webp",
-      "category": "games",
-      "platform": "Web",
-      "stars": 0
-    },
-    {
       "id": "adulthood-simulator",
       "name": "Adulthood Simulator",
       "subtitle": "The infinite to-do list of adult life",
@@ -337,10 +292,49 @@
       "iconStyle": null,
       "iconEmoji": null,
       "screenshot": "https://raw.githubusercontent.com/presquecool/apps/main/docs/screenshots/adulthood-simulator/to-do-list.jpg",
-      "category": "games",
+      "category": "entertainment",
       "platform": "Web",
       "stars": 0,
       "showcase_image": "https://raw.githubusercontent.com/f/wvw.dev/master/assets/showcase/adulthood-simulator.jpg"
+    },
+    {
+      "id": "efsun",
+      "name": "Efsun: Kahve Falı & Rüya",
+      "subtitle": "AI Kahve Falı ve Rüya Tabiri",
+      "icon": null,
+      "iconStyle": {},
+      "iconEmoji": "🔮",
+      "screenshot": null,
+      "category": "entertainment",
+      "platform": "Android",
+      "stars": 0,
+      "showcase_image": "https://raw.githubusercontent.com/f/wvw.dev/master/assets/showcase/efsun.jpg"
+    },
+    {
+      "id": "grid4",
+      "name": "Grid4",
+      "subtitle": "Minimalist 4x4 puzzle card game",
+      "icon": "https://presque.cool/grid4/icons/icon-512.png",
+      "iconStyle": null,
+      "iconEmoji": null,
+      "screenshot": "https://raw.githubusercontent.com/presquecool/apps/main/docs/screenshots/grid4/four-by-four-board.jpg",
+      "category": "games",
+      "platform": "Web",
+      "stars": 0,
+      "showcase_image": "https://raw.githubusercontent.com/f/wvw.dev/master/assets/showcase/grid4.jpg"
+    },
+    {
+      "id": "seedoku",
+      "name": "Seedoku",
+      "subtitle": "Daily harvest placement puzzle",
+      "icon": "https://presque.cool/seedoku/icons/icon-512.png",
+      "iconStyle": null,
+      "iconEmoji": null,
+      "screenshot": "https://raw.githubusercontent.com/presquecool/apps/main/docs/screenshots/seedoku/daily-puzzle.jpg",
+      "category": "games",
+      "platform": "Web",
+      "stars": 0,
+      "showcase_image": "https://raw.githubusercontent.com/f/wvw.dev/master/assets/showcase/seedoku.jpg"
     },
     {
       "id": "ha-bluetooth-audio-manager",
@@ -352,7 +346,7 @@
       "screenshot": "https://github.com/user-attachments/assets/a1dd24b9-9f99-4049-80fc-918e3a5f8909",
       "category": "music",
       "platform": "Docker",
-      "stars": 88,
+      "stars": 89,
       "showcase_image": "https://raw.githubusercontent.com/f/wvw.dev/master/assets/showcase/ha-bluetooth-audio-manager.jpg"
     },
     {
@@ -369,6 +363,23 @@
       "showcase_image": "https://raw.githubusercontent.com/f/wvw.dev/master/assets/showcase/soundshift.jpg"
     },
     {
+      "id": "radioheavy-captioneer",
+      "name": "Captioneer",
+      "subtitle": "On-device live captions, translation, and OBS-ready overlays for macOS",
+      "icon": "https://raw.githubusercontent.com/radioheavy/captioneer/master/CaptioneerStandalone/Captioneer/Assets.xcassets/AppIcon.appiconset/icon_512x512.png",
+      "iconStyle": {
+        "scale": 1.3,
+        "objectFit": "cover",
+        "borderRadius": "22%"
+      },
+      "iconEmoji": "💬",
+      "screenshot": null,
+      "category": "photo-video",
+      "platform": "macOS",
+      "stars": 1,
+      "showcase_image": "https://raw.githubusercontent.com/f/wvw.dev/master/assets/showcase/radioheavy-captioneer.jpg"
+    },
+    {
       "id": "vynix",
       "name": "Vynix",
       "subtitle": "AI Studio",
@@ -382,58 +393,29 @@
       "showcase_image": "https://raw.githubusercontent.com/f/wvw.dev/master/assets/showcase/vynix.jpg"
     },
     {
-      "id": "wallnetic",
-      "name": "Wallnetic",
-      "subtitle": "Live Video Wallpapers for Mac",
-      "icon": "https://raw.githubusercontent.com/fatihkan/wallnetic/main/docs/assets/icon.png",
-      "iconStyle": {
-        "scale": 1.3,
-        "objectFit": "cover",
-        "borderRadius": "22%"
-      },
-      "iconEmoji": "🌊",
-      "screenshot": "https://raw.githubusercontent.com/fatihkan/wallnetic/main/docs/assets/1.png",
-      "category": "photo-video",
-      "platform": "macOS",
-      "stars": 82,
-      "showcase_image": "https://raw.githubusercontent.com/f/wvw.dev/master/assets/showcase/wallnetic.jpg"
-    },
-    {
-      "id": "findutils-color-palette-generator",
-      "name": "Color Palette Generator",
-      "subtitle": "Generate harmonious color palettes from any base color.",
-      "icon": "https://raw.githubusercontent.com/olgunozoktas/findutils-tools/main/images/wvw-icons/color-palette-generator.svg",
+      "id": "kao-z",
+      "name": "Kao-Z",
+      "subtitle": "Japanese-inspired avatar generator",
+      "icon": "https://presque.cool/kao-z/icons/icon-512.png",
       "iconStyle": null,
       "iconEmoji": null,
-      "screenshot": null,
+      "screenshot": "https://raw.githubusercontent.com/presquecool/apps/main/docs/screenshots/kao-z/avatar-editor.jpg",
       "category": "graphics-design",
       "platform": "Web",
-      "stars": 2
+      "stars": 0,
+      "showcase_image": "https://raw.githubusercontent.com/f/wvw.dev/master/assets/showcase/kao-z.jpg"
     },
     {
-      "id": "findutils-gradient-generator",
-      "name": "CSS Gradient Generator",
-      "subtitle": "Create CSS gradients visually - generate linear, radial, and conic gradients ...",
-      "icon": "https://raw.githubusercontent.com/olgunozoktas/findutils-tools/main/images/wvw-icons/gradient-generator.svg",
+      "id": "starwarsavatar",
+      "name": "Star Wars Avatar",
+      "subtitle": "Star Wars character creator",
+      "icon": "https://starwarsavatar.com/icons/icon-512.png",
       "iconStyle": null,
       "iconEmoji": null,
-      "screenshot": null,
+      "screenshot": "https://raw.githubusercontent.com/presquecool/apps/main/docs/screenshots/starwarsavatar/character-editor.jpg",
       "category": "graphics-design",
       "platform": "Web",
-      "stars": 2
-    },
-    {
-      "id": "hivedue",
-      "name": "HiveDue",
-      "subtitle": "Community Finance Management",
-      "icon": "https://buhane.ams3.cdn.digitaloceanspaces.com/vynix/icons/hivedue-512.png",
-      "iconStyle": null,
-      "iconEmoji": "🏢",
-      "screenshot": null,
-      "category": "finance",
-      "platform": "Web",
-      "stars": 1,
-      "showcase_image": "https://raw.githubusercontent.com/f/wvw.dev/master/assets/showcase/hivedue.jpg"
+      "stars": 0
     },
     {
       "id": "my-net-worth",
@@ -449,23 +431,36 @@
       "showcase_image": "https://raw.githubusercontent.com/f/wvw.dev/master/assets/showcase/my-net-worth.jpg"
     },
     {
-      "id": "moodjot",
-      "name": "MoodJot",
-      "subtitle": "Mood Tracker Journal",
-      "icon": "https://buhane.ams3.cdn.digitaloceanspaces.com/vynix/icons/moodjot-512.png",
+      "id": "paus",
+      "name": "paus",
+      "subtitle": "Think before you spend by seeing prices in work hours.",
+      "icon": "https://raw.githubusercontent.com/mustafademiray/pausapp/main/paus_logo.png",
+      "iconStyle": null,
+      "iconEmoji": "⏸️",
+      "screenshot": "https://raw.githubusercontent.com/mustafademiray/pausapp/main/appstore_img_en_1.png",
+      "category": "finance",
+      "platform": "iOS",
+      "stars": 0,
+      "showcase_image": "https://raw.githubusercontent.com/f/wvw.dev/master/assets/showcase/paus.jpg"
+    },
+    {
+      "id": "en-yakin-hastane-bot",
+      "name": "En Yakın Hastaneyi Bul",
+      "subtitle": "Nearest Hospital Finder — Telegram Bot",
+      "icon": "https://osmankoc.dev/images/projects/en-yakin-hastaneyi-bul-logo.jpg",
       "iconStyle": null,
       "iconEmoji": null,
       "screenshot": null,
       "category": "health-fitness",
-      "platform": "iOS & Android",
-      "stars": 1,
-      "showcase_image": "https://raw.githubusercontent.com/f/wvw.dev/master/assets/showcase/moodjot.jpg"
+      "platform": "Telegram",
+      "stars": 0,
+      "showcase_image": "https://raw.githubusercontent.com/f/wvw.dev/master/assets/showcase/en-yakin-hastane-bot.jpg"
     },
     {
-      "id": "whistle-sos",
-      "name": "Whistle SOS",
-      "subtitle": "Emergency Whistle for Earthquake Situations",
-      "icon": "https://play-lh.googleusercontent.com/RA5xl79ALrLWIL8SptFCc6UQIN-iVdf-Y5d0KsNsUI0H3Yn4MwOHf6WgB4K7n6mAGMA=w240-h480-rw",
+      "id": "kadin-sagligi",
+      "name": "Kadın Sağlığı & Güvenlik",
+      "subtitle": "Sağlık & Güvenlik Asistanın",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/f7/8b/a2/f78ba272-53a0-8bcb-5441-d65e42460d50/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
       "iconStyle": {
         "objectFit": "cover",
         "borderRadius": "22%"
@@ -473,35 +468,35 @@
       "iconEmoji": null,
       "screenshot": null,
       "category": "health-fitness",
-      "platform": "iOS & Android",
-      "stars": 3,
-      "showcase_image": "https://raw.githubusercontent.com/f/wvw.dev/master/assets/showcase/whistle-sos.jpg"
+      "platform": "iOS",
+      "stars": 0,
+      "showcase_image": "https://raw.githubusercontent.com/f/wvw.dev/master/assets/showcase/kadin-sagligi.jpg"
     },
     {
-      "id": "yadet",
-      "name": "yâdet",
-      "subtitle": "Remote Cemetery Care Platform",
-      "icon": "https://osmankoc.dev/images/projects/yadet-logo.png",
+      "id": "paus",
+      "name": "paus",
+      "subtitle": "Think before you spend by seeing prices in work hours.",
+      "icon": "https://raw.githubusercontent.com/mustafademiray/pausapp/main/paus_logo.png",
       "iconStyle": null,
-      "iconEmoji": null,
+      "iconEmoji": "⏸️",
+      "screenshot": "https://raw.githubusercontent.com/mustafademiray/pausapp/main/appstore_img_en_1.png",
+      "category": "lifestyle",
+      "platform": "iOS",
+      "stars": 0,
+      "showcase_image": "https://raw.githubusercontent.com/f/wvw.dev/master/assets/showcase/paus.jpg"
+    },
+    {
+      "id": "astralpost",
+      "name": "AstralPost",
+      "subtitle": "The Universe Is Listening",
+      "icon": "https://buhane.ams3.cdn.digitaloceanspaces.com/vynix/icons/astralpost-512.png",
+      "iconStyle": null,
+      "iconEmoji": "✨",
       "screenshot": null,
       "category": "lifestyle",
       "platform": "iOS & Android",
-      "stars": 0,
-      "showcase_image": "https://raw.githubusercontent.com/f/wvw.dev/master/assets/showcase/yadet.jpg"
-    },
-    {
-      "id": "efsun",
-      "name": "Efsun: Kahve Falı & Rüya",
-      "subtitle": "AI Kahve Falı ve Rüya Tabiri",
-      "icon": null,
-      "iconStyle": {},
-      "iconEmoji": "🔮",
-      "screenshot": null,
-      "category": "lifestyle",
-      "platform": "Android",
-      "stars": 0,
-      "showcase_image": "https://raw.githubusercontent.com/f/wvw.dev/master/assets/showcase/efsun.jpg"
+      "stars": 1,
+      "showcase_image": "https://raw.githubusercontent.com/f/wvw.dev/master/assets/showcase/astralpost.jpg"
     },
     {
       "id": "worldmonitor",
@@ -517,30 +512,34 @@
       "showcase_image": "https://raw.githubusercontent.com/f/wvw.dev/master/assets/showcase/worldmonitor.jpg"
     },
     {
-      "id": "reviseflow",
-      "name": "ReviseFlow",
-      "subtitle": "Client feedback, zero back-and-forth",
-      "icon": "https://reviseflow.io/icon.png",
+      "id": "ai2sql",
+      "name": "AI2SQL",
+      "subtitle": "Generate SQL queries with AI",
+      "icon": null,
       "iconStyle": null,
-      "iconEmoji": null,
-      "screenshot": "https://reviseflow.io/screenshots/reviseflow-ai-linkedin.png",
+      "iconEmoji": "🗄️",
+      "screenshot": null,
       "category": "business",
       "platform": "Web",
       "stars": 0,
-      "showcase_image": "https://raw.githubusercontent.com/f/wvw.dev/master/assets/showcase/reviseflow.jpg"
+      "showcase_image": "https://raw.githubusercontent.com/f/wvw.dev/master/assets/showcase/ai2sql.jpg"
     },
     {
-      "id": "cre-flyer-maker",
-      "name": "CRE Flyer Maker",
-      "subtitle": "Flyer maker for CRE brokers",
-      "icon": null,
-      "iconStyle": null,
-      "iconEmoji": "🏢",
+      "id": "dodocount",
+      "name": "DodoCount",
+      "subtitle": "Google Analytics in your menu bar",
+      "icon": "https://raw.githubusercontent.com/DodoApps/dodocount/main/dodocount.png",
+      "iconStyle": {
+        "scale": 1.3,
+        "objectFit": "cover",
+        "borderRadius": "22%"
+      },
+      "iconEmoji": null,
       "screenshot": null,
       "category": "business",
-      "platform": "iOS",
+      "platform": "macOS",
       "stars": 0,
-      "showcase_image": "https://raw.githubusercontent.com/f/wvw.dev/master/assets/showcase/cre-flyer-maker.jpg"
+      "showcase_image": "https://raw.githubusercontent.com/f/wvw.dev/master/assets/showcase/dodocount.jpg"
     },
     {
       "id": "marvel-archive",
