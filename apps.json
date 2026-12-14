@@ -176,7 +176,7 @@
         "Manual regeneration for infinite variations",
         "Save flowers to local library",
         "Export as PNG",
-        "Bilingual (EN/FR)",
+        "Available in English, French, and German",
         "PWA with offline support"
       ],
       "_source": "presquecool/apps",
@@ -766,6 +766,46 @@
       "forks": 0
     },
     {
+      "id": "best-of",
+      "name": "Best Of",
+      "subtitle": "Your year or your month on one receipt",
+      "description": "Sum up your year, or your month, on a single printed receipt. One pick per category, then download it or share it by link.",
+      "longDescription": "Best Of sums up your year, or your month, on a printed receipt. Choose from 22 categories such as song, movie, book or favorite place, or add your own, write one pick per line with a detail under it, mark a favorite and sign it. The preview redraws as you type. Download the receipt, a square or a story image, or share it by link: the receipt travels in the address, nothing goes to a server.",
+      "icon": "https://presque.cool/best-of/icons/icon-512.png",
+      "category": [
+        "web",
+        "lifestyle",
+        "entertainment"
+      ],
+      "platform": "Web",
+      "requirements": "Any modern browser",
+      "price": "Free",
+      "github": "https://github.com/presquecool/best-of",
+      "homepage": "https://presque.cool/best-of/",
+      "screenshots": [
+        "https://raw.githubusercontent.com/presquecool/apps/main/docs/screenshots/best-of/receipt-editor.jpg",
+        "https://raw.githubusercontent.com/presquecool/apps/main/docs/screenshots/best-of/mobile-receipt.jpg"
+      ],
+      "language": "TypeScript",
+      "features": [
+        "Yearly or monthly receipt, current or past period",
+        "22 categories in three groups, plus your own",
+        "A detail line and a favorite mark per pick",
+        "Eight backdrops, transparent included",
+        "Export as receipt, square 1080 x 1080 or story 1080 x 1920 PNG",
+        "Share by link, with no server and no account",
+        "Keyboard shortcuts and reduced motion support",
+        "Bilingual (EN/FR)",
+        "PWA with offline support"
+      ],
+      "_source": "presquecool/apps",
+      "_owner": "presquecool",
+      "_developer": "Tristan Hubert",
+      "_store": "presque.cool",
+      "_storeUrl": "",
+      "developer": "Tristan Hubert"
+    },
+    {
       "id": "better-swipe-keyboard",
       "name": "Better Swipe Keyboard",
       "subtitle": "Android keyboard with good swiping and AI proofreading",
@@ -1026,7 +1066,7 @@
         "Seed-based deterministic generation",
         "Shareable landscapes via URL",
         "Integrated radio stations (Dreamscapes, Chillwave, Lofi)",
-        "Bilingual (EN/FR)",
+        "Available in English, French, and German",
         "PWA with offline support"
       ],
       "_source": "presquecool/apps",
@@ -1140,7 +1180,8 @@
         "Mirrors, beam splitters, and color mixers",
         "Daily puzzles with past days still playable",
         "Scores based on the cost of placed pieces",
-        "Saved boards and best scores"
+        "Saved boards and best scores",
+        "Available in English, French, and German"
       ],
       "_source": "presquecool/apps",
       "_owner": "presquecool",
@@ -1423,7 +1464,7 @@
         "Share via URL (seed and drawings encoded)",
         "Keyboard shortcuts",
         "Glassmorphism HUD with film grain aesthetic",
-        "Bilingual (EN/FR)",
+        "Available in English, French, and German",
         "PWA with offline support"
       ],
       "_source": "presquecool/apps",
@@ -1563,7 +1604,7 @@
         "Custom colors and icons per event",
         "Export/import data as JSON",
         "Data stored locally (IndexedDB)",
-        "Bilingual (EN/FR)",
+        "Available in English, French, and German",
         "PWA with offline support"
       ],
       "_source": "presquecool/apps",
@@ -2077,7 +2118,7 @@
       "github": "https://github.com/DodoApps/dodotidy",
       "homepage": null,
       "language": "Swift",
-      "stars": 172,
+      "stars": 171,
       "forks": 7,
       "downloadUrl": null,
       "requirements": "macOS 14.0 or later",
@@ -2120,7 +2161,8 @@
         "Hand-drawn Humation artwork by @mnmyw",
         "Five customizable colors",
         "Local favorites and shareable links",
-        "PNG export with an optional transparent background"
+        "PNG export with an optional transparent background",
+        "Available in English, French, and German"
       ],
       "_source": "presquecool/apps",
       "_owner": "presquecool",
@@ -2156,7 +2198,7 @@
         "Interactive dot grid with hover tooltips",
         "Collapsible stats bar with passed/remaining counts",
         "10 accent color presets (OKLCH-based)",
-        "Bilingual (EN/FR)",
+        "Available in English, French, and German",
         "PWA with offline support"
       ],
       "_source": "presquecool/apps",
@@ -2194,7 +2236,7 @@
         "Save landscapes to local library",
         "Export as PNG with customizable message overlays",
         "Shareable via URL",
-        "Bilingual (EN/FR)",
+        "Available in English, French, and German",
         "PWA with offline support"
       ],
       "_source": "presquecool/apps",
@@ -14636,7 +14678,7 @@
         "Customizable color palettes (Default, Pastel, Neon, Ocean)",
         "Detailed session and all-time statistics",
         "Sound effects",
-        "Bilingual (EN/FR)",
+        "Available in English, French, and German",
         "PWA with offline support"
       ],
       "_source": "presquecool/apps",
@@ -14712,7 +14754,7 @@
         "Procedural plant growth algorithms",
         "Save gardens to local library",
         "Export as PNG",
-        "Bilingual (EN/FR)",
+        "Available in English, French, and German",
         "PWA with offline support"
       ],
       "_source": "presquecool/apps",
@@ -14825,7 +14867,7 @@
       "_store": "scyto",
       "_storeUrl": "",
       "developer": "scyto",
-      "stars": 89,
+      "stars": 88,
       "forks": 7
     },
     {
@@ -15289,7 +15331,8 @@
         "Custom expressions, accessories, backgrounds, and frames",
         "Animated and interactive previews",
         "Local collection and reproducible share links",
-        "PNG and animated GIF exports"
+        "PNG and animated GIF exports",
+        "Available in English, French, and German"
       ],
       "_source": "presquecool/apps",
       "_owner": "presquecool",
@@ -15406,7 +15449,7 @@
         "Coverage from 1965 to 2025",
         "Browse by year, series, or creator",
         "Full-text search powered by Pagefind",
-        "Bilingual interface (EN/FR)",
+        "Available in English",
         "Data from the defunct Marvel Developer API",
         "PWA with offline support"
       ],
@@ -15700,7 +15743,7 @@
         "Configurable episode number display",
         "Authentic Evangelion aesthetic with NERV branding and hazard stripes",
         "High-resolution PNG export",
-        "Bilingual (EN/FR)",
+        "Available in English, French, and German",
         "PWA with offline support"
       ],
       "_source": "presquecool/apps",
@@ -15736,6 +15779,7 @@
         "Directional port system (North, East, South, West)",
         "Nodes can override opponent flux tiles",
         "Victory by connecting your edge to the opposite side",
+        "Available in English, French, and German",
         "PWA with offline support"
       ],
       "_source": "presquecool/apps",
@@ -15814,7 +15858,7 @@
         "Custom color palettes",
         "Save landscapes as PNG",
         "Shareable via URL",
-        "Bilingual (EN/FR)",
+        "Available in English, French, and German",
         "PWA with offline support"
       ],
       "_source": "presquecool/apps",
@@ -16275,7 +16319,7 @@
         "Filter by type (single or dual type)",
         "Detailed view: stats, evolution chain, type matchups, abilities",
         "Stats radar chart visualization",
-        "Bilingual (EN/FR)",
+        "Available in English, French, and German",
         "PWA with offline support"
       ],
       "_source": "presquecool/apps",
@@ -16497,8 +16541,8 @@
       "github": "https://github.com/f/prompts.chat",
       "homepage": "https://prompts.chat",
       "language": "TypeScript",
-      "stars": 179981,
-      "forks": 22860,
+      "stars": 180004,
+      "forks": 22857,
       "requirements": "Any modern browser",
       "features": [
         "151K+ GitHub stars",
@@ -16541,8 +16585,8 @@
       "homepage": "https://prompts.chat/book",
       "buyUrl": "https://donate.stripe.com/aFa8wO4NF2S96jDfn4dMI09",
       "language": "TypeScript",
-      "stars": 179981,
-      "forks": 22860,
+      "stars": 180004,
+      "forks": 22857,
       "requirements": "Any modern browser",
       "features": [
         "25 interactive chapters",
@@ -16695,7 +16739,7 @@
       "name": "Radial Clock",
       "subtitle": "Time as concentric rings",
       "description": "A radial clock that visualizes time as concentric rings, from fast cycles to slow cycles.",
-      "longDescription": "Radial Clock is a visualization of time as concentric rings. Seven rings display seconds, minutes, hours, day of week, week, month, and year progress. Interactive tooltips on hover, bilingual interface (EN/FR), theme switching.",
+      "longDescription": "Radial Clock is a visualization of time as concentric rings. Seven rings display seconds, minutes, hours, day of week, week, month, and year progress. Interactive tooltips on hover, interface in English, French, and German, theme switching.",
       "icon": "https://presque.cool/radial-clock/icons/icon-512.png",
       "category": [
         "web",
@@ -16714,7 +16758,7 @@
       "features": [
         "7 concentric time rings (seconds to year)",
         "Interactive tooltips on hover",
-        "Bilingual (EN/FR)",
+        "Available in English, French, and German",
         "Light/dark/system theme",
         "PWA with offline support"
       ],
@@ -17311,7 +17355,7 @@
         "Export as PNG (multiple sizes) or SVG",
         "SVG API endpoint for direct integration",
         "Shareable via URL hash",
-        "Bilingual (EN/FR)",
+        "Available in English, French, and German",
         "PWA with offline support"
       ],
       "_source": "presquecool/apps",
@@ -17353,7 +17397,7 @@
         "Grades from D to S based on theoretical maximum",
         "Date navigation to replay past puzzles",
         "Shareable result link",
-        "Bilingual (EN/FR)",
+        "Available in English, French, and German",
         "PWA with offline support"
       ],
       "_source": "presquecool/apps",
@@ -17531,7 +17575,7 @@
         "Roguelite blessings between runs",
         "Pity system for food/coin/enemy spawn balancing",
         "Procedural audio with Web Audio API (no audio files)",
-        "Bilingual (EN/FR)",
+        "Available in English, French, and German",
         "PWA with offline support"
       ],
       "_source": "presquecool/apps",
@@ -17609,7 +17653,8 @@
         "Day, week, month, and year dials",
         "Single clock and four-clock layouts",
         "Optional labels",
-        "Light and dark themes"
+        "Light and dark themes",
+        "Available in English, French, and German"
       ],
       "_source": "presquecool/apps",
       "_owner": "presquecool",
@@ -17647,7 +17692,7 @@
         "Confetti celebration on selection",
         "Direct Google Maps link to nearby restaurants",
         "Rotating taglines on each visit",
-        "Bilingual (EN/FR)",
+        "Available in English, French, and German",
         "PWA with offline support"
       ],
       "_source": "presquecool/apps",
@@ -17717,7 +17762,7 @@
         "Helmet visibility rules",
         "Export as PNG or SVG",
         "URL-based avatar sharing",
-        "Bilingual (EN/FR)",
+        "Available in English, French, and German",
         "PWA with offline support"
       ],
       "_source": "presquecool/apps",
@@ -17757,7 +17802,7 @@
         "Share captured frames via URL",
         "Screen Wake Lock support",
         "Landscape orientation lock",
-        "Bilingual (EN/FR)",
+        "Available in English, French, and German",
         "PWA with offline support"
       ],
       "_source": "presquecool/apps",
@@ -17793,7 +17838,8 @@
         "Countdown timer to selected Star Wars dates",
         "Animated edge toggle",
         "Blinking indicator lights",
-        "Respects prefers-reduced-motion"
+        "Respects prefers-reduced-motion",
+        "Available in English, French, and German"
       ],
       "_source": "presquecool/apps",
       "_owner": "presquecool",
@@ -18035,7 +18081,7 @@
       "github": "https://github.com/f/textream",
       "homepage": "https://textream.fka.dev",
       "language": "Swift",
-      "stars": 4545,
+      "stars": 4546,
       "forks": 335,
       "brew": "brew install f/textream/textream",
       "downloadUrl": "https://github.com/f/textream/releases/latest",
@@ -18207,7 +18253,8 @@
         "Eight dungeon levels and a Guardian",
         "Food and gem management",
         "Camp choices and skills between levels",
-        "Endless descent after the first win"
+        "Endless descent after the first win",
+        "Available in English, French, and German"
       ],
       "_source": "presquecool/apps",
       "_owner": "presquecool",
@@ -18348,7 +18395,7 @@
         "Export as PNG, animated GIF, or spritesheet",
         "Undo/redo, zoom, fullscreen, keyboard shortcuts",
         "Save slots with local persistence",
-        "Bilingual (EN/FR)",
+        "Available in English, French, and German",
         "PWA with offline support"
       ],
       "_source": "presquecool/apps",
