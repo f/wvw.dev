@@ -15482,7 +15482,7 @@
       "homepage": null,
       "language": "Go",
       "stars": 1637,
-      "forks": 135,
+      "forks": 136,
       "brew": "brew install f/mcptools/mcp",
       "requirements": "macOS, Linux, or Windows",
       "features": [
@@ -15504,6 +15504,46 @@
       "_store": "Appétit",
       "_storeUrl": "https://apps.fka.dev",
       "developer": "Fatih Kadir Akin"
+    },
+    {
+      "id": "mcucountdown",
+      "name": "MCU Countdown",
+      "subtitle": "Marvel release dates on a TVA monitor",
+      "description": "Count down to US releases of MCU movies and Disney+ shows on an amber screen inspired by Loki.",
+      "longDescription": "Pick a movie or series and watch the timeline beneath the clock. In the last 24 hours before release, a branch splits off and climbs toward the red line. At local midnight it reaches the line, the monitor turns green and the timer starts counting up. Select Loki to see how long it’s been since the first season premiered.",
+      "icon": "https://presque.cool/mcucountdown/icons/icon-512.png",
+      "category": [
+        "web",
+        "entertainment",
+        "utilities"
+      ],
+      "platform": "Web",
+      "requirements": "Any modern browser",
+      "price": "Free",
+      "github": "https://github.com/presquecool/apps",
+      "homepage": "https://presque.cool/mcucountdown/",
+      "screenshots": [
+        "https://raw.githubusercontent.com/presquecool/apps/main/docs/screenshots/mcucountdown/countdown.jpg",
+        "https://raw.githubusercontent.com/presquecool/apps/main/docs/screenshots/mcucountdown/mobile-elapsed.jpg"
+      ],
+      "language": "TypeScript",
+      "features": [
+        "US theatrical releases and selected Disney+ premieres",
+        "Animated timeline and seven-segment clock",
+        "Links to MCU Sacred Timeline as soon as a title has a page",
+        "A shareable link for each release in each language",
+        "Fullscreen, high contrast and reduced motion",
+        "Available in English, French, and German",
+        "Installable and available offline after the first visit"
+      ],
+      "_source": "presquecool/apps",
+      "_owner": "presquecool",
+      "_developer": "Tristan Hubert",
+      "_store": "presque.cool",
+      "_storeUrl": "",
+      "developer": "Tristan Hubert",
+      "stars": 0,
+      "forks": 0
     },
     {
       "id": "mergen-ade",
@@ -15721,8 +15761,8 @@
       "id": "neon-gen",
       "name": "NEON:GEN",
       "subtitle": "Evangelion-style episode title cards",
-      "description": "Generate Evangelion-style episode title cards. Type, customize, and export.",
-      "longDescription": "NEON:GEN is an Episode Title Card Output System. Generate Evangelion-style title cards with custom text, colors, and typography. Perfect for social media, video intros, or just for fun.",
+      "description": "Pick an episode, rewrite the title and export your own 16:9 card as a PNG.",
+      "longDescription": "Open the episode browser in MAGI-02 and choose one of the 26 Neon Genesis Evangelion title cards. Replace the series name, episode number and title, then try orange lettering on black. The preview updates as you type. Share a link to the editable card or save just the image.",
       "icon": "https://presque.cool/neon-gen/icons/icon-512.png",
       "category": [
         "web",
@@ -15735,16 +15775,17 @@
       "github": "https://github.com/presquecool/neon-gen",
       "homepage": "https://presque.cool/neon-gen/",
       "screenshots": [
-        "https://raw.githubusercontent.com/presquecool/apps/main/docs/screenshots/neon-gen/title-card-editor.jpg"
+        "https://raw.githubusercontent.com/presquecool/apps/main/docs/screenshots/neon-gen/title-card-editor.jpg",
+        "https://raw.githubusercontent.com/presquecool/apps/main/docs/screenshots/neon-gen/mobile-title-card-editor.jpg"
       ],
       "language": "TypeScript",
       "features": [
-        "Episode title customization: Japanese (kanji/kana) and English",
-        "Configurable episode number display",
-        "Authentic Evangelion aesthetic with NERV branding and hazard stripes",
-        "High-resolution PNG export",
-        "Available in English, French, and German",
-        "PWA with offline support"
+        "26 episode presets and three editable text areas",
+        "Japanese and Latin lettering with separate sizing for kana and kanji",
+        "Six color combinations, two title fonts and independent line alignment",
+        "Shareable editing links and 1024 × 576 PNG export",
+        "Available in English",
+        "Installable and available offline after the first visit"
       ],
       "_source": "presquecool/apps",
       "_owner": "presquecool",
@@ -15752,6 +15793,85 @@
       "_store": "presque.cool",
       "_storeUrl": "",
       "developer": "Tristan Hubert"
+    },
+    {
+      "id": "neon-time",
+      "name": "NEON:TIME",
+      "subtitle": "World clock, timers and focus sessions",
+      "description": "Run several timers at once, compare lap times and track a week of focused work on an Evangelion-inspired clock.",
+      "longDescription": "Start a three-minute countdown in MAGI-01 and switch to the world clock. The timer keeps running while you check the time in Tokyo, London and New York. Each of the seven modes has its own color, from the red countdown to the blue stopwatch. Hide the controls to fill the screen with the clock.",
+      "icon": "https://presque.cool/neon-time/icons/icon-512.png",
+      "category": [
+        "web",
+        "utilities",
+        "productivity"
+      ],
+      "platform": "Web",
+      "requirements": "Any modern browser",
+      "price": "Free",
+      "github": "https://github.com/presquecool/apps",
+      "homepage": "https://presque.cool/neon-time/",
+      "screenshots": [
+        "https://raw.githubusercontent.com/presquecool/apps/main/docs/screenshots/neon-time/countdown.jpg",
+        "https://raw.githubusercontent.com/presquecool/apps/main/docs/screenshots/neon-time/mobile-world-clock.jpg"
+      ],
+      "language": "TypeScript",
+      "features": [
+        "Local and world clocks with milliseconds",
+        "Multiple named timers and a stopwatch that marks the fastest lap",
+        "Focus sessions, timed breaks and a seven-day activity log",
+        "Custom work and rest intervals",
+        "Recurring alarms with optional sound while the page is open and the device is awake",
+        "Available in English",
+        "Installable and available offline after the first visit"
+      ],
+      "_source": "presquecool/apps",
+      "_owner": "presquecool",
+      "_developer": "Tristan Hubert",
+      "_store": "presque.cool",
+      "_storeUrl": "",
+      "developer": "Tristan Hubert",
+      "stars": 0,
+      "forks": 0
+    },
+    {
+      "id": "neon-wave",
+      "name": "NEON:WAVE",
+      "subtitle": "Live radio with three audio visualizers",
+      "description": "Tune in to 21 BoxRadio stations and watch the music as a frequency spectrum, a waveform or a stereo display.",
+      "longDescription": "Tune MAGI-03 to channel 04 for Dreamscapes. Switch from Spectrum to Wave without interrupting the broadcast, or open Stereo to compare the left and right channels. Turn the volume down to zero and the meters keep moving. Press Pause to disconnect, then Play to rejoin the live broadcast.",
+      "icon": "https://presque.cool/neon-wave/icons/icon-512.png",
+      "category": [
+        "web",
+        "music",
+        "entertainment"
+      ],
+      "platform": "Web",
+      "requirements": "A modern browser and an internet connection for live radio",
+      "price": "Free",
+      "github": "https://github.com/presquecool/apps",
+      "homepage": "https://presque.cool/neon-wave/",
+      "screenshots": [
+        "https://raw.githubusercontent.com/presquecool/apps/main/docs/screenshots/neon-wave/live-spectrum.jpg",
+        "https://raw.githubusercontent.com/presquecool/apps/main/docs/screenshots/neon-wave/mobile-waveform.jpg"
+      ],
+      "language": "TypeScript",
+      "features": [
+        "21 live stations including Dreamscapes, Chillwave and Japan City Pop",
+        "Spectrum, Wave and Stereo views with left and right levels in decibels",
+        "Volume percentage, mute and keyboard controls",
+        "Favorites, last station and volume saved on this device",
+        "Direct playback without visualizations if the audio relay is unavailable",
+        "Installable with an English interface"
+      ],
+      "_source": "presquecool/apps",
+      "_owner": "presquecool",
+      "_developer": "Tristan Hubert",
+      "_store": "presque.cool",
+      "_storeUrl": "",
+      "developer": "Tristan Hubert",
+      "stars": 0,
+      "forks": 0
     },
     {
       "id": "nexus",
@@ -16541,8 +16661,8 @@
       "github": "https://github.com/f/prompts.chat",
       "homepage": "https://prompts.chat",
       "language": "TypeScript",
-      "stars": 180137,
-      "forks": 22870,
+      "stars": 180150,
+      "forks": 22873,
       "requirements": "Any modern browser",
       "features": [
         "151K+ GitHub stars",
@@ -16585,8 +16705,8 @@
       "homepage": "https://prompts.chat/book",
       "buyUrl": "https://donate.stripe.com/aFa8wO4NF2S96jDfn4dMI09",
       "language": "TypeScript",
-      "stars": 180137,
-      "forks": 22870,
+      "stars": 180150,
+      "forks": 22873,
       "requirements": "Any modern browser",
       "features": [
         "25 interactive chapters",
@@ -17775,9 +17895,9 @@
     {
       "id": "starwarsbinoculars",
       "name": "Star Wars Binoculars",
-      "subtitle": "Star Wars HUD overlay on your live camera feed",
-      "description": "Real-time Star Wars binoculars HUD overlay on your mobile camera feed. Animated clip-path borders, scrolling GPS ticker, clock, and FPS. Inspired by The Mandalorian S01E01.",
-      "longDescription": "Star Wars Binoculars overlays a faithful HUD inspired by the binoculars seen in The Mandalorian S01E01 on top of your device's live camera feed. Features animated augmented-ui clip-path borders, a dynamic tracking ticker with GPS coordinates, clock and FPS, language switching, Screen Wake Lock support, and a capture gallery to save and share screenshots.",
+      "subtitle": "16 animated Star Wars viewfinders",
+      "description": "Scan the dunes of Tatooine through Luke’s binoculars or try all 16 Star Wars viewfinders on your live camera feed.",
+      "longDescription": "Zoom in on the dunes, then switch from Luke’s binoculars to the pilot’s view in The Mandalorian. The colors, markings and readouts change while your framing stays the same. Open References to compare the viewfinders with 47 stills from 18 scenes. Take a shot with the viewfinder in place and the controls hidden, then download it from the gallery or share it from your device.",
       "icon": "https://presque.cool/starwarsbinoculars/icons/icon-512.png",
       "category": [
         "web",
@@ -17785,7 +17905,7 @@
         "utilities"
       ],
       "platform": "Web",
-      "requirements": "Any modern browser with camera access",
+      "requirements": "Modern browser. Camera access is optional.",
       "price": "Free",
       "github": "https://github.com/presquecool/starwarsbinoculars",
       "homepage": "https://presque.cool/starwarsbinoculars/",
@@ -17795,15 +17915,14 @@
       ],
       "language": "TypeScript",
       "features": [
-        "Live camera feed with HUD overlay",
-        "Scrolling ticker: GPS coordinates, clock, FPS",
-        "Front/back camera switching",
-        "Capture gallery with save slots",
-        "Share captured frames via URL",
-        "Screen Wake Lock support",
-        "Landscape orientation lock",
-        "Available in English, French, and German",
-        "PWA with offline support"
+        "16 animated viewfinders from Star Wars films and series",
+        "Moving desert panorama or live video from either camera",
+        "Up to 5× zoom and a pause button for the animations",
+        "47 reference stills from 18 scenes",
+        "Local gallery for up to 9 captures",
+        "Download shots or share them on supported devices",
+        "Available in English and French",
+        "Installable from Settings and available offline after the first visit"
       ],
       "_source": "presquecool/apps",
       "_owner": "presquecool",
@@ -17815,9 +17934,9 @@
     {
       "id": "starwarscountdown",
       "name": "Star Wars Countdown",
-      "subtitle": "Sci-fi countdown timer",
-      "description": "A Star Wars countdown timer with a sci-fi target reticle visualization.",
-      "longDescription": "Star Wars Countdown is a countdown timer with a sci-fi target reticle visualization inspired by the Star Wars universe. Set your countdown, watch the reticle animate, and feel the tension build.",
+      "subtitle": "Count down on the Yavin radar",
+      "description": "Track Star Wars releases, conventions and Star Wars Day on a radar console inspired by the Battle of Yavin.",
+      "longDescription": "Choose an event and watch the red sector grow on the Death Star’s targeting display. A seven-segment clock counts down the days, hours, minutes and seconds. At local midnight, the console turns green and the timer starts counting up. Share a link before Star Wars Celebration and open it again later to see how long it’s been.",
       "icon": "https://presque.cool/starwarscountdown/icons/icon-512.png",
       "category": [
         "web",
@@ -17830,16 +17949,18 @@
       "github": "https://github.com/presquecool/starwarscountdown",
       "homepage": "https://presque.cool/starwarscountdown/",
       "screenshots": [
-        "https://raw.githubusercontent.com/presquecool/apps/main/docs/screenshots/starwarscountdown/countdown.jpg"
+        "https://raw.githubusercontent.com/presquecool/apps/main/docs/screenshots/starwarscountdown/countdown.jpg",
+        "https://raw.githubusercontent.com/presquecool/apps/main/docs/screenshots/starwarscountdown/mobile-elapsed.jpg"
       ],
       "language": "TypeScript",
       "features": [
-        "Target reticle with randomized edge patterns",
-        "Countdown timer to selected Star Wars dates",
-        "Animated edge toggle",
-        "Blinking indicator lights",
-        "Respects prefers-reduced-motion",
-        "Available in English, French, and German"
+        "35 events covering movies, series, games and fan celebrations",
+        "Animated Yavin radar with an orbital progress indicator",
+        "Previous and next event controls",
+        "A shareable link for each event in each language",
+        "High contrast and reduced motion",
+        "Available in English, French, and German",
+        "Installable and available offline after the first visit"
       ],
       "_source": "presquecool/apps",
       "_owner": "presquecool",
@@ -18081,8 +18202,8 @@
       "github": "https://github.com/f/textream",
       "homepage": "https://textream.fka.dev",
       "language": "Swift",
-      "stars": 4553,
-      "forks": 340,
+      "stars": 4554,
+      "forks": 341,
       "brew": "brew install f/textream/textream",
       "downloadUrl": "https://github.com/f/textream/releases/latest",
       "requirements": "macOS 15 Sequoia or later",
