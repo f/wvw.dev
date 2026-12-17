@@ -14481,7 +14481,7 @@
       "github": "https://github.com/f/git-rewrite-commits",
       "homepage": "https://blog.fka.dev/git-rewrite-commits/",
       "language": "TypeScript",
-      "stars": 1418,
+      "stars": 1419,
       "forks": 59,
       "installCommand": "npx git-rewrite-commits",
       "requirements": "Node.js, Git",
@@ -15481,7 +15481,7 @@
       "github": "https://github.com/f/mcptools",
       "homepage": null,
       "language": "Go",
-      "stars": 1637,
+      "stars": 1638,
       "forks": 136,
       "brew": "brew install f/mcptools/mcp",
       "requirements": "macOS, Linux, or Windows",
@@ -16661,8 +16661,8 @@
       "github": "https://github.com/f/prompts.chat",
       "homepage": "https://prompts.chat",
       "language": "TypeScript",
-      "stars": 180150,
-      "forks": 22873,
+      "stars": 180160,
+      "forks": 22871,
       "requirements": "Any modern browser",
       "features": [
         "151K+ GitHub stars",
@@ -16705,8 +16705,8 @@
       "homepage": "https://prompts.chat/book",
       "buyUrl": "https://donate.stripe.com/aFa8wO4NF2S96jDfn4dMI09",
       "language": "TypeScript",
-      "stars": 180150,
-      "forks": 22873,
+      "stars": 180160,
+      "forks": 22871,
       "requirements": "Any modern browser",
       "features": [
         "25 interactive chapters",
@@ -16767,7 +16767,7 @@
       "_store": "prompts.chat Extension",
       "_storeUrl": "",
       "developer": "Fatih Solhan",
-      "stars": 45,
+      "stars": 46,
       "forks": 8
     },
     {
