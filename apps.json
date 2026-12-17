@@ -669,7 +669,7 @@
       "_store": "Mustafa Ergisi",
       "_storeUrl": "",
       "developer": "Mustafa Ergisi",
-      "stars": 4110,
+      "stars": 4111,
       "forks": 659,
       "_generatedIcon": "https://raw.githubusercontent.com/f/wvw.dev/master/assets/icons/awesome-openclaw-agents.jpg"
     },
@@ -1572,7 +1572,7 @@
       "_store": "Mustafa Ergisi",
       "_storeUrl": "",
       "developer": "Mustafa Ergisi",
-      "stars": 4110,
+      "stars": 4111,
       "forks": 659,
       "_generatedIcon": "https://raw.githubusercontent.com/f/wvw.dev/master/assets/icons/crewclaw.jpg"
     },
@@ -15772,7 +15772,7 @@
       "platform": "Web",
       "requirements": "Any modern browser",
       "price": "Free",
-      "github": "https://github.com/presquecool/neon-gen",
+      "github": "https://github.com/presquecool/apps",
       "homepage": "https://presque.cool/neon-gen/",
       "screenshots": [
         "https://raw.githubusercontent.com/presquecool/apps/main/docs/screenshots/neon-gen/title-card-editor.jpg",
@@ -15792,7 +15792,9 @@
       "_developer": "Tristan Hubert",
       "_store": "presque.cool",
       "_storeUrl": "",
-      "developer": "Tristan Hubert"
+      "developer": "Tristan Hubert",
+      "stars": 0,
+      "forks": 0
     },
     {
       "id": "neon-time",
@@ -16661,8 +16663,8 @@
       "github": "https://github.com/f/prompts.chat",
       "homepage": "https://prompts.chat",
       "language": "TypeScript",
-      "stars": 180160,
-      "forks": 22871,
+      "stars": 180175,
+      "forks": 22874,
       "requirements": "Any modern browser",
       "features": [
         "151K+ GitHub stars",
@@ -16705,8 +16707,8 @@
       "homepage": "https://prompts.chat/book",
       "buyUrl": "https://donate.stripe.com/aFa8wO4NF2S96jDfn4dMI09",
       "language": "TypeScript",
-      "stars": 180160,
-      "forks": 22871,
+      "stars": 180175,
+      "forks": 22874,
       "requirements": "Any modern browser",
       "features": [
         "25 interactive chapters",
@@ -18202,7 +18204,7 @@
       "github": "https://github.com/f/textream",
       "homepage": "https://textream.fka.dev",
       "language": "Swift",
-      "stars": 4554,
+      "stars": 4555,
       "forks": 341,
       "brew": "brew install f/textream/textream",
       "downloadUrl": "https://github.com/f/textream/releases/latest",
@@ -18753,6 +18755,46 @@
       "stars": 1,
       "forks": 0,
       "_generatedIcon": "https://raw.githubusercontent.com/f/wvw.dev/master/assets/icons/worldmonitor.jpg"
+    },
+    {
+      "id": "wow-signal",
+      "name": "Wow! Signal",
+      "subtitle": "Animated prints from an alien computer",
+      "description": "Type a phrase and watch an alien instrument panel come to life on paper. Save a frame or export the whole loop as a GIF.",
+      "longDescription": "Try 06EQUJ50. A grid of blue faces blinks beside a field of moving lines. Switch to columns and the same phrase gives you a different arrangement of instruments. Lock the inks you like, then generate another signal. Share a link so someone else can open your print and experiment with their own settings.",
+      "icon": "https://presque.cool/wow-signal/icons/icon-512.png",
+      "category": [
+        "web",
+        "graphics-design",
+        "entertainment"
+      ],
+      "platform": "Web",
+      "requirements": "Any modern browser",
+      "price": "Free",
+      "github": "https://github.com/presquecool/apps",
+      "homepage": "https://presque.cool/wow-signal/",
+      "screenshots": [
+        "https://raw.githubusercontent.com/presquecool/apps/main/docs/screenshots/wow-signal/print-workshop.jpg",
+        "https://raw.githubusercontent.com/presquecool/apps/main/docs/screenshots/wow-signal/mobile-print-workshop.jpg"
+      ],
+      "language": "TypeScript",
+      "features": [
+        "Generate repeatable prints from a phrase or a seed",
+        "Choose from six ink pairs, four papers, four layouts and three density levels",
+        "Lock individual settings across prints",
+        "Share a link to the exact composition",
+        "Export a 2160 × 2160 PNG or a 720 × 720 animated GIF with a 12-second loop",
+        "Available in English and French",
+        "Installable and available offline after the first visit"
+      ],
+      "_source": "presquecool/apps",
+      "_owner": "presquecool",
+      "_developer": "Tristan Hubert",
+      "_store": "presque.cool",
+      "_storeUrl": "",
+      "developer": "Tristan Hubert",
+      "stars": 0,
+      "forks": 0
     },
     {
       "id": "wvw-desktop",
