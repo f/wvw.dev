@@ -565,7 +565,7 @@
       "_store": "TDD Works",
       "_storeUrl": "",
       "developer": "tddworks",
-      "stars": 406,
+      "stars": 407,
       "forks": 35
     },
     {
@@ -16784,7 +16784,7 @@
       "github": "https://github.com/f/prompts.chat",
       "homepage": "https://prompts.chat",
       "language": "TypeScript",
-      "stars": 180249,
+      "stars": 180285,
       "forks": 22872,
       "requirements": "Any modern browser",
       "features": [
@@ -16828,7 +16828,7 @@
       "homepage": "https://prompts.chat/book",
       "buyUrl": "https://donate.stripe.com/aFa8wO4NF2S96jDfn4dMI09",
       "language": "TypeScript",
-      "stars": 180249,
+      "stars": 180285,
       "forks": 22872,
       "requirements": "Any modern browser",
       "features": [
@@ -18348,6 +18348,44 @@
       "_store": "Appétit",
       "_storeUrl": "https://apps.fka.dev",
       "developer": "Fatih Kadir Akin"
+    },
+    {
+      "id": "trace",
+      "name": "Tracé",
+      "subtitle": "Draw a portrait with light and ink",
+      "description": "Turn a face and move the light. Watch black lines grow, break apart and join up again as the shadows shift.",
+      "longDescription": "Move the light across the nose and watch the shadow change sides. Adjust the spacing and weight of the ink, or switch to white lines on black. Save the portrait on your device, send someone a link they can edit or download a loop of the head turning.",
+      "icon": "https://presque.cool/trace/icons/icon-512.png",
+      "category": [
+        "web",
+        "graphics-design"
+      ],
+      "platform": "Web",
+      "requirements": "A browser with WebGL 2",
+      "price": "Free",
+      "github": "https://github.com/presquecool/apps",
+      "homepage": "https://presque.cool/trace/",
+      "screenshots": [
+        "https://raw.githubusercontent.com/presquecool/apps/main/docs/screenshots/trace/portrait-studio.jpg",
+        "https://raw.githubusercontent.com/presquecool/apps/main/docs/screenshots/trace/mobile-portrait-studio.jpg"
+      ],
+      "language": "TypeScript",
+      "features": [
+        "Adjust the face, perspective, lighting and ink",
+        "Save up to 24 portraits on your device and share editable links",
+        "Download an SVG or a square PNG at 540, 1080 or 2160 pixels",
+        "Animate the face or the light in a 48-frame GIF",
+        "Available in English and French",
+        "Works offline once the portrait model is cached"
+      ],
+      "_source": "presquecool/apps",
+      "_owner": "presquecool",
+      "_developer": "Tristan Hubert",
+      "_store": "presque.cool",
+      "_storeUrl": "",
+      "developer": "Tristan Hubert",
+      "stars": 0,
+      "forks": 0
     },
     {
       "id": "u2m-io",
