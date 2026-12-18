@@ -669,8 +669,8 @@
       "_store": "Mustafa Ergisi",
       "_storeUrl": "",
       "developer": "Mustafa Ergisi",
-      "stars": 4111,
-      "forks": 660,
+      "stars": 4113,
+      "forks": 661,
       "_generatedIcon": "https://raw.githubusercontent.com/f/wvw.dev/master/assets/icons/awesome-openclaw-agents.jpg"
     },
     {
@@ -1572,8 +1572,8 @@
       "_store": "Mustafa Ergisi",
       "_storeUrl": "",
       "developer": "Mustafa Ergisi",
-      "stars": 4111,
-      "forks": 660,
+      "stars": 4113,
+      "forks": 661,
       "_generatedIcon": "https://raw.githubusercontent.com/f/wvw.dev/master/assets/icons/crewclaw.jpg"
     },
     {
@@ -1773,6 +1773,47 @@
       "_storeUrl": "",
       "developer": "Tolsion",
       "stars": 2,
+      "forks": 0
+    },
+    {
+      "id": "diapo",
+      "name": "Diapo",
+      "subtitle": "Markdown slides you can edit on screen",
+      "description": "Write a presentation in Markdown or edit the words right on the slide. Present full screen and send the whole deck in a link.",
+      "longDescription": "The first slide says “Hello, Camille!” Click Camille and type your own name. Try a different color palette, drag a thumbnail to move a slide, then type three hyphens on a line to add another. The Markdown updates as you work. Diapo saves your projects in your browser. Anyone with the link can open the presentation and save a separate copy. No account required.",
+      "icon": "https://presque.cool/diapo/icons/icon-512.png",
+      "category": [
+        "web",
+        "productivity",
+        "education"
+      ],
+      "platform": "Web",
+      "requirements": "Any modern browser",
+      "price": "Free",
+      "github": "https://github.com/presquecool/apps",
+      "homepage": "https://presque.cool/diapo/",
+      "screenshots": [
+        "https://raw.githubusercontent.com/presquecool/apps/main/docs/screenshots/diapo/editor.jpg",
+        "https://raw.githubusercontent.com/presquecool/apps/main/docs/screenshots/diapo/mobile-editor.jpg"
+      ],
+      "language": "TypeScript",
+      "features": [
+        "Select text on a slide to apply bold, italics or strikethrough",
+        "Name color palettes and reuse them across slides",
+        "Choose a font for the deck or change it on a single slide",
+        "Count down to a date or set a timer for an exercise",
+        "Advance slides by hand, on a schedule or in a loop",
+        "Keep colors, fonts and timing settings when you copy the Markdown",
+        "Available in English and French",
+        "Works offline after the first visit"
+      ],
+      "_source": "presquecool/apps",
+      "_owner": "presquecool",
+      "_developer": "Tristan Hubert",
+      "_store": "presque.cool",
+      "_storeUrl": "",
+      "developer": "Tristan Hubert",
+      "stars": 0,
       "forks": 0
     },
     {
@@ -14871,6 +14912,45 @@
       "forks": 6
     },
     {
+      "id": "happybottts",
+      "name": "HappyBottts",
+      "subtitle": "Robot avatar workshop",
+      "description": "Try a pair of eyes, swap the antenna for horns and send a friend a link to your robot.",
+      "longDescription": "Build a robot from 53 parts drawn by Pablo Stanley for Bottts. Each thumbnail shows how a part looks on your robot. Lock the pieces you like and shuffle the rest. Save up to 24 designs on this device or download an avatar with a transparent background. The first prototype dates to May 2018. I rebuilt the editor in May 2023 and redesigned the workshop in May 2026.",
+      "icon": "https://presque.cool/happybottts/icons/icon-512.png",
+      "category": [
+        "web",
+        "graphics-design"
+      ],
+      "platform": "Web",
+      "requirements": "Any modern browser",
+      "price": "Free",
+      "github": "https://github.com/presquecool/apps",
+      "homepage": "https://presque.cool/happybottts/",
+      "screenshots": [
+        "https://raw.githubusercontent.com/presquecool/apps/main/docs/screenshots/happybottts/robot-workshop.jpg",
+        "https://raw.githubusercontent.com/presquecool/apps/main/docs/screenshots/happybottts/mobile-robot-workshop.jpg"
+      ],
+      "language": "TypeScript",
+      "features": [
+        "Six groups of parts, with artwork adapted for SVG by DiceBear",
+        "22 paint colors, custom colors and transparent backgrounds",
+        "Square, rounded and circular frames",
+        "Shareable links that reopen the same robot",
+        "SVG export and PNGs from 256 to 2,048 pixels",
+        "Available in English and French",
+        "Works offline after the first visit"
+      ],
+      "_source": "presquecool/apps",
+      "_owner": "presquecool",
+      "_developer": "Tristan Hubert",
+      "_store": "presque.cool",
+      "_storeUrl": "",
+      "developer": "Tristan Hubert",
+      "stars": 0,
+      "forks": 0
+    },
+    {
       "id": "hiretea",
       "name": "Hiretea",
       "subtitle": "Run technical assessments end to end.",
@@ -15146,6 +15226,47 @@
       "_store": "presque.cool",
       "_storeUrl": "",
       "developer": "Tristan Hubert"
+    },
+    {
+      "id": "koi-pond",
+      "name": "Koi Pond",
+      "subtitle": "A pond under the maples",
+      "description": "Tap the water and watch the koi turn as ripples spread between the lily pads. Set their pace or hide the controls.",
+      "longDescription": "Follow a single koi through a turn, from the tip of its nose to the last flick of its tail. Try three slow swimmers in open water or let two dozen weave between the lilies. Send a friend a link to the pond you made. It opens with the same arrangement and leaves their own preferences intact.",
+      "icon": "https://presque.cool/koi-pond/icons/icon-512.png",
+      "category": [
+        "web",
+        "entertainment",
+        "lifestyle"
+      ],
+      "platform": "Web",
+      "requirements": "Any modern browser",
+      "price": "Free",
+      "github": "https://github.com/presquecool/apps",
+      "homepage": "https://presque.cool/koi-pond/",
+      "screenshots": [
+        "https://raw.githubusercontent.com/presquecool/apps/main/docs/screenshots/koi-pond/pond.jpg",
+        "https://raw.githubusercontent.com/presquecool/apps/main/docs/screenshots/koi-pond/mobile-pond.jpg"
+      ],
+      "language": "TypeScript",
+      "features": [
+        "Set 3 to 24 koi swimming at one of three speeds",
+        "Tap or click the water to make ripples",
+        "Show or hide the lily pads",
+        "Pause the pond or hide the controls",
+        "Share the starting arrangement and pond settings by link",
+        "High contrast, reduced motion and keyboard controls",
+        "Available in English and French",
+        "Installable and available offline after the first visit"
+      ],
+      "_source": "presquecool/apps",
+      "_owner": "presquecool",
+      "_developer": "Tristan Hubert",
+      "_store": "presque.cool",
+      "_storeUrl": "",
+      "developer": "Tristan Hubert",
+      "stars": 0,
+      "forks": 0
     },
     {
       "id": "kpss",
@@ -16663,8 +16784,8 @@
       "github": "https://github.com/f/prompts.chat",
       "homepage": "https://prompts.chat",
       "language": "TypeScript",
-      "stars": 180235,
-      "forks": 22870,
+      "stars": 180249,
+      "forks": 22872,
       "requirements": "Any modern browser",
       "features": [
         "151K+ GitHub stars",
@@ -16707,8 +16828,8 @@
       "homepage": "https://prompts.chat/book",
       "buyUrl": "https://donate.stripe.com/aFa8wO4NF2S96jDfn4dMI09",
       "language": "TypeScript",
-      "stars": 180235,
-      "forks": 22870,
+      "stars": 180249,
+      "forks": 22872,
       "requirements": "Any modern browser",
       "features": [
         "25 interactive chapters",
@@ -18204,8 +18325,8 @@
       "github": "https://github.com/f/textream",
       "homepage": "https://textream.fka.dev",
       "language": "Swift",
-      "stars": 4559,
-      "forks": 341,
+      "stars": 4560,
+      "forks": 342,
       "brew": "brew install f/textream/textream",
       "downloadUrl": "https://github.com/f/textream/releases/latest",
       "requirements": "macOS 15 Sequoia or later",
