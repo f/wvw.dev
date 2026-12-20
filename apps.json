@@ -191,7 +191,7 @@
       "name": "Adulthood Simulator",
       "subtitle": "The infinite to-do list of adult life",
       "description": "A satirical infinite to-do list app simulating the burden of adult life.",
-      "longDescription": "Adulthood Simulator is a satirical infinite to-do list where tasks multiply faster than you can check them off. Every completed task spawns new ones. There is no winning, only coping. A darkly humorous take on modern life.",
+      "longDescription": "An endless to-do list about adult life. Check off a chore and another one takes its place. Your score goes up, but the number of tasks left stays the same.",
       "icon": "https://presque.cool/adulthood-simulator/icons/icon-512.png",
       "category": [
         "web",
@@ -670,7 +670,7 @@
       "_storeUrl": "",
       "developer": "Mustafa Ergisi",
       "stars": 4114,
-      "forks": 663,
+      "forks": 664,
       "_generatedIcon": "https://raw.githubusercontent.com/f/wvw.dev/master/assets/icons/awesome-openclaw-agents.jpg"
     },
     {
@@ -770,7 +770,7 @@
       "name": "Best Of",
       "subtitle": "Your year or your month on one receipt",
       "description": "Sum up your year, or your month, on a single printed receipt. One pick per category, then download it or share it by link.",
-      "longDescription": "Best Of sums up your year, or your month, on a printed receipt. Choose from 22 categories such as song, movie, book or favorite place, or add your own, write one pick per line with a detail under it, mark a favorite and sign it. The preview redraws as you type. Download the receipt, a square or a story image, or share it by link: the receipt travels in the address, nothing goes to a server.",
+      "longDescription": "Best Of sums up your year, or your month, on a printed receipt. Choose from 22 categories such as song, movie, book or favorite place, or add your own, write one pick per line with a detail under it, mark a favorite and sign it. The preview redraws as you type. Download the receipt, a square or a story image, or share it by link: the address contains the receipt. Anyone with the link can read it.",
       "icon": "https://presque.cool/best-of/icons/icon-512.png",
       "category": [
         "web",
@@ -793,7 +793,7 @@
         "A detail line and a favorite mark per pick",
         "Eight backdrops, transparent included",
         "Export as receipt, square 1080 x 1080 or story 1080 x 1920 PNG",
-        "Share by link, with no server and no account",
+        "Share a read-only link without an account",
         "Keyboard shortcuts and reduced motion support",
         "Bilingual (EN/FR)",
         "PWA with offline support"
@@ -898,6 +898,45 @@
       "_store": "My Apps",
       "_storeUrl": "https://apps.yurttutan.net",
       "developer": "Emrah Yurttutan"
+    },
+    {
+      "id": "bloop",
+      "name": "Bloop",
+      "subtitle": "A quiet aquarium",
+      "description": "Pick the fish, set the light and tap the water. The fish swim around your fingertip as the ripples spread.",
+      "longDescription": "Try a dozen guppies in clear water. Switch to moonlight and let a few angelfish join them. You can change the pace while you watch, then hide the controls. Send a friend a link to the aquarium you made. They can rearrange it without losing their own aquarium or changing their sound and motion settings.",
+      "icon": "https://presque.cool/bloop/icons/icon-512.png",
+      "category": [
+        "web",
+        "entertainment",
+        "lifestyle"
+      ],
+      "platform": "Web",
+      "requirements": "Any modern browser",
+      "price": "Free",
+      "github": "https://github.com/presquecool/bloop",
+      "homepage": "https://presque.cool/bloop/",
+      "screenshots": [
+        "https://raw.githubusercontent.com/presquecool/apps/main/docs/screenshots/bloop/aquarium.jpg",
+        "https://raw.githubusercontent.com/presquecool/apps/main/docs/screenshots/bloop/mobile-aquarium.jpg"
+      ],
+      "language": "TypeScript",
+      "features": [
+        "Choose 6 to 54 fish from 37 illustrated species",
+        "Switch between clear water, river light and moonlight",
+        "Adjust swimming speed, bubbles and sound",
+        "Pause the scene or hide the controls",
+        "Share your aquarium by link and keep your own settings",
+        "High contrast, reduced motion and keyboard controls",
+        "Available in English and French",
+        "Installable and available offline after the first visit"
+      ],
+      "_source": "presquecool/apps",
+      "_owner": "presquecool",
+      "_developer": "Tristan Hubert",
+      "_store": "presque.cool",
+      "_storeUrl": "",
+      "developer": "Tristan Hubert"
     },
     {
       "id": "booking-calendar",
@@ -1044,7 +1083,7 @@
       "name": "Caravan of Sidonia",
       "subtitle": "Procedural parallax landscape generator",
       "description": "A procedural parallax landscape generator. Click to explore new worlds.",
-      "longDescription": "Caravan of Sidonia is a procedural parallax landscape generator. Each click reveals a new world with layered scenery, shifting horizons, and unique color palettes. Explore an endless caravan of generated landscapes, save your favorites, and share them via URL.",
+      "longDescription": "Caravan of Sidonia is a procedural parallax landscape generator. Each click reveals a new world with layered scenery, shifting horizons, and unique color palettes. Copy the link to revisit a landscape or share it with someone else.",
       "icon": "https://presque.cool/caravan-of-sidonia/icons/icon-512.png",
       "category": [
         "web",
@@ -1067,7 +1106,7 @@
         "Shareable landscapes via URL",
         "Integrated radio stations (Dreamscapes, Chillwave, Lofi)",
         "Available in English, French, and German",
-        "PWA with offline support"
+        "The app works offline. The radio needs an internet connection."
       ],
       "_source": "presquecool/apps",
       "_owner": "presquecool",
@@ -1238,6 +1277,48 @@
       "_store": "My Apps",
       "_storeUrl": "https://apps.yurttutan.net",
       "developer": "Emrah Yurttutan"
+    },
+    {
+      "id": "clack",
+      "name": "Clack///",
+      "subtitle": "A wall of 132 flaps and a dot matrix",
+      "description": "Draw a sunrise on a wall of flipping tiles. Type a welcome message or show six world clocks on your TV. Use your phone as the remote.",
+      "longDescription": "Clack/// opens in Wall mode. Paint a heart in red or write WELCOME HOME, SAM! across the black flaps. Switch to Station and change PLATFORM 07 to PLATFORM 08. One click. Change it back and the drum has to go all the way around. In Matrix mode, pick six cities and watch the minutes roll up in orange dots.",
+      "icon": "https://presque.cool/clack/icons/icon-512.png",
+      "category": [
+        "web",
+        "utilities",
+        "entertainment"
+      ],
+      "platform": "Web",
+      "requirements": "A modern browser. Remote control requires a network connection and WebRTC.",
+      "price": "Free",
+      "github": "https://github.com/presquecool/clack",
+      "homepage": "https://presque.cool/clack/",
+      "screenshots": [
+        "https://raw.githubusercontent.com/presquecool/apps/main/docs/screenshots/clack/split-flap.jpg",
+        "https://raw.githubusercontent.com/presquecool/apps/main/docs/screenshots/clack/matrix.jpg",
+        "https://raw.githubusercontent.com/presquecool/apps/main/docs/screenshots/clack/station.jpg",
+        "https://raw.githubusercontent.com/presquecool/apps/main/docs/screenshots/clack/drawing.jpg",
+        "https://raw.githubusercontent.com/presquecool/apps/main/docs/screenshots/clack/mobile-compose.jpg",
+        "https://raw.githubusercontent.com/presquecool/apps/main/docs/screenshots/clack/mobile-wall.jpg"
+      ],
+      "language": "TypeScript",
+      "features": [
+        "Write up to six lines of 22 characters each",
+        "Draw with eight colors or edit a pattern",
+        "Choose six of 39 cities and a 12-hour or 24-hour clock",
+        "Adjust the speed, delay between tiles and sound volume",
+        "Pair one phone at a time and approve it on the TV",
+        "Use the local board offline after the first visit",
+        "Available in English and French"
+      ],
+      "_source": "presquecool/apps",
+      "_owner": "presquecool",
+      "_developer": "Tristan Hubert",
+      "_store": "presque.cool",
+      "_storeUrl": "",
+      "developer": "Tristan Hubert"
     },
     {
       "id": "claude-board",
@@ -1573,7 +1654,7 @@
       "_storeUrl": "",
       "developer": "Mustafa Ergisi",
       "stars": 4114,
-      "forks": 663,
+      "forks": 664,
       "_generatedIcon": "https://raw.githubusercontent.com/f/wvw.dev/master/assets/icons/crewclaw.jpg"
     },
     {
@@ -1819,9 +1900,9 @@
     {
       "id": "dice-roller",
       "name": "Dice Roller",
-      "subtitle": "Provably fair dice for tabletop RPGs",
-      "description": "Dice roller for tabletop RPGs. Rich notation parser, roll history, and provably fair verification.",
-      "longDescription": "Dice Roller is a professional dice rolling app for tabletop RPGs. Rich notation parser supports keep/drop, rerolls, sorting, and tags. Full roll history with provably fair SHA-256 verification. Multilingual (EN/FR), multiple themes.",
+      "subtitle": "Tabletop dice with a roll history",
+      "description": "Roll dice for tabletop RPGs, save presets and recalculate past rolls from their recorded inputs.",
+      "longDescription": "Keep or drop dice, reroll, sort results and tag rolls. Recalculate a saved roll and compare SHA-256 hashes to check that the recorded inputs and result agree. This cannot prove fairness to another player.",
       "icon": "https://presque.cool/dice/icons/icon-512.png",
       "category": [
         "web",
@@ -1841,7 +1922,7 @@
       "features": [
         "Full dice notation parser (d4-d100)",
         "Keep/drop and reroll operators",
-        "Provably fair SHA-256 verification",
+        "SHA-256 consistency checks for saved rolls",
         "Intelligent autocomplete",
         "Filterable roll history",
         "Dice presets for quick access",
@@ -2215,9 +2296,9 @@
     {
       "id": "dot365",
       "name": "dot365",
-      "subtitle": "A year in 365 dots",
-      "description": "Interactive time visualization — a year in points.",
-      "longDescription": "dot365 is an interactive time visualization that represents a full year as 365 points. Each dot marks a day, filling in as the year progresses. Watch time take shape, reflect on the days behind and ahead.",
+      "subtitle": "One dot for each day of the year",
+      "description": "Watch the year fill up one day at a time.",
+      "longDescription": "dot365 is an interactive time visualization that represents a full year as 365 dots, or 366 in a leap year. Each dot marks a day, filling in as the year progresses. Watch time take shape, reflect on the days behind and ahead.",
       "icon": "https://presque.cool/dot365/icons/icon-512.png",
       "category": [
         "web",
@@ -14772,8 +14853,8 @@
       "id": "growing-everyday",
       "name": "Growing Everyday",
       "subtitle": "A digital garden growing in real time",
-      "description": "A digital garden growing in real time. One new flower per year since 2023, each taking 365 days to fully bloom.",
-      "longDescription": "Growing Everyday is a digital garden that grows in real time. One new flower appears each year since 2023, and each flower takes a full 365 days to bloom completely. Watch your garden evolve day by day.",
+      "description": "A digital garden growing in real time. One new flower per year since 2023, each taking a year to fully bloom.",
+      "longDescription": "Growing Everyday is a digital garden that grows in real time. One new flower appears each year since 2023, and each flower takes a full year to bloom completely. Watch your garden evolve day by day.",
       "icon": "https://presque.cool/growing-everyday/icons/icon-512.png",
       "category": [
         "web",
@@ -14791,7 +14872,7 @@
       "language": "TypeScript",
       "features": [
         "One new flower per year since 2023",
-        "365-day bloom cycle with ease-in growth curves",
+        "Annual bloom cycle with ease-in growth curves",
         "Procedural plant growth algorithms",
         "Save gardens to local library",
         "Export as PNG",
@@ -15153,8 +15234,8 @@
       "id": "kao-z",
       "name": "Kao-Z",
       "subtitle": "Japanese-inspired avatar generator",
-      "description": "Japanese-inspired avatar generator with 828 SVG elements across 12 categories. 5-channel color system, URL sharing, PNG/SVG export.",
-      "longDescription": "Kao-Z is a Japanese-inspired avatar generator with 828 hand-crafted SVG elements across 12 categories. Customize faces, hair, eyes, accessories, and more with a 5-channel color system. Share via compact binary URL encoding, or export as PNG or SVG.",
+      "description": "Japanese-inspired avatar generator with 3,598 SVG elements across 12 categories. 5-channel color system, URL sharing, PNG/SVG export.",
+      "longDescription": "Kao-Z is a Japanese-inspired avatar generator with 3,598 hand-crafted SVG elements across 12 categories. Customize faces, hair, eyes, accessories, and more with a 5-channel color system. Share via compact binary URL encoding, or export as PNG or SVG.",
       "icon": "https://presque.cool/kao-z/icons/icon-512.png",
       "category": [
         "web",
@@ -15171,7 +15252,7 @@
       ],
       "language": "TypeScript",
       "features": [
-        "828 SVG elements across 12 customization categories",
+        "3,598 SVG elements across 12 customization categories",
         "5-channel color system with 36 presets",
         "Position controls: X/Y offset, zoom, closeup mode",
         "9 avatar save slots with local persistence",
@@ -15190,9 +15271,9 @@
     {
       "id": "keyb60",
       "name": "Keyb60",
-      "subtitle": "60-second typing speed test",
-      "description": "A typewriter-themed 60-second typing speed test with real-time WPM, accuracy tracking and virtual keyboard.",
-      "longDescription": "Keyb60 is a typewriter-themed 60-second typing speed test. Measure your words per minute and accuracy in real time with a virtual keyboard overlay. Clean retro aesthetic, instant feedback, no distractions.",
+      "subtitle": "Timed or untimed typing practice",
+      "description": "A typing speed test with a 60-second default, adjustable duration and an untimed mode.",
+      "longDescription": "A typing speed test with a 60-second default, adjustable duration and an untimed mode. Track your words per minute and accuracy as you type. A virtual keyboard shows each keystroke.",
       "icon": "https://presque.cool/keyb60/icons/icon-512.png",
       "category": [
         "web",
@@ -15210,7 +15291,7 @@
       ],
       "language": "TypeScript",
       "features": [
-        "Configurable timer (15s/30s/60s/120s)",
+        "Timed tests of 15, 30, 60 or 120 seconds and untimed practice",
         "Real-time WPM and accuracy tracking",
         "Keychron K2 virtual keyboard with key press feedback",
         "AZERTY (French) and QWERTY (English) layouts",
@@ -15218,7 +15299,7 @@
         "Mechanical keypress sounds with volume control",
         "Share results via native share or clipboard",
         "Bilingual (EN/FR)",
-        "PWA with offline support"
+        "The app works offline. The radio needs an internet connection."
       ],
       "_source": "presquecool/apps",
       "_owner": "presquecool",
@@ -15547,9 +15628,9 @@
       "id": "marvel-archive",
       "name": "Marvel Archive",
       "subtitle": "The Marvel Comics catalog, year by year",
-      "description": "Unofficial archive of 30,000+ Marvel Comics issues, 3,900+ series, and 4,300+ creators (1965-2025).",
-      "longDescription": "Marvel Archive is an unofficial static archive cataloging 30,000+ Marvel Comics issues, 3,900+ series, and 4,300+ creators from 1965 to 2025. Browse by year, series, or creator. Full-text search powered by Pagefind. Data sourced from the defunct Marvel Developer API, preserved for research and educational purposes.",
-      "icon": "https://presque.cool/marvel-archive/icons/icon-512.png",
+      "description": "Browse more than 35,000 Marvel comic issues from 1965 to 2025 by year, series or creator.",
+      "longDescription": "Marvel Comics Archive is an unofficial archive of more than 35,000 Marvel comic issues from 1965 to 2025. Browse by year, series or creator. Recent releases from Metron appear in a separate list.",
+      "icon": "https://marvelcomicsarchive.com/icons/icon-512.png",
       "category": [
         "web",
         "entertainment",
@@ -15559,19 +15640,19 @@
       "requirements": "Any modern browser",
       "price": "Free",
       "github": "https://github.com/presquecool/marvel-archive",
-      "homepage": "https://presque.cool/marvel-archive/",
+      "homepage": "https://marvelcomicsarchive.com/",
       "screenshots": [
         "https://raw.githubusercontent.com/presquecool/apps/main/docs/screenshots/marvel-archive/01-comics-catalog.jpg"
       ],
       "language": "TypeScript",
       "features": [
-        "30,000+ comic issues indexed",
-        "3,900+ series, 4,300+ creators",
+        "35,000+ comic issues indexed",
+        "Indexes of series and creators",
         "Coverage from 1965 to 2025",
         "Browse by year, series, or creator",
         "Full-text search powered by Pagefind",
         "Available in English",
-        "Data from the defunct Marvel Developer API",
+        "Historical data from the Marvel Developer API and a separate list of recent releases from Metron",
         "PWA with offline support"
       ],
       "_source": "presquecool/apps",
@@ -16001,7 +16082,7 @@
       "name": "Nexus",
       "subtitle": "Path-building strategy game for two",
       "description": "Path-building strategy game for two players. Build networks, place nodes, and connect edges to win.",
-      "longDescription": "Nexus is a path-building strategy game for two players. Build networks by placing nodes and connecting edges on a shared board. Outmaneuver your opponent by creating longer chains and controlling key positions. Simple rules, deep strategy.",
+      "longDescription": "Take turns placing tiles to connect your side of the board to the opposite edge. Play on one device, challenge the computer or connect to another player online through PeerJS.",
       "icon": "https://presque.cool/nexus/icons/icon-512.png",
       "category": [
         "web",
@@ -16023,7 +16104,7 @@
         "Nodes can override opponent flux tiles",
         "Victory by connecting your edge to the opposite side",
         "Available in English, French, and German",
-        "PWA with offline support"
+        "Offline play on one device or against the computer"
       ],
       "_source": "presquecool/apps",
       "_owner": "presquecool",
@@ -16102,7 +16183,7 @@
         "Save landscapes as PNG",
         "Shareable via URL",
         "Available in English, French, and German",
-        "PWA with offline support"
+        "The app works offline. The radio needs an internet connection."
       ],
       "_source": "presquecool/apps",
       "_owner": "presquecool",
@@ -16537,9 +16618,9 @@
     {
       "id": "pokecodex",
       "name": "PokeCodex",
-      "subtitle": "Interactive Pokedex powered by PokeAPI",
-      "description": "Interactive PokeCodex powered by PokeAPI. Browse, search, and discover all Pokemon with stats, types, abilities, and evolutions.",
-      "longDescription": "PokeCodex is an interactive Pokedex powered by PokeAPI. Browse, search, and discover all Pokemon with detailed stats, types, abilities, and evolution chains. Filter by generation, type, or name. Clean interface, fast search, works offline.",
+      "subtitle": "A Pokédex built from a local copy of PokéAPI",
+      "description": "Search Pokémon by name or number and follow their evolutions using a local copy of PokéAPI data. Entries you have already opened are available offline.",
+      "longDescription": "PokéCodex uses a local copy of PokéAPI data. Search for a Pokémon by name or number, filter by type and follow evolution chains. You can reopen previously viewed entries offline.",
       "icon": "https://presque.cool/pokecodex/icons/icon-512.png",
       "category": [
         "web",
@@ -16557,13 +16638,13 @@
       ],
       "language": "TypeScript",
       "features": [
-        "Browse all Pokemon with infinite scroll",
+        "Browse Pokémon with infinite scroll",
         "Search by name or number with autocomplete",
         "Filter by type (single or dual type)",
         "Detailed view: stats, evolution chain, type matchups, abilities",
         "Stats radar chart visualization",
         "Available in English, French, and German",
-        "PWA with offline support"
+        "Offline access to previously opened entries"
       ],
       "_source": "presquecool/apps",
       "_owner": "presquecool",
@@ -16784,8 +16865,8 @@
       "github": "https://github.com/f/prompts.chat",
       "homepage": "https://prompts.chat",
       "language": "TypeScript",
-      "stars": 180394,
-      "forks": 22883,
+      "stars": 180408,
+      "forks": 22884,
       "requirements": "Any modern browser",
       "features": [
         "151K+ GitHub stars",
@@ -16828,8 +16909,8 @@
       "homepage": "https://prompts.chat/book",
       "buyUrl": "https://donate.stripe.com/aFa8wO4NF2S96jDfn4dMI09",
       "language": "TypeScript",
-      "stars": 180394,
-      "forks": 22883,
+      "stars": 180408,
+      "forks": 22884,
       "requirements": "Any modern browser",
       "features": [
         "25 interactive chapters",
@@ -17342,6 +17423,45 @@
       "developer": "Selim Enes"
     },
     {
+      "id": "road-rage",
+      "name": "Road Rage",
+      "subtitle": "Four lanes. One crash ends the run.",
+      "description": "The car with the two ivory stripes is yours. Slip past traffic for extra points, then try the same stretch of highway again to beat your score.",
+      "longDescription": "You're about to pass a car when its turn signal starts blinking. Brake and let it in, or squeeze through the gap? Every 500 metres the traffic gets heavier and the pace picks up. Rain makes it harder to stop. After a crash, replay the road to find out what would have happened if you'd changed lanes a little earlier.",
+      "icon": "https://presque.cool/road-rage/icons/icon-512.png",
+      "category": [
+        "web",
+        "games"
+      ],
+      "platform": "Web",
+      "requirements": "A WebGL 2 browser with a keyboard or touch screen",
+      "price": "Free",
+      "github": "https://github.com/presquecool/road-rage",
+      "homepage": "https://presque.cool/road-rage/",
+      "screenshots": [
+        "https://raw.githubusercontent.com/presquecool/apps/main/docs/screenshots/road-rage/highway.jpg",
+        "https://raw.githubusercontent.com/presquecool/apps/main/docs/screenshots/road-rage/mobile-highway.jpg",
+        "https://raw.githubusercontent.com/presquecool/apps/main/docs/screenshots/road-rage/mobile-night.jpg"
+      ],
+      "language": "TypeScript",
+      "features": [
+        "Earn points for distance, overtakes and close passes",
+        "Replay the same traffic or start on a new road",
+        "Drive through daylight, night, rain and fog",
+        "Steer with a keyboard, touch buttons or swipes",
+        "Choose a paint colour and turn on the optional internet radio",
+        "High contrast and reduced motion settings",
+        "Available in English and French",
+        "Play offline once the game is cached. Radio requires a connection."
+      ],
+      "_source": "presquecool/apps",
+      "_owner": "presquecool",
+      "_developer": "Tristan Hubert",
+      "_store": "presque.cool",
+      "_storeUrl": "",
+      "developer": "Tristan Hubert"
+    },
+    {
       "id": "rolecraft",
       "name": "RoleCraft",
       "subtitle": "The package manager for AI agents",
@@ -17574,8 +17694,8 @@
       "id": "seedmoji",
       "name": "Seedmoji",
       "subtitle": "Deterministic ASCII avatar generator",
-      "description": "Deterministic ASCII avatar generator. Same seed, same face. Always. No API, no storage, works offline.",
-      "longDescription": "Seedmoji is a deterministic ASCII avatar generator. Enter any seed and get a unique face rendered from text characters. Same seed always produces the same face. No API calls, no storage, everything runs locally.",
+      "description": "Turn text into an ASCII avatar. The same text gives you the same face, even offline.",
+      "longDescription": "Turn any text into an ASCII avatar, even offline. The same text gives you the same face. Your browser remembers your theme and language on this device. Shared links contain the text you entered.",
       "icon": "https://presque.cool/seedmoji/icons/icon-512.png",
       "category": [
         "web",
@@ -17596,7 +17716,7 @@
         "First character of seed becomes the avatar's mouth",
         "Multiple shapes: square, squircle, round",
         "Export as PNG (multiple sizes) or SVG",
-        "SVG API endpoint for direct integration",
+        "Avatars rendered in the browser",
         "Shareable via URL hash",
         "Available in English, French, and German",
         "PWA with offline support"
@@ -17613,7 +17733,7 @@
       "name": "Seedoku",
       "subtitle": "Daily harvest placement puzzle",
       "description": "A placement puzzle on a 3x3 grid. Crops, boosters, and synergies between the two. A new puzzle every day.",
-      "longDescription": "Seedoku is a daily placement puzzle on a 3x3 grid. Each day, arrange a hand of 6 tiles (crops and boosters) across 8 available cells. Maximize your harvest score by exploiting synergies: potato scores more in corners, pumpkin wants the center, rice needs an adjacent sprinkler. Boosters don't score themselves but apply effects to neighbors. The theoretical maximum is computed by brute-force DFS to produce a grade from D to S.",
+      "longDescription": "Arrange four crops and two boosters on a 3 × 3 board. One rock leaves eight spaces to choose from. The daily hand draws from nine crops and five boosters. Your grade ranges from F to S and compares your harvest with the best possible layout.",
       "icon": "https://presque.cool/seedoku/icons/icon-512.png",
       "category": [
         "web",
@@ -17632,12 +17752,12 @@
       "features": [
         "Daily puzzle, same for all players",
         "3x3 grid with 8 cells (one blocked by a rock)",
-        "6 unique crops with placement rules (potato, pumpkin, rice, mushroom, berry-bush)",
-        "3 boosters with neighbor effects (sprinkler, sun, chilli)",
+        "Four crop tiles per puzzle, drawn from nine crops",
+        "Two booster tiles per puzzle, drawn from five boosters",
         "Real-time score preview while dragging",
         "Sequential harvest animation with per-step sounds",
         "Undo system",
-        "Grades from D to S based on theoretical maximum",
+        "Grades from F to S based on theoretical maximum",
         "Date navigation to replay past puzzles",
         "Shareable result link",
         "Available in English, French, and German",
@@ -17795,7 +17915,7 @@
       "id": "slide-sorcery",
       "name": "Slide & Sorcery",
       "subtitle": "4x4 dungeon crawler inspired by 2048",
-      "description": "A 4x4 grid dungeon crawler inspired by 2048. Every tile slide triggers combat, combos, and survival decisions.",
+      "description": "Slide the tiles of a 4×4 dungeon to guide your wizard. Each swipe moves the whole board. Line up loot and dodge monsters as you plan your next move.",
       "longDescription": "Slide & Sorcery is a 4x4 grid dungeon crawler inspired by 2048 and Threes. One swipe moves every tile at once, chaining explosions, counter-attacks, and combo streaks. Between runs, collected gold can buy one blessing for the next run (starter bomb, starter sword, +1 max HP, +10% combo). The game uses a pure TypeScript engine decoupled from React, procedural audio via Web Audio API, and a pity system to smooth RNG spikes.",
       "icon": "https://presque.cool/slide-sorcery/icons/icon-192.png",
       "category": [
@@ -18325,8 +18445,8 @@
       "github": "https://github.com/f/textream",
       "homepage": "https://textream.fka.dev",
       "language": "Swift",
-      "stars": 4565,
-      "forks": 344,
+      "stars": 4567,
+      "forks": 345,
       "brew": "brew install f/textream/textream",
       "downloadUrl": "https://github.com/f/textream/releases/latest",
       "requirements": "macOS 15 Sequoia or later",
@@ -18634,7 +18754,7 @@
         "Warden section with narrative hooks, features, and mysteries",
         "SVG planet visualization with layered rendering",
         "4 color themes (green, blue, red, amber)",
-        "Seed-based URL sharing (permanent links, no backend)",
+        "Share a link that includes the planet seed",
         "Warden/Player view distinction in shared links",
         "Per-field re-rolls without full regeneration",
         "Bilingual (EN/FR)",
@@ -18686,6 +18806,47 @@
       "_store": "presque.cool",
       "_storeUrl": "",
       "developer": "Tristan Hubert"
+    },
+    {
+      "id": "voidvector",
+      "name": "Void Vector",
+      "subtitle": "Vector planets from an orbital observatory",
+      "description": "Compose a planet with its rings, moons and palette behind a cockpit reticle. Download it as an SVG or a PNG.",
+      "longDescription": "Start with VELA-639, a mint planet covered in craters. Press N and another world takes its place. Turn it into a gas giant, tilt its rings or give it a third moon. The cockpit stays on your screen: the file you download holds the planet and its sky. Send a link and the same planet opens, down to your last change.",
+      "icon": "https://presque.cool/voidvector/icons/icon-512.png",
+      "category": [
+        "web",
+        "graphics-design",
+        "entertainment"
+      ],
+      "platform": "Web",
+      "requirements": "Any modern browser",
+      "price": "Free",
+      "github": "https://github.com/presquecool/apps",
+      "homepage": "https://presque.cool/voidvector/",
+      "screenshots": [
+        "https://raw.githubusercontent.com/presquecool/apps/main/docs/screenshots/voidvector/observatory.jpg",
+        "https://raw.githubusercontent.com/presquecool/apps/main/docs/screenshots/voidvector/mobile-observatory.jpg"
+      ],
+      "language": "TypeScript",
+      "features": [
+        "Draw planets from six surfaces and six palettes",
+        "Adjust rings, ring tilt, moons, atmosphere and surface detail",
+        "Choose a starry, plain or transparent background",
+        "Export an editable SVG or a PNG up to 2048 × 2048",
+        "Share a link to the exact planet",
+        "Save up to 24 planets in your browser",
+        "Available in English, French and German",
+        "Installable and available offline after the first visit"
+      ],
+      "_source": "presquecool/apps",
+      "_owner": "presquecool",
+      "_developer": "Tristan Hubert",
+      "_store": "presque.cool",
+      "_storeUrl": "",
+      "developer": "Tristan Hubert",
+      "stars": 0,
+      "forks": 0
     },
     {
       "id": "vynix",
@@ -18789,7 +18950,7 @@
       "_storeUrl": "",
       "developer": "Fatih Kan",
       "stars": 83,
-      "forks": 10
+      "forks": 9
     },
     {
       "id": "whisperwrap",
