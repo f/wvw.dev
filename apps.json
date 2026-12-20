@@ -565,7 +565,7 @@
       "_store": "TDD Works",
       "_storeUrl": "",
       "developer": "tddworks",
-      "stars": 407,
+      "stars": 408,
       "forks": 35
     },
     {
@@ -669,8 +669,8 @@
       "_store": "Mustafa Ergisi",
       "_storeUrl": "",
       "developer": "Mustafa Ergisi",
-      "stars": 4113,
-      "forks": 662,
+      "stars": 4114,
+      "forks": 663,
       "_generatedIcon": "https://raw.githubusercontent.com/f/wvw.dev/master/assets/icons/awesome-openclaw-agents.jpg"
     },
     {
@@ -1572,8 +1572,8 @@
       "_store": "Mustafa Ergisi",
       "_storeUrl": "",
       "developer": "Mustafa Ergisi",
-      "stars": 4113,
-      "forks": 662,
+      "stars": 4114,
+      "forks": 663,
       "_generatedIcon": "https://raw.githubusercontent.com/f/wvw.dev/master/assets/icons/crewclaw.jpg"
     },
     {
@@ -15082,7 +15082,7 @@
       "github": "https://github.com/f/istanbul",
       "homepage": null,
       "language": "Swift",
-      "stars": 19,
+      "stars": 20,
       "forks": 6,
       "brew": "brew install f/tap/istanbul",
       "downloadUrl": "https://github.com/f/istanbul/releases/latest",
@@ -16784,7 +16784,7 @@
       "github": "https://github.com/f/prompts.chat",
       "homepage": "https://prompts.chat",
       "language": "TypeScript",
-      "stars": 180378,
+      "stars": 180384,
       "forks": 22884,
       "requirements": "Any modern browser",
       "features": [
@@ -16828,7 +16828,7 @@
       "homepage": "https://prompts.chat/book",
       "buyUrl": "https://donate.stripe.com/aFa8wO4NF2S96jDfn4dMI09",
       "language": "TypeScript",
-      "stars": 180378,
+      "stars": 180384,
       "forks": 22884,
       "requirements": "Any modern browser",
       "features": [
