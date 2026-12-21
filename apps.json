@@ -14815,6 +14815,44 @@
       "_storeUrl": "https://apps.sametcc.me"
     },
     {
+      "id": "gravity-shift",
+      "name": "Gravity Shift",
+      "subtitle": "Turn the room. Keep the crate between you and the laser.",
+      "description": "Guide a robot to the yellow airlock in 30 gravity puzzles. Each quarter turn sends the robot and every loose crate tumbling together.",
+      "longDescription": "A crate makes a good shield until you turn the room and it falls away. Push it into the beam, climb onto it or use a wall to keep it in place. The first room takes two moves. By the time you reach the Gravity Core, you’ll be planning where three crates will land. Undo a bad fall, even after a laser hit, or ask for one move from your current position.",
+      "icon": "https://presque.cool/gravity-shift/icons/icon-512.png",
+      "category": [
+        "web",
+        "games"
+      ],
+      "platform": "Web",
+      "requirements": "Any modern browser",
+      "price": "Free",
+      "github": "https://github.com/presquecool/gravity-shift",
+      "homepage": "https://presque.cool/gravity-shift/",
+      "screenshots": [
+        "https://raw.githubusercontent.com/presquecool/apps/main/docs/screenshots/gravity-shift/core-airlock.jpg",
+        "https://raw.githubusercontent.com/presquecool/apps/main/docs/screenshots/gravity-shift/scaffold.jpg",
+        "https://raw.githubusercontent.com/presquecool/apps/main/docs/screenshots/gravity-shift/mobile-chain-reaction.jpg"
+      ],
+      "language": "TypeScript",
+      "features": [
+        "30 puzzles across five sectors of Axis Station",
+        "Undo up to 50 moves, including a fall into a laser",
+        "Hints based on the current positions of the robot and crates",
+        "Share a room with someone who has unlocked it",
+        "Keyboard and touch controls, high contrast and reduced motion",
+        "Available in English, French and German",
+        "Installable and playable offline after the first visit"
+      ],
+      "_source": "presquecool/apps",
+      "_owner": "presquecool",
+      "_developer": "Tristan Hubert",
+      "_store": "presque.cool",
+      "_storeUrl": "",
+      "developer": "Tristan Hubert"
+    },
+    {
       "id": "grid4",
       "name": "Grid4",
       "subtitle": "Minimalist 4x4 puzzle card game",
@@ -16946,7 +16984,7 @@
       "github": "https://github.com/f/prompts.chat",
       "homepage": "https://prompts.chat",
       "language": "TypeScript",
-      "stars": 180428,
+      "stars": 180439,
       "forks": 22886,
       "requirements": "Any modern browser",
       "features": [
@@ -16990,7 +17028,7 @@
       "homepage": "https://prompts.chat/book",
       "buyUrl": "https://donate.stripe.com/aFa8wO4NF2S96jDfn4dMI09",
       "language": "TypeScript",
-      "stars": 180428,
+      "stars": 180439,
       "forks": 22886,
       "requirements": "Any modern browser",
       "features": [
@@ -17100,6 +17138,45 @@
       "developer": "Dogancan Mavideniz",
       "stars": 39,
       "forks": 2
+    },
+    {
+      "id": "puzzle-gallery",
+      "name": "Puzzle Gallery",
+      "subtitle": "Painted by logic",
+      "description": "Match colours along edges and at corners to finish a geometric painting, then hang it in your gallery.",
+      "longDescription": "Four pieces make a red circle on a blue and white canvas. Finish the first painting and you’ll recognise the app icon. Thirty paintings hang across three rooms, and each one can be solved by deduction alone. Stars open the next room. Finish without a hint or a second thought and the painting earns the Perfect mark. Send a friend the link with your time to beat.",
+      "icon": "https://presque.cool/puzzle-gallery/icons/icon-512.png",
+      "category": [
+        "web",
+        "games",
+        "graphics-design"
+      ],
+      "platform": "Web",
+      "requirements": "Any modern browser",
+      "price": "Free",
+      "github": "https://github.com/presquecool/puzzle-gallery",
+      "homepage": "https://presque.cool/puzzle-gallery/",
+      "screenshots": [
+        "https://raw.githubusercontent.com/presquecool/apps/main/docs/screenshots/puzzle-gallery/studio.jpg",
+        "https://raw.githubusercontent.com/presquecool/apps/main/docs/screenshots/puzzle-gallery/gallery.jpg",
+        "https://raw.githubusercontent.com/presquecool/apps/main/docs/screenshots/puzzle-gallery/mobile-perfect.jpg"
+      ],
+      "language": "TypeScript",
+      "features": [
+        "Solve 30 paintings across three gallery rooms",
+        "Earn up to three stars per painting, and the Perfect mark with no hints or corrections",
+        "Challenge a friend with a link that carries your time",
+        "Use pattern guides to tell colours apart",
+        "Save a painting as a PNG, framed or on its own, or as a phone wallpaper",
+        "Play offline after the first visit",
+        "Available in English and French"
+      ],
+      "_source": "presquecool/apps",
+      "_owner": "presquecool",
+      "_developer": "Tristan Hubert",
+      "_store": "presque.cool",
+      "_storeUrl": "",
+      "developer": "Tristan Hubert"
     },
     {
       "id": "quill",
