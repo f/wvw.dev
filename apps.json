@@ -2000,7 +2000,7 @@
       "github": "https://github.com/DodoApps/dodoclip",
       "homepage": null,
       "language": "Swift",
-      "stars": 91,
+      "stars": 90,
       "forks": 6,
       "downloadUrl": null,
       "requirements": "macOS 14.0 or later",
@@ -16984,8 +16984,8 @@
       "github": "https://github.com/f/prompts.chat",
       "homepage": "https://prompts.chat",
       "language": "TypeScript",
-      "stars": 180451,
-      "forks": 22886,
+      "stars": 180461,
+      "forks": 22890,
       "requirements": "Any modern browser",
       "features": [
         "151K+ GitHub stars",
@@ -17028,8 +17028,8 @@
       "homepage": "https://prompts.chat/book",
       "buyUrl": "https://donate.stripe.com/aFa8wO4NF2S96jDfn4dMI09",
       "language": "TypeScript",
-      "stars": 180451,
-      "forks": 22886,
+      "stars": 180461,
+      "forks": 22890,
       "requirements": "Any modern browser",
       "features": [
         "25 interactive chapters",
@@ -17662,7 +17662,7 @@
       "_store": "RoleCraft",
       "_storeUrl": "",
       "developer": "Samet ÇELİKBIÇAK",
-      "stars": 99,
+      "stars": 98,
       "forks": 42
     },
     {
@@ -18407,6 +18407,45 @@
       "_store": "Phil's Apps",
       "_storeUrl": "https://philipbrocoum.com",
       "developer": "Philip Brocoum"
+    },
+    {
+      "id": "sunlap",
+      "name": "Sunlap",
+      "subtitle": "One lap around the Sun, every year",
+      "description": "Drag Earth to your birthday or watch the planets move through a whole year in 30 seconds. The Moon changes phase along the way.",
+      "longDescription": "The December solstice sits at the top of the dial. January 1 is a few ticks farther along. Jump to the solstice and see how much of the year is left. Switch on the lunar calendar to find a full moon, then add a date of your own. For a quieter view, hide the controls and leave the planets running on local time.",
+      "icon": "https://presque.cool/sunlap/icons/icon-512.png",
+      "category": [
+        "web",
+        "utilities",
+        "lifestyle"
+      ],
+      "platform": "Web",
+      "requirements": "Any modern browser",
+      "price": "Free",
+      "github": "https://github.com/presquecool/sunlap",
+      "homepage": "https://presque.cool/sunlap/",
+      "screenshots": [
+        "https://raw.githubusercontent.com/presquecool/apps/main/docs/screenshots/sunlap/year-clock.jpg",
+        "https://raw.githubusercontent.com/presquecool/apps/main/docs/screenshots/sunlap/dial-only.jpg",
+        "https://raw.githubusercontent.com/presquecool/apps/main/docs/screenshots/sunlap/mobile-moon.jpg"
+      ],
+      "language": "TypeScript",
+      "features": [
+        "Eight planets with approximate positions from 2025 to 2050",
+        "Equinoxes, solstices and lunar phases in local time",
+        "Independent solar, lunar and civil layers",
+        "Personal dates stored on your device, with optional yearly repeats",
+        "Keyboard controls, high contrast and reduced motion",
+        "English and French",
+        "Works offline after the first visit"
+      ],
+      "_source": "presquecool/apps",
+      "_owner": "presquecool",
+      "_developer": "Tristan Hubert",
+      "_store": "presque.cool",
+      "_storeUrl": "",
+      "developer": "Tristan Hubert"
     },
     {
       "id": "swipe-slip",
