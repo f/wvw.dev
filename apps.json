@@ -712,7 +712,7 @@
       "_storeUrl": "",
       "developer": "Mustafa Ergisi",
       "stars": 4114,
-      "forks": 664,
+      "forks": 663,
       "_generatedIcon": "https://raw.githubusercontent.com/f/wvw.dev/master/assets/icons/awesome-openclaw-agents.jpg"
     },
     {
@@ -1272,6 +1272,44 @@
       "developer": "Tristan Hubert"
     },
     {
+      "id": "cinewise",
+      "name": "Cinewise",
+      "subtitle": "Film casts and release dates",
+      "description": "Name an actor in Cast or put films in release order in Timeline. Play Classic or take on the two daily challenges.",
+      "longDescription": "Save Robert De Niro for later? Ray Liotta gets you through Goodfellas, and Sharon Stone gets you through Casino. You still have De Niro for Raging Bull. In Cast, you can only use each name once. In Timeline, you start with two films and their release years. Place five more films between them or on either side. Each new date gives you another clue for the next film.",
+      "icon": "https://playcinewise.com/icons/icon-512.png",
+      "category": [
+        "web",
+        "games",
+        "entertainment"
+      ],
+      "platform": "Web",
+      "requirements": "A modern browser and an internet connection",
+      "price": "Free",
+      "github": "https://github.com/presquecool/cinewise",
+      "homepage": "https://playcinewise.com/",
+      "screenshots": [
+        "https://raw.githubusercontent.com/presquecool/apps/main/docs/screenshots/cinewise/home.jpg",
+        "https://raw.githubusercontent.com/presquecool/apps/main/docs/screenshots/cinewise/classic-search.jpg",
+        "https://raw.githubusercontent.com/presquecool/apps/main/docs/screenshots/cinewise/timeline.jpg",
+        "https://raw.githubusercontent.com/presquecool/apps/main/docs/screenshots/cinewise/mobile-daily.jpg"
+      ],
+      "language": "TypeScript",
+      "features": [
+        "Play Classic with three lives in either game",
+        "Try the same 20 films in Cast and two timelines as everyone else each day",
+        "Share your score without revealing the films",
+        "Resume a game and check your stats on the same device",
+        "Play in English or French without signing up"
+      ],
+      "_source": "presquecool/apps",
+      "_owner": "presquecool",
+      "_developer": "Tristan Hubert",
+      "_store": "presque.cool",
+      "_storeUrl": "",
+      "developer": "Tristan Hubert"
+    },
+    {
       "id": "cizmeli-kedi",
       "name": "Çizmeli Kedi Veteriner",
       "subtitle": "Çekmeköy İstanbul Veteriner Kliniği",
@@ -1696,7 +1734,7 @@
       "_storeUrl": "",
       "developer": "Mustafa Ergisi",
       "stars": 4114,
-      "forks": 664,
+      "forks": 663,
       "_generatedIcon": "https://raw.githubusercontent.com/f/wvw.dev/master/assets/icons/crewclaw.jpg"
     },
     {
@@ -16984,8 +17022,8 @@
       "github": "https://github.com/f/prompts.chat",
       "homepage": "https://prompts.chat",
       "language": "TypeScript",
-      "stars": 180474,
-      "forks": 22889,
+      "stars": 180488,
+      "forks": 22892,
       "requirements": "Any modern browser",
       "features": [
         "151K+ GitHub stars",
@@ -17028,8 +17066,8 @@
       "homepage": "https://prompts.chat/book",
       "buyUrl": "https://donate.stripe.com/aFa8wO4NF2S96jDfn4dMI09",
       "language": "TypeScript",
-      "stars": 180474,
-      "forks": 22889,
+      "stars": 180488,
+      "forks": 22892,
       "requirements": "Any modern browser",
       "features": [
         "25 interactive chapters",
@@ -18642,7 +18680,7 @@
       "github": "https://github.com/f/textream",
       "homepage": "https://textream.fka.dev",
       "language": "Swift",
-      "stars": 4574,
+      "stars": 4576,
       "forks": 345,
       "brew": "brew install f/textream/textream",
       "downloadUrl": "https://github.com/f/textream/releases/latest",
