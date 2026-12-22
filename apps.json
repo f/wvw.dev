@@ -711,7 +711,7 @@
       "_store": "Mustafa Ergisi",
       "_storeUrl": "",
       "developer": "Mustafa Ergisi",
-      "stars": 4114,
+      "stars": 4115,
       "forks": 663,
       "_generatedIcon": "https://raw.githubusercontent.com/f/wvw.dev/master/assets/icons/awesome-openclaw-agents.jpg"
     },
@@ -1274,9 +1274,9 @@
     {
       "id": "cinewise",
       "name": "Cinewise",
-      "subtitle": "Film casts and release dates",
-      "description": "Name an actor in Cast or put films in release order in Timeline. Play Classic or take on the two daily challenges.",
-      "longDescription": "Save Robert De Niro for later? Ray Liotta gets you through Goodfellas, and Sharon Stone gets you through Casino. You still have De Niro for Raging Bull. In Cast, you can only use each name once. In Timeline, you start with two films and their release years. Place five more films between them or on either side. Each new date gives you another clue for the next film.",
+      "subtitle": "Five movie trivia games",
+      "description": "Name an actor in Cast, put films in release order in Timeline, or link two actors in Connect. Filmography and Grid are in there too.",
+      "longDescription": "Save Robert De Niro for later? Ray Liotta gets you through Goodfellas, and Sharon Stone gets you through Casino. You still have De Niro for Raging Bull. In Cast, you can only use each name once. Timeline asks where a film goes between two others. Filmography shows two of an actor’s films and hides three more. In Grid, each square needs a film that fits its row and its column. Connect gives you Kate Winslet and Brad Pitt, who share no film in the catalogue. Leonardo DiCaprio links them.",
       "icon": "https://playcinewise.com/icons/icon-512.png",
       "category": [
         "web",
@@ -1290,17 +1290,17 @@
       "homepage": "https://playcinewise.com/",
       "screenshots": [
         "https://raw.githubusercontent.com/presquecool/apps/main/docs/screenshots/cinewise/home.jpg",
-        "https://raw.githubusercontent.com/presquecool/apps/main/docs/screenshots/cinewise/classic-search.jpg",
-        "https://raw.githubusercontent.com/presquecool/apps/main/docs/screenshots/cinewise/timeline.jpg",
-        "https://raw.githubusercontent.com/presquecool/apps/main/docs/screenshots/cinewise/mobile-daily.jpg"
+        "https://raw.githubusercontent.com/presquecool/apps/main/docs/screenshots/cinewise/cast.jpg",
+        "https://raw.githubusercontent.com/presquecool/apps/main/docs/screenshots/cinewise/connect.jpg",
+        "https://raw.githubusercontent.com/presquecool/apps/main/docs/screenshots/cinewise/mobile-grid.jpg"
       ],
       "language": "TypeScript",
       "features": [
-        "Play Classic with three lives in either game",
-        "Try the same 20 films in Cast and two timelines as everyone else each day",
+        "Play five games, each with three lives",
+        "Get film titles in English or French",
         "Share your score without revealing the films",
         "Resume a game and check your stats on the same device",
-        "Play in English or French without signing up"
+        "Play without signing up"
       ],
       "_source": "presquecool/apps",
       "_owner": "presquecool",
@@ -1733,7 +1733,7 @@
       "_store": "Mustafa Ergisi",
       "_storeUrl": "",
       "developer": "Mustafa Ergisi",
-      "stars": 4114,
+      "stars": 4115,
       "forks": 663,
       "_generatedIcon": "https://raw.githubusercontent.com/f/wvw.dev/master/assets/icons/crewclaw.jpg"
     },
@@ -15701,6 +15701,46 @@
       "developer": "Tristan Hubert"
     },
     {
+      "id": "lvmhell",
+      "name": "LVMHell",
+      "subtitle": "Run a luxury empire and let others pay for it",
+      "description": "An incremental satire about a luxury group. Hire interns, buy a solid gold toilet seat, then clean up the pollution or run an ad with a forest on it.",
+      "longDescription": "You collect a few euros by hand, then hire an intern. Soon the factories pollute, the staff gets unhappy and production drops. You can repair the damage. You can also pay €1M for the “Our Planet First” campaign, which hides 75% of the pollution penalty for an hour and doubles the price of green infrastructure. Once you have earned €1T, pass the baton to the next CEO, who gets rich faster. Buying everything takes about four hours.",
+      "icon": "https://presque.cool/lvmhell/icons/icon-512.png",
+      "category": [
+        "web",
+        "games",
+        "entertainment"
+      ],
+      "platform": "Web",
+      "requirements": "Any modern browser",
+      "price": "Free",
+      "github": "https://github.com/presquecool/lvmhell",
+      "homepage": "https://presque.cool/lvmhell/",
+      "screenshots": [
+        "https://raw.githubusercontent.com/presquecool/apps/main/docs/screenshots/lvmhell/empire.jpg",
+        "https://raw.githubusercontent.com/presquecool/apps/main/docs/screenshots/lvmhell/campaigns.jpg",
+        "https://raw.githubusercontent.com/presquecool/apps/main/docs/screenshots/lvmhell/vanity.jpg",
+        "https://raw.githubusercontent.com/presquecool/apps/main/docs/screenshots/lvmhell/mobile-empire.jpg"
+      ],
+      "language": "TypeScript",
+      "features": [
+        "114 purchases, from the unpaid intern to the arms industry",
+        "14 greenwashing and pinkwashing campaigns, with their price and risk shown up front",
+        "A report on each CEO, and a heritage that speeds up the next one",
+        "93 achievements",
+        "Saves on your device, with export and import",
+        "Available in English and French",
+        "Installable and playable offline after the first visit"
+      ],
+      "_source": "presquecool/apps",
+      "_owner": "presquecool",
+      "_developer": "Tristan Hubert",
+      "_store": "presque.cool",
+      "_storeUrl": "",
+      "developer": "Tristan Hubert"
+    },
+    {
       "id": "macabolic",
       "name": "Macabolic",
       "developer": "alinuxpengui",
@@ -17022,8 +17062,8 @@
       "github": "https://github.com/f/prompts.chat",
       "homepage": "https://prompts.chat",
       "language": "TypeScript",
-      "stars": 180488,
-      "forks": 22892,
+      "stars": 180504,
+      "forks": 22893,
       "requirements": "Any modern browser",
       "features": [
         "151K+ GitHub stars",
@@ -17066,8 +17106,8 @@
       "homepage": "https://prompts.chat/book",
       "buyUrl": "https://donate.stripe.com/aFa8wO4NF2S96jDfn4dMI09",
       "language": "TypeScript",
-      "stars": 180488,
-      "forks": 22892,
+      "stars": 180504,
+      "forks": 22893,
       "requirements": "Any modern browser",
       "features": [
         "25 interactive chapters",
@@ -19271,6 +19311,44 @@
       "developer": "Osman Koç",
       "stars": 3,
       "forks": 0
+    },
+    {
+      "id": "wikipoker",
+      "name": "WikiPoker",
+      "subtitle": "Poker with encyclopedia subjects",
+      "description": "Keep the cards that have something in common. The rarer the link, the more it pays.",
+      "longDescription": "You get five cards and up to two swaps. Tennis and Björn Borg make a pair. So do two people born in the same decade. At the end, the game shows the best hand you could have reached. There is one challenge a day, the same for everyone. The cards are in French.",
+      "icon": "https://presque.cool/wikipoker/icons/icon-512.png",
+      "category": [
+        "web",
+        "games",
+        "entertainment"
+      ],
+      "platform": "Web",
+      "requirements": "Any modern browser",
+      "price": "Free",
+      "github": "https://github.com/presquecool/wikipoker",
+      "homepage": "https://presque.cool/wikipoker/",
+      "screenshots": [
+        "https://raw.githubusercontent.com/presquecool/apps/main/docs/screenshots/wikipoker/home.jpg",
+        "https://raw.githubusercontent.com/presquecool/apps/main/docs/screenshots/wikipoker/table.jpg",
+        "https://raw.githubusercontent.com/presquecool/apps/main/docs/screenshots/wikipoker/result.jpg",
+        "https://raw.githubusercontent.com/presquecool/apps/main/docs/screenshots/wikipoker/mobile-table.jpg"
+      ],
+      "language": "TypeScript",
+      "features": [
+        "1,000 cards and 435 credited photos",
+        "Free play and a daily challenge",
+        "Best possible hand shown after each game",
+        "Games and statistics stay on your device",
+        "Works offline after the first visit"
+      ],
+      "_source": "presquecool/apps",
+      "_owner": "presquecool",
+      "_developer": "Tristan Hubert",
+      "_store": "presque.cool",
+      "_storeUrl": "",
+      "developer": "Tristan Hubert"
     },
     {
       "id": "worldmonitor",
