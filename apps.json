@@ -322,7 +322,7 @@
       "github": "https://github.com/f/agentlytics",
       "homepage": "https://agentlytics.io",
       "language": "JavaScript",
-      "stars": 601,
+      "stars": 602,
       "forks": 90,
       "installCommand": "npx agentlytics",
       "requirements": "Node.js 20.19+ or 22.12+, macOS",
@@ -711,8 +711,8 @@
       "_store": "Mustafa Ergisi",
       "_storeUrl": "",
       "developer": "Mustafa Ergisi",
-      "stars": 4118,
-      "forks": 664,
+      "stars": 4119,
+      "forks": 667,
       "_generatedIcon": "https://raw.githubusercontent.com/f/wvw.dev/master/assets/icons/awesome-openclaw-agents.jpg"
     },
     {
@@ -1733,8 +1733,8 @@
       "_store": "Mustafa Ergisi",
       "_storeUrl": "",
       "developer": "Mustafa Ergisi",
-      "stars": 4118,
-      "forks": 664,
+      "stars": 4119,
+      "forks": 667,
       "_generatedIcon": "https://raw.githubusercontent.com/f/wvw.dev/master/assets/icons/crewclaw.jpg"
     },
     {
@@ -16311,6 +16311,48 @@
       "developer": "Tristan Hubert"
     },
     {
+      "id": "once",
+      "name": "Once.",
+      "subtitle": "A journal that grows flowers",
+      "description": "Write a few lines about your day and a flower made of text characters grows in its place. A whole month fits on one screen.",
+      "longDescription": "Every memory gets its own flower, picked by you or drawn by chance among those in season. A past day without a memory leaves three dots of soil. Read the month as a garden or as a list, search the whole journal, and save a picture of a month that shows the flowers and never your words. Your memories stay on your device and there is no account. They are not encrypted.",
+      "icon": "https://presque.cool/once/icons/icon-512.png",
+      "category": [
+        "web",
+        "lifestyle",
+        "productivity"
+      ],
+      "platform": "Web",
+      "requirements": "Any modern browser",
+      "price": "Free",
+      "github": "https://github.com/presquecool/apps",
+      "homepage": "https://presque.cool/once/",
+      "screenshots": [
+        "https://raw.githubusercontent.com/presquecool/apps/main/docs/screenshots/once/june-garden.jpg",
+        "https://raw.githubusercontent.com/presquecool/apps/main/docs/screenshots/once/memory.jpg",
+        "https://raw.githubusercontent.com/presquecool/apps/main/docs/screenshots/once/mobile-night.jpg"
+      ],
+      "language": "TypeScript",
+      "features": [
+        "26 flowers drawn in text characters",
+        "One month per screen, as a garden or as a list",
+        "Search through every memory",
+        "Picture of a month to save or share, without your texts",
+        "JSON backup that never overwrites a memory",
+        "Light and dark themes",
+        "English, French and German",
+        "Works offline after the first visit"
+      ],
+      "_source": "presquecool/apps",
+      "_owner": "presquecool",
+      "_developer": "Tristan Hubert",
+      "_store": "presque.cool",
+      "_storeUrl": "",
+      "developer": "Tristan Hubert",
+      "stars": 0,
+      "forks": 0
+    },
+    {
       "id": "opentrackir",
       "name": "OpenTrackIR",
       "subtitle": "Infrared head mouse for macOS & Windows, no proprietary drivers",
@@ -17020,8 +17062,8 @@
       "github": "https://github.com/f/prompts.chat",
       "homepage": "https://prompts.chat",
       "language": "TypeScript",
-      "stars": 180607,
-      "forks": 22896,
+      "stars": 180645,
+      "forks": 22899,
       "requirements": "Any modern browser",
       "features": [
         "151K+ GitHub stars",
@@ -17064,8 +17106,8 @@
       "homepage": "https://prompts.chat/book",
       "buyUrl": "https://donate.stripe.com/aFa8wO4NF2S96jDfn4dMI09",
       "language": "TypeScript",
-      "stars": 180607,
-      "forks": 22896,
+      "stars": 180645,
+      "forks": 22899,
       "requirements": "Any modern browser",
       "features": [
         "25 interactive chapters",
@@ -18678,8 +18720,8 @@
       "github": "https://github.com/f/textream",
       "homepage": "https://textream.fka.dev",
       "language": "Swift",
-      "stars": 4576,
-      "forks": 347,
+      "stars": 4578,
+      "forks": 346,
       "brew": "brew install f/textream/textream",
       "downloadUrl": "https://github.com/f/textream/releases/latest",
       "requirements": "macOS 15 Sequoia or later",
