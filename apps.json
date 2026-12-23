@@ -711,7 +711,7 @@
       "_store": "Mustafa Ergisi",
       "_storeUrl": "",
       "developer": "Mustafa Ergisi",
-      "stars": 4119,
+      "stars": 4121,
       "forks": 667,
       "_generatedIcon": "https://raw.githubusercontent.com/f/wvw.dev/master/assets/icons/awesome-openclaw-agents.jpg"
     },
@@ -1443,7 +1443,7 @@
       "_store": "Claude Board",
       "_storeUrl": "https://github.com/bahri-hirfanoglu/claude-board",
       "developer": "Bahri Hırfanoğlu",
-      "stars": 22,
+      "stars": 23,
       "forks": 6
     },
     {
@@ -1733,7 +1733,7 @@
       "_store": "Mustafa Ergisi",
       "_storeUrl": "",
       "developer": "Mustafa Ergisi",
-      "stars": 4119,
+      "stars": 4121,
       "forks": 667,
       "_generatedIcon": "https://raw.githubusercontent.com/f/wvw.dev/master/assets/icons/crewclaw.jpg"
     },
@@ -17062,8 +17062,8 @@
       "github": "https://github.com/f/prompts.chat",
       "homepage": "https://prompts.chat",
       "language": "TypeScript",
-      "stars": 180645,
-      "forks": 22899,
+      "stars": 180692,
+      "forks": 22901,
       "requirements": "Any modern browser",
       "features": [
         "151K+ GitHub stars",
@@ -17106,8 +17106,8 @@
       "homepage": "https://prompts.chat/book",
       "buyUrl": "https://donate.stripe.com/aFa8wO4NF2S96jDfn4dMI09",
       "language": "TypeScript",
-      "stars": 180645,
-      "forks": 22899,
+      "stars": 180692,
+      "forks": 22901,
       "requirements": "Any modern browser",
       "features": [
         "25 interactive chapters",
@@ -18720,7 +18720,7 @@
       "github": "https://github.com/f/textream",
       "homepage": "https://textream.fka.dev",
       "language": "Swift",
-      "stars": 4578,
+      "stars": 4579,
       "forks": 346,
       "brew": "brew install f/textream/textream",
       "downloadUrl": "https://github.com/f/textream/releases/latest",
@@ -18772,6 +18772,48 @@
         "Animate the face or the light in a 48-frame GIF",
         "Available in English and French",
         "Works offline once the portrait model is cached"
+      ],
+      "_source": "presquecool/apps",
+      "_owner": "presquecool",
+      "_developer": "Tristan Hubert",
+      "_store": "presque.cool",
+      "_storeUrl": "",
+      "developer": "Tristan Hubert",
+      "stars": 0,
+      "forks": 0
+    },
+    {
+      "id": "tvacard",
+      "name": "TVA Credential ID Card",
+      "subtitle": "Your portrait on Loki’s TVA card",
+      "description": "Spin a TVA ID card in 3D, set its number, put your own portrait on it and download the picture.",
+      "longDescription": "Loki’s card from Avengers: Doomsday, redrawn as a vector and embossed on both sides. Flick it to see the circuit tree on the back, or tilt your phone and watch the light move. Take a portrait with the camera or choose a picture. It stays on your device and is gone when you reload the page. This is a fan site. It is not hosted, operated, or sponsored by Marvel Studios, The Walt Disney Company or any of their affiliates.",
+      "icon": "https://presque.cool/tvacard/icons/icon-512.png",
+      "category": [
+        "web",
+        "entertainment",
+        "graphics-design"
+      ],
+      "platform": "Web",
+      "requirements": "Modern browser. Camera access is optional.",
+      "price": "Free",
+      "github": "https://github.com/presquecool/apps",
+      "homepage": "https://presque.cool/tvacard/",
+      "screenshots": [
+        "https://raw.githubusercontent.com/presquecool/apps/main/docs/screenshots/tvacard/card-front.jpg",
+        "https://raw.githubusercontent.com/presquecool/apps/main/docs/screenshots/tvacard/card-back.jpg",
+        "https://raw.githubusercontent.com/presquecool/apps/main/docs/screenshots/tvacard/mobile-card.jpg"
+      ],
+      "language": "TypeScript",
+      "features": [
+        "Card to spin by touch, mouse or keyboard",
+        "Tilt control on phones with motion sensors",
+        "Eleven-digit ID you can change",
+        "Portrait from the camera or a picture file",
+        "PNG of both sides to download, or share on supported devices",
+        "High contrast option",
+        "Available in English and French",
+        "Installable and available offline after the first visit"
       ],
       "_source": "presquecool/apps",
       "_owner": "presquecool",
