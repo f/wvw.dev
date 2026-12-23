@@ -711,7 +711,7 @@
       "_store": "Mustafa Ergisi",
       "_storeUrl": "",
       "developer": "Mustafa Ergisi",
-      "stars": 4115,
+      "stars": 4117,
       "forks": 663,
       "_generatedIcon": "https://raw.githubusercontent.com/f/wvw.dev/master/assets/icons/awesome-openclaw-agents.jpg"
     },
@@ -1733,7 +1733,7 @@
       "_store": "Mustafa Ergisi",
       "_storeUrl": "",
       "developer": "Mustafa Ergisi",
-      "stars": 4115,
+      "stars": 4117,
       "forks": 663,
       "_generatedIcon": "https://raw.githubusercontent.com/f/wvw.dev/master/assets/icons/crewclaw.jpg"
     },
@@ -16434,48 +16434,6 @@
       "_generatedIcon": "https://raw.githubusercontent.com/f/wvw.dev/master/assets/icons/outlook365-cli.jpg"
     },
     {
-      "id": "paus",
-      "name": "paus",
-      "subtitle": "Think before you spend by seeing prices in work hours.",
-      "description": "paus helps people slow down impulse purchases by turning item prices into work hours and making spending decisions feel more intentional.",
-      "longDescription": "paus helps people slow down impulse purchases by turning item prices into work hours and making spending decisions feel more intentional. The app tracks spending and saving choices, lets users pause uncertain purchases with reminders, supports multiple currencies and languages, and adapts to personal financial goals.",
-      "icon": "https://raw.githubusercontent.com/mustafademiray/pausapp/main/paus_logo.png",
-      "iconEmoji": "⏸️",
-      "category": [
-        "ios",
-        "lifestyle",
-        "finance"
-      ],
-      "platform": "iOS",
-      "price": "Freemium",
-      "github": "https://github.com/mustafademiray/pausapp",
-      "homepage": "https://apps.apple.com/tr/app/paus-stop-impulse-buying/id6757305070",
-      "language": "React Native",
-      "requirements": "iOS 14+",
-      "features": [
-        "Converting item prices into work hours",
-        "Tracking spending and saving decisions",
-        "Providing reminders for uncertain purchases",
-        "Supporting multiple currencies and languages",
-        "Personalizing the experience based on financial goals"
-      ],
-      "screenshots": [
-        "https://raw.githubusercontent.com/mustafademiray/pausapp/main/appstore_img_en_1.png",
-        "https://raw.githubusercontent.com/mustafademiray/pausapp/main/appstore_img_en_2.png",
-        "https://raw.githubusercontent.com/mustafademiray/pausapp/main/appstore_img_en_3.png",
-        "https://raw.githubusercontent.com/mustafademiray/pausapp/main/appstore_img_en_4.png",
-        "https://raw.githubusercontent.com/mustafademiray/pausapp/main/appstore_img_en_5.png"
-      ],
-      "_source": "mustafademiray/pausapp",
-      "_owner": "mustafademiray",
-      "_developer": "Mustafa Demiray",
-      "_store": "Mustafa Demiray",
-      "_storeUrl": "https://musti.cc",
-      "developer": "Mustafa Demiray",
-      "stars": 0,
-      "forks": 0
-    },
-    {
       "id": "pdx-punk",
       "name": "PDX Punk Game",
       "subtitle": "A noir detective murder mystery in Cyberpunk Portland",
@@ -17062,8 +17020,8 @@
       "github": "https://github.com/f/prompts.chat",
       "homepage": "https://prompts.chat",
       "language": "TypeScript",
-      "stars": 180566,
-      "forks": 22892,
+      "stars": 180578,
+      "forks": 22891,
       "requirements": "Any modern browser",
       "features": [
         "151K+ GitHub stars",
@@ -17106,8 +17064,8 @@
       "homepage": "https://prompts.chat/book",
       "buyUrl": "https://donate.stripe.com/aFa8wO4NF2S96jDfn4dMI09",
       "language": "TypeScript",
-      "stars": 180566,
-      "forks": 22892,
+      "stars": 180578,
+      "forks": 22891,
       "requirements": "Any modern browser",
       "features": [
         "25 interactive chapters",
@@ -18720,8 +18678,8 @@
       "github": "https://github.com/f/textream",
       "homepage": "https://textream.fka.dev",
       "language": "Swift",
-      "stars": 4577,
-      "forks": 346,
+      "stars": 4576,
+      "forks": 347,
       "brew": "brew install f/textream/textream",
       "downloadUrl": "https://github.com/f/textream/releases/latest",
       "requirements": "macOS 15 Sequoia or later",
