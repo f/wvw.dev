@@ -712,7 +712,7 @@
       "_storeUrl": "",
       "developer": "Mustafa Ergisi",
       "stars": 4129,
-      "forks": 668,
+      "forks": 667,
       "_generatedIcon": "https://raw.githubusercontent.com/f/wvw.dev/master/assets/icons/awesome-openclaw-agents.jpg"
     },
     {
@@ -1734,7 +1734,7 @@
       "_storeUrl": "",
       "developer": "Mustafa Ergisi",
       "stars": 4129,
-      "forks": 668,
+      "forks": 667,
       "_generatedIcon": "https://raw.githubusercontent.com/f/wvw.dev/master/assets/icons/crewclaw.jpg"
     },
     {
@@ -17062,8 +17062,8 @@
       "github": "https://github.com/f/prompts.chat",
       "homepage": "https://prompts.chat",
       "language": "TypeScript",
-      "stars": 181684,
-      "forks": 22970,
+      "stars": 181706,
+      "forks": 22969,
       "requirements": "Any modern browser",
       "features": [
         "151K+ GitHub stars",
@@ -17106,8 +17106,8 @@
       "homepage": "https://prompts.chat/book",
       "buyUrl": "https://donate.stripe.com/aFa8wO4NF2S96jDfn4dMI09",
       "language": "TypeScript",
-      "stars": 181684,
-      "forks": 22970,
+      "stars": 181706,
+      "forks": 22969,
       "requirements": "Any modern browser",
       "features": [
         "25 interactive chapters",
@@ -17701,8 +17701,8 @@
       "id": "rolecraft",
       "name": "RoleCraft",
       "subtitle": "The package manager for AI agents",
-      "description": "Install, test, publish, and manage skills & MCP servers across 90 agents. Zero-dependency CLI.",
-      "longDescription": "RoleCraft is a zero-dependency Node.js CLI that serves as the package manager for AI agent skills. Install skills from any source, test them, publish to a central registry, and manage MCP servers — all from a single tool. Compatible with 90 AI coding agents including Claude Code, Cursor, Codex, OpenCode, Windsurf, Oh My Pi, and more.",
+      "description": "Install, test, publish, and manage skills & MCP servers across 91 agents. Zero-dependency CLI.",
+      "longDescription": "RoleCraft is a zero-dependency Node.js CLI that serves as the package manager for AI agent skills. Install skills from any source, test them, publish to a central registry, and manage MCP servers — all from a single tool. Compatible with 91 AI coding agents including Claude Code, Cursor, Codex, OpenCode, Windsurf, Oh My Pi, and more.",
       "icon": "https://raw.githubusercontent.com/rolecraft-sh/rolecraft/main/assets/rolecraft_logo.png",
       "iconEmoji": "📦",
       "iconStyle": {
@@ -17726,7 +17726,7 @@
         "Install skills from GitHub, URLs, or local paths",
         "Central skill registry with schema validation",
         "MCP server management — install, verify, and run",
-        "Compatible with 90 AI agents (Claude Code, Cursor, Codex, OpenCode, Oh My Pi...)",
+        "Compatible with 91 AI agents (Claude Code, Cursor, Codex, OpenCode, Oh My Pi...)",
         "GitHub Action for CI/CD integration",
         "Skill testing and verification built-in",
         "Profile system for team collaboration"
@@ -18720,7 +18720,7 @@
       "github": "https://github.com/f/textream",
       "homepage": "https://textream.fka.dev",
       "language": "Swift",
-      "stars": 4603,
+      "stars": 4606,
       "forks": 345,
       "brew": "brew install f/textream/textream",
       "downloadUrl": "https://github.com/f/textream/releases/latest",
