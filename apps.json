@@ -616,7 +616,7 @@
       "subtitle": "App Store Screenshot Automation",
       "description": "Generate high-converting App Store and Google Play screenshots with device frames, benefit-driven headlines, and multi-language support.",
       "longDescription": "ASO Screenshot Generator automates the creation of store-ready screenshots for iOS, Android, iPad, and Android tablets. Features a guided 6-phase workflow: configuration, benefit discovery, screenshot pairing, AI-enhanced generation via Gemini, showcase preview creation, and multi-language localization with cultural aesthetics. Supports English-first translation to any language with locale-specific visual touches.",
-      "icon": null,
+      "icon": "https://apps.ahmet.sh/icons/aso-screenshot-generator.svg",
       "iconEmoji": "📱",
       "category": [
         "developer-tools",
@@ -643,16 +643,15 @@
       "_storeUrl": "https://apps.ahmet.sh",
       "developer": "Cosmic Meta Digital",
       "stars": 20,
-      "forks": 1,
-      "_generatedIcon": "https://raw.githubusercontent.com/f/wvw.dev/master/assets/icons/aso-screenshot-generator.jpg"
+      "forks": 1
     },
     {
       "id": "astralpost",
       "name": "AstralPost",
       "subtitle": "The Universe Is Listening",
       "description": "Send a message to the universe, receive AI cosmic reflections, and connect anonymously through the void in this premium ritual journaling app.",
-      "longDescription": "AstralPost is a premium ritual journaling app that transforms your thoughts into cosmic conversations. Send a message to the universe and receive AI-powered cosmic reflections. Connect anonymously with others through the void in a beautifully crafted, contemplative experience. Designed with celestial aesthetics — lavender hues, starfields, and serif typography — AstralPost turns daily reflection into a sacred ritual. Coming soon to iOS and Android.",
-      "icon": "https://buhane.ams3.cdn.digitaloceanspaces.com/vynix/icons/astralpost-512.png",
+      "longDescription": "AstralPost is a premium ritual journaling app that transforms your thoughts into cosmic conversations. Send a message to the universe and receive AI-powered cosmic reflections. Connect anonymously with others through the void in a beautifully crafted, contemplative experience. Designed with celestial aesthetics — lavender hues, starfields, and serif typography — AstralPost turns daily reflection into a sacred ritual. Available on mobile; store availability may vary by region.",
+      "icon": "https://apps.ahmet.sh/icons/astral-post.png",
       "iconEmoji": "✨",
       "category": [
         "ios",
@@ -661,7 +660,7 @@
         "health-fitness"
       ],
       "platform": "iOS & Android",
-      "price": "Free",
+      "price": "Free download",
       "github": "https://github.com/abutun/appetit",
       "homepage": "https://astralpost.app",
       "language": "Kotlin",
@@ -671,15 +670,16 @@
         "Anonymous connection through the void",
         "Premium ritual journaling experience",
         "Beautiful celestial design",
-        "Coming soon to iOS and Android"
+        "Available on iOS and Android"
       ],
       "screenshots": [],
+      "sourceAvailable": false,
+      "developer": "Buhane Information Technologies",
       "_source": "abutun/appetit",
       "_owner": "abutun",
       "_developer": "Cosmic Meta Digital",
       "_store": "Cosmic Meta Digital",
       "_storeUrl": "https://apps.ahmet.sh",
-      "developer": "Cosmic Meta Digital",
       "stars": 1,
       "forks": 0
     },
@@ -711,8 +711,8 @@
       "_store": "Mustafa Ergisi",
       "_storeUrl": "",
       "developer": "Mustafa Ergisi",
-      "stars": 4135,
-      "forks": 669,
+      "stars": 4137,
+      "forks": 668,
       "_generatedIcon": "https://raw.githubusercontent.com/f/wvw.dev/master/assets/icons/awesome-openclaw-agents.jpg"
     },
     {
@@ -1119,6 +1119,43 @@
       "_storeUrl": "https://akeslo.com",
       "developer": "Adam Keslo",
       "_generatedIcon": "https://raw.githubusercontent.com/f/wvw.dev/master/assets/icons/bridge-your-budget.jpg"
+    },
+    {
+      "id": "buhane-works",
+      "name": "Buhane Works",
+      "subtitle": "AI Business Assistants",
+      "description": "AI assistants for customer communication, voice and inbox workflows, lead qualification and recurring tasks.",
+      "longDescription": "Build an AI-powered team for routine business workflows. Connect assistants to your channels, set what can be automated and keep human review and handoff where needed. Explore supported web and mobile access and current plans on the official site.",
+      "icon": "https://apps.ahmet.sh/icons/buhane-works.png",
+      "iconEmoji": "🤖",
+      "category": [
+        "web",
+        "ios",
+        "android",
+        "business",
+        "productivity"
+      ],
+      "platform": "Web & mobile",
+      "price": "See website",
+      "github": "https://github.com/abutun/appetit",
+      "homepage": "https://buhaneworks.com/",
+      "language": "TypeScript",
+      "features": [
+        "AI business assistants",
+        "Voice, chat and inbox workflows",
+        "Lead qualification",
+        "Human review and handoff"
+      ],
+      "screenshots": [],
+      "sourceAvailable": false,
+      "developer": "Buhane Information Technologies",
+      "_source": "abutun/appetit",
+      "_owner": "abutun",
+      "_developer": "Cosmic Meta Digital",
+      "_store": "Cosmic Meta Digital",
+      "_storeUrl": "https://apps.ahmet.sh",
+      "stars": 1,
+      "forks": 0
     },
     {
       "id": "caravan-of-sidonia",
@@ -1566,35 +1603,36 @@
     },
     {
       "id": "cosmicmeta-ai",
-      "name": "Cosmic Meta AI",
+      "name": "thecosmicmeta.com",
       "subtitle": "AI-Powered Tech Blog",
-      "description": "Cosmic Meta AI delivers high-quality, AI-generated content on programming, AI, blockchain, cloud computing, and emerging technologies.",
-      "longDescription": "Cosmic Meta AI is a comprehensive technology platform covering artificial intelligence, programming best practices, blockchain, cloud computing, finance, and digital marketing. Featuring AI-generated articles, tools for text manipulation and conversion, crypto calculators, and a curated collection of resources for staying ahead in the fast-moving digital world.",
-      "icon": "https://buhane.ams3.cdn.digitaloceanspaces.com/2026/03/cmd_logo_400x400.png",
+      "description": "AI-powered technology publication covering software development, AI, blockchain, cloud computing and emerging technologies.",
+      "longDescription": "The Cosmic Meta is an AI-driven technology publication that makes fast-moving digital change accessible. Explore articles, guides and insights spanning artificial intelligence, software engineering, blockchain, cloud computing and other emerging technologies.",
+      "icon": "https://apps.ahmet.sh/icons/the-cosmic-meta.png",
       "iconEmoji": "🌌",
       "category": [
         "web",
+        "news",
         "productivity"
       ],
       "platform": "Web",
       "price": "Free",
       "github": "https://github.com/abutun/appetit",
-      "homepage": "https://cosmicmeta.ai",
+      "homepage": "https://thecosmicmeta.com/",
       "language": "JavaScript",
       "features": [
-        "AI-generated tech articles and guides",
-        "Programming tutorials and best practices",
-        "AI, blockchain, and cloud computing coverage",
-        "Text manipulation and conversion tools",
-        "Crypto calculators and finance resources"
+        "AI-assisted technology journalism",
+        "Programming guides and tutorials",
+        "AI, blockchain and cloud coverage",
+        "Technology trends and emerging ideas"
       ],
       "screenshots": [],
+      "sourceAvailable": false,
+      "developer": "Buhane Information Technologies",
       "_source": "abutun/appetit",
       "_owner": "abutun",
       "_developer": "Cosmic Meta Digital",
       "_store": "Cosmic Meta Digital",
       "_storeUrl": "https://apps.ahmet.sh",
-      "developer": "Cosmic Meta Digital",
       "stars": 1,
       "forks": 0
     },
@@ -1733,8 +1771,8 @@
       "_store": "Mustafa Ergisi",
       "_storeUrl": "",
       "developer": "Mustafa Ergisi",
-      "stars": 4135,
-      "forks": 669,
+      "stars": 4137,
+      "forks": 668,
       "_generatedIcon": "https://raw.githubusercontent.com/f/wvw.dev/master/assets/icons/crewclaw.jpg"
     },
     {
@@ -14479,7 +14517,7 @@
       "subtitle": "AI-Generated Space Shooter",
       "description": "A fully AI-generated Python space shooter with dynamic gameplay, extensive weapon systems, and 250 handcrafted levels.",
       "longDescription": "Galactic Striker is an action-packed space shooter built with Python and Pygame, entirely generated with AI. Features 250 handcrafted levels with boss encounters every 25 levels, seven primary weapons plus missile systems and shields, multiple alien types with advanced AI pathfinding, power-ups, and three game modes (Campaign, Arcade, Practice). Built with sprite batching, quadtree collision detection, and dynamic audio mixing.",
-      "icon": null,
+      "icon": "https://apps.ahmet.sh/icons/galactic-striker.png",
       "iconEmoji": "🚀",
       "category": [
         "games",
@@ -14499,6 +14537,11 @@
         "Fully AI-generated codebase"
       ],
       "screenshots": [],
+      "iconStyle": {
+        "objectFit": "contain",
+        "bgColor": "#0c192b",
+        "padding": "9%"
+      },
       "_source": "abutun/appetit",
       "_owner": "abutun",
       "_developer": "Cosmic Meta Digital",
@@ -14506,8 +14549,7 @@
       "_storeUrl": "https://apps.ahmet.sh",
       "developer": "Cosmic Meta Digital",
       "stars": 1,
-      "forks": 1,
-      "_generatedIcon": "https://raw.githubusercontent.com/f/wvw.dev/master/assets/icons/galactic-striker.jpg"
+      "forks": 1
     },
     {
       "id": "galaksinin-muhafizlari",
@@ -14554,7 +14596,7 @@
       "subtitle": "Configurable NFT Minting Interface",
       "description": "A production-ready, configurable NFT minting interface supporting multiple ERC-721 collections with multi-wallet and multi-network support.",
       "longDescription": "Generic NFT Mint is a fully configurable NFT minting platform built with Next.js and TypeScript. Deploy beautiful minting pages for any ERC-721 contract through a single configuration file. Supports MetaMask, WalletConnect, and multiple networks including Ethereum, Polygon, Arbitrum, and Optimism. Features glass morphism UI, contract diagnostics, static export, and subdirectory deployment.",
-      "icon": null,
+      "icon": "https://apps.ahmet.sh/icons/generic-nft-mint.png",
       "iconEmoji": "🎨",
       "category": [
         "web",
@@ -14582,8 +14624,7 @@
       "_storeUrl": "https://apps.ahmet.sh",
       "developer": "Cosmic Meta Digital",
       "stars": 3,
-      "forks": 1,
-      "_generatedIcon": "https://raw.githubusercontent.com/f/wvw.dev/master/assets/icons/generic-nft-mint.jpg"
+      "forks": 1
     },
     {
       "id": "geodaddy",
@@ -14787,7 +14828,7 @@
       "subtitle": "Rhythm Reflex Game",
       "description": "A mesmerizing rhythm reflex game where you spin, glow, and react to the beat. Test your reflexes in a visually stunning neon world.",
       "longDescription": "Glow Spin is a fast-paced rhythm reflex game that challenges your timing and reaction skills. Navigate through glowing obstacles, match the beat, and achieve high scores in a visually stunning neon-lit environment. Simple to pick up, hard to master. Available on iOS and Android.",
-      "icon": "https://buhane.ams3.cdn.digitaloceanspaces.com/vynix/icons/glowspin-512.png",
+      "icon": "https://apps.ahmet.sh/icons/glow-spin.png",
       "category": [
         "ios",
         "android",
@@ -14807,12 +14848,13 @@
         "Simple controls, addictive gameplay"
       ],
       "screenshots": [],
+      "sourceAvailable": false,
+      "developer": "Cosmic Meta Digital",
       "_source": "abutun/appetit",
       "_owner": "abutun",
       "_developer": "Cosmic Meta Digital",
       "_store": "Cosmic Meta Digital",
       "_storeUrl": "https://apps.ahmet.sh",
-      "developer": "Cosmic Meta Digital",
       "stars": 1,
       "forks": 0
     },
@@ -14934,7 +14976,7 @@
       "subtitle": "Counts-First Puzzle Strategy",
       "description": "A logic puzzle game where you read row and column targets, place geometric pieces that toggle board cells, and solve grids through deduction.",
       "longDescription": "Gridzle is a counts-first puzzle strategy game that challenges your logical thinking. Read the row and column targets, place geometric pieces that toggle board cells, and solve grids through pure deduction — no guessing required. Features 250 hand-crafted puzzle levels across 5 difficulty tiers, a star and coin reward system based on move count and completion time, and fully offline-capable gameplay. Every placement toggles the board, making turn order and strategic placement central to solving each puzzle. Now available on the App Store and Google Play.",
-      "icon": "https://buhane.ams3.cdn.digitaloceanspaces.com/vynix/icons/gridzle-512.png",
+      "icon": "https://apps.ahmet.sh/icons/gridzle.png",
       "iconEmoji": "🧩",
       "category": [
         "ios",
@@ -14958,12 +15000,13 @@
         "Available on iOS App Store and Google Play"
       ],
       "screenshots": [],
+      "sourceAvailable": false,
+      "developer": "Cosmic Meta Digital",
       "_source": "abutun/appetit",
       "_owner": "abutun",
       "_developer": "Cosmic Meta Digital",
       "_store": "Cosmic Meta Digital",
       "_storeUrl": "https://apps.ahmet.sh",
-      "developer": "Cosmic Meta Digital",
       "stars": 1,
       "forks": 0
     },
@@ -15191,19 +15234,21 @@
       "subtitle": "Community Finance Management",
       "description": "Manage dues, payments, announcements, and documents for apartments, residential complexes, and cooperatives — all in one modern platform.",
       "longDescription": "HiveDue is a modern community finance management platform designed for apartment buildings, residential sites, and cooperatives. Track and collect dues, manage payments, send announcements, and organize documents — all from a single place. Streamline community administration with intuitive tools that make financial management simple and transparent for residents and managers alike.",
-      "icon": "https://buhane.ams3.cdn.digitaloceanspaces.com/vynix/icons/hivedue-512.png",
+      "icon": "https://apps.ahmet.sh/icons/hive-due.png",
       "iconEmoji": "🏢",
       "category": [
+        "ios",
+        "android",
         "web",
         "finance",
         "productivity",
         "business"
       ],
-      "platform": "Web",
-      "price": "Free",
+      "platform": "Web, iOS & Android",
+      "price": "See website",
       "github": "https://github.com/abutun/appetit",
       "homepage": "https://hivedue.com",
-      "language": "TypeScript",
+      "language": "Kotlin / TypeScript",
       "features": [
         "Dues and payment tracking",
         "Announcements and notifications",
@@ -15213,12 +15258,49 @@
         "Modern, transparent financial dashboard"
       ],
       "screenshots": [],
+      "sourceAvailable": false,
+      "developer": "Buhane Information Technologies",
       "_source": "abutun/appetit",
       "_owner": "abutun",
       "_developer": "Cosmic Meta Digital",
       "_store": "Cosmic Meta Digital",
       "_storeUrl": "https://apps.ahmet.sh",
+      "stars": 1,
+      "forks": 0
+    },
+    {
+      "id": "hoskin",
+      "name": "Hoşkin",
+      "subtitle": "Traditional Four-Player Card Game",
+      "description": "Play the traditional Turkish Hoşkin card game, practice offline or join quick online tables and private rooms.",
+      "longDescription": "Hoşkin brings the traditional four-player partnership card game to mobile. Practice against bots offline, play online with others or create a private table, using the familiar bidding, trick-taking and scoring rules.",
+      "icon": "https://apps.ahmet.sh/icons/hoskin.png",
+      "iconEmoji": "🃏",
+      "category": [
+        "ios",
+        "android",
+        "games",
+        "entertainment"
+      ],
+      "platform": "iOS & Android",
+      "price": "Free download",
+      "github": "https://github.com/abutun/appetit",
+      "homepage": "https://hoskin.app/",
+      "language": "Kotlin",
+      "features": [
+        "Traditional Hoşkin rules",
+        "Four-player partnership play",
+        "Offline practice against bots",
+        "Online quick tables and private rooms"
+      ],
+      "screenshots": [],
+      "sourceAvailable": false,
       "developer": "Cosmic Meta Digital",
+      "_source": "abutun/appetit",
+      "_owner": "abutun",
+      "_developer": "Cosmic Meta Digital",
+      "_store": "Cosmic Meta Digital",
+      "_storeUrl": "https://apps.ahmet.sh",
       "stars": 1,
       "forks": 0
     },
@@ -15514,6 +15596,80 @@
       "_store": "My Apps",
       "_storeUrl": "https://apps.yurttutan.net",
       "developer": "Emrah Yurttutan"
+    },
+    {
+      "id": "lastimo",
+      "name": "Lastimo",
+      "subtitle": "Last-Time & Elapsed-Time Tracker",
+      "description": "Remember when you last completed everyday activities and instantly see how much time has passed.",
+      "longDescription": "Lastimo focuses on a simple question: when did I last do that? Log everyday activities such as a haircut, oil change, workout or appointment, then check the elapsed time with a calm, focused interface.",
+      "icon": "https://apps.ahmet.sh/icons/lastimo.png",
+      "iconEmoji": "⏱️",
+      "category": [
+        "ios",
+        "android",
+        "lifestyle",
+        "productivity",
+        "utilities"
+      ],
+      "platform": "iOS & Android",
+      "price": "Free download",
+      "github": "https://github.com/abutun/appetit",
+      "homepage": "https://lastimo.app/",
+      "language": "Kotlin",
+      "features": [
+        "Six everyday activity presets",
+        "One-tap current-time logging",
+        "Elapsed-time tracking",
+        "Simple personal data controls"
+      ],
+      "screenshots": [],
+      "sourceAvailable": false,
+      "developer": "Buhane Information Technologies",
+      "_source": "abutun/appetit",
+      "_owner": "abutun",
+      "_developer": "Cosmic Meta Digital",
+      "_store": "Cosmic Meta Digital",
+      "_storeUrl": "https://apps.ahmet.sh",
+      "stars": 1,
+      "forks": 0
+    },
+    {
+      "id": "leaselore",
+      "name": "LeaseLore",
+      "subtitle": "Address-Level Home Reviews",
+      "description": "Explore homes by address and map, compare resident feedback, and keep track of places you are considering.",
+      "longDescription": "LeaseLore helps people discover the home behind a listing. Browse resident feedback across factors such as noise, maintenance, safety, value and commute, view score confidence and save homes for later comparison. Reviews reflect individual experiences and are not guarantees.",
+      "icon": "https://apps.ahmet.sh/icons/leaselore.png",
+      "iconEmoji": "🏠",
+      "category": [
+        "ios",
+        "android",
+        "lifestyle",
+        "utilities",
+        "productivity"
+      ],
+      "platform": "iOS & Android",
+      "price": "Free download",
+      "github": "https://github.com/abutun/appetit",
+      "homepage": "https://leaselore.com/",
+      "language": "Dart / Flutter",
+      "features": [
+        "Address and map-based discovery",
+        "Resident feedback and home scores",
+        "Visible score confidence",
+        "Saved homes and comparison"
+      ],
+      "screenshots": [],
+      "sourceAvailable": false,
+      "developer": "Buhane Information Technologies",
+      "_source": "abutun/appetit",
+      "_owner": "abutun",
+      "_developer": "Cosmic Meta Digital",
+      "_store": "Cosmic Meta Digital",
+      "_storeUrl": "https://apps.ahmet.sh",
+      "stars": 1,
+      "forks": 0
     },
     {
       "id": "libredirect-instances-list",
@@ -16016,12 +16172,47 @@
       "_storeUrl": "https://apps.sametcc.me"
     },
     {
+      "id": "mintropolis",
+      "name": "Mintropolis",
+      "subtitle": "Digital Collectibles & Cultural Discovery",
+      "description": "A public-beta cultural discovery platform for digital collections, city Embassies and creator communities.",
+      "longDescription": "Explore digital culture through a shared map of city Embassies, discover collection drops and collect free Passport stamps. Mintropolis is a public beta; current supported features and roadmap are available on the official site.",
+      "icon": "https://apps.ahmet.sh/icons/mintropolis.png",
+      "iconEmoji": "🌐",
+      "category": [
+        "web",
+        "entertainment",
+        "graphics-design"
+      ],
+      "platform": "Web",
+      "price": "Free to browse",
+      "github": "https://github.com/abutun/appetit",
+      "homepage": "https://mintropolis.io/",
+      "language": "Web",
+      "features": [
+        "Explore city Embassies",
+        "Discover creator communities and collections",
+        "Passport stamps",
+        "Official collection drops"
+      ],
+      "screenshots": [],
+      "sourceAvailable": false,
+      "developer": "Cosmic Meta Digital",
+      "_source": "abutun/appetit",
+      "_owner": "abutun",
+      "_developer": "Cosmic Meta Digital",
+      "_store": "Cosmic Meta Digital",
+      "_storeUrl": "https://apps.ahmet.sh",
+      "stars": 1,
+      "forks": 0
+    },
+    {
       "id": "moodjot",
       "name": "MoodJot",
       "subtitle": "Mood Tracker Journal",
       "description": "A beautiful mood tracking and journaling app that helps you build self-awareness through daily mood logging and insightful analytics.",
       "longDescription": "MoodJot is a premium mood tracking and journaling app designed to help you understand your emotional patterns. Log your daily moods with a simple, delightful interface, add journal entries, and discover insights about your emotional well-being over time. Available on both iOS and Android.",
-      "icon": "https://buhane.ams3.cdn.digitaloceanspaces.com/vynix/icons/moodjot-512.png",
+      "icon": "https://apps.ahmet.sh/icons/moodjot.png",
       "category": [
         "ios",
         "android",
@@ -16029,7 +16220,7 @@
         "lifestyle"
       ],
       "platform": "iOS & Android",
-      "price": "Free",
+      "price": "Free download",
       "github": "https://github.com/abutun/appetit",
       "homepage": "https://moodjot.app",
       "language": "Kotlin",
@@ -16041,12 +16232,13 @@
         "Beautiful, premium design"
       ],
       "screenshots": [],
+      "sourceAvailable": false,
+      "developer": "Buhane Information Technologies",
       "_source": "abutun/appetit",
       "_owner": "abutun",
       "_developer": "Cosmic Meta Digital",
       "_store": "Cosmic Meta Digital",
       "_storeUrl": "https://apps.ahmet.sh",
-      "developer": "Cosmic Meta Digital",
       "stars": 1,
       "forks": 0
     },
@@ -17062,8 +17254,8 @@
       "github": "https://github.com/f/prompts.chat",
       "homepage": "https://prompts.chat",
       "language": "TypeScript",
-      "stars": 181835,
-      "forks": 22976,
+      "stars": 181852,
+      "forks": 22978,
       "requirements": "Any modern browser",
       "features": [
         "151K+ GitHub stars",
@@ -17106,8 +17298,8 @@
       "homepage": "https://prompts.chat/book",
       "buyUrl": "https://donate.stripe.com/aFa8wO4NF2S96jDfn4dMI09",
       "language": "TypeScript",
-      "stars": 181835,
-      "forks": 22976,
+      "stars": 181852,
+      "forks": 22978,
       "requirements": "Any modern browser",
       "features": [
         "25 interactive chapters",
@@ -17744,6 +17936,41 @@
       "forks": 43
     },
     {
+      "id": "rulr",
+      "name": "RULR",
+      "subtitle": "Competitive World Map Game",
+      "description": "Explore a fictional world map, follow country-throne challenges and compare game activity on leaderboards.",
+      "longDescription": "RULR is a browser-based competitive game with fictional country thrones, public activity and leaderboards. Explore country pages and follow changes of reign. A game throne does not create real-world property or government rights; information on participation is on the official site.",
+      "icon": "https://apps.ahmet.sh/icons/rulr.png",
+      "iconEmoji": "🌍",
+      "category": [
+        "web",
+        "games",
+        "entertainment"
+      ],
+      "platform": "Web",
+      "price": "Free to browse",
+      "github": "https://github.com/abutun/appetit",
+      "homepage": "https://rulr.lol/",
+      "language": "Web",
+      "features": [
+        "Interactive fictional world map",
+        "Country pages and game status",
+        "Public activity",
+        "Leaderboards"
+      ],
+      "screenshots": [],
+      "sourceAvailable": false,
+      "developer": "Cosmic Meta Digital",
+      "_source": "abutun/appetit",
+      "_owner": "abutun",
+      "_developer": "Cosmic Meta Digital",
+      "_store": "Cosmic Meta Digital",
+      "_storeUrl": "https://apps.ahmet.sh",
+      "stars": 1,
+      "forks": 0
+    },
+    {
       "id": "runhq",
       "name": "RunHQ",
       "subtitle": "Run every project's commands from one window",
@@ -18103,6 +18330,43 @@
       "_store": "Appétit",
       "_storeUrl": "https://apps.fka.dev",
       "developer": "Fatih Kadir Akin"
+    },
+    {
+      "id": "shotidy",
+      "name": "Shotidy",
+      "subtitle": "Photo & Screenshot Cleaner",
+      "description": "Find duplicate and visually similar photos or screenshots on your device, review them and choose what to keep.",
+      "longDescription": "Shotidy is a privacy-conscious mobile photo cleaner. It helps identify duplicates and close matches on-device, compare images side by side, protect favorites and confirm deletions yourself.",
+      "icon": "https://apps.ahmet.sh/icons/shotidy.png",
+      "iconEmoji": "🖼️",
+      "category": [
+        "ios",
+        "android",
+        "photo-video",
+        "utilities",
+        "productivity"
+      ],
+      "platform": "iOS & Android",
+      "price": "Free download",
+      "github": "https://github.com/abutun/appetit",
+      "homepage": "https://buhane.com.tr/shotidy/",
+      "language": "Dart / Flutter",
+      "features": [
+        "On-device duplicate and similar-photo detection",
+        "Side-by-side image comparison",
+        "Protected favorites",
+        "User-controlled deletion confirmation"
+      ],
+      "screenshots": [],
+      "sourceAvailable": false,
+      "developer": "Buhane Information Technologies",
+      "_source": "abutun/appetit",
+      "_owner": "abutun",
+      "_developer": "Cosmic Meta Digital",
+      "_store": "Cosmic Meta Digital",
+      "_storeUrl": "https://apps.ahmet.sh",
+      "stars": 1,
+      "forks": 0
     },
     {
       "id": "simple-todo",
@@ -18531,7 +18795,7 @@
       "subtitle": "Tunnel Runner Game",
       "description": "A thrilling tunnel runner game where you swipe to dodge, slip through obstacles, and race through endless tunnels at breakneck speed.",
       "longDescription": "Swipe Slip is an adrenaline-pumping tunnel runner game. Swipe to navigate through increasingly challenging tunnels, dodge obstacles, and push your reflexes to the limit. With smooth controls and fast-paced action, every run is a new challenge. Available on iOS and Android.",
-      "icon": "https://buhane.ams3.cdn.digitaloceanspaces.com/vynix/icons/swipeslip-512.png",
+      "icon": "https://apps.ahmet.sh/icons/swipe-slip.png",
       "category": [
         "ios",
         "android",
@@ -18551,12 +18815,13 @@
         "Smooth performance and visuals"
       ],
       "screenshots": [],
+      "sourceAvailable": false,
+      "developer": "Cosmic Meta Digital",
       "_source": "abutun/appetit",
       "_owner": "abutun",
       "_developer": "Cosmic Meta Digital",
       "_store": "Cosmic Meta Digital",
       "_storeUrl": "https://apps.ahmet.sh",
-      "developer": "Cosmic Meta Digital",
       "stars": 1,
       "forks": 0
     },
@@ -18720,8 +18985,8 @@
       "github": "https://github.com/f/textream",
       "homepage": "https://textream.fka.dev",
       "language": "Swift",
-      "stars": 4620,
-      "forks": 346,
+      "stars": 4621,
+      "forks": 347,
       "brew": "brew install f/textream/textream",
       "downloadUrl": "https://github.com/f/textream/releases/latest",
       "requirements": "macOS 15 Sequoia or later",
@@ -18743,6 +19008,42 @@
       "_store": "Appétit",
       "_storeUrl": "https://apps.fka.dev",
       "developer": "Fatih Kadir Akin"
+    },
+    {
+      "id": "the-kryovant",
+      "name": "The Kryovant",
+      "subtitle": "3D Space Action Roguelite",
+      "description": "Explore a sci-fi frontier, fight through space encounters, extract and refine resources, and upgrade your ship.",
+      "longDescription": "The Kryovant is a Unity-based 3D mobile space action roguelite with active flight, space combat, resource gathering and mission-based ship progression. Discover a science-fiction universe and improve your ship through exploration.",
+      "icon": "https://apps.ahmet.sh/icons/kryovant.png",
+      "iconEmoji": "🚀",
+      "category": [
+        "ios",
+        "android",
+        "games",
+        "entertainment"
+      ],
+      "platform": "iOS & Android",
+      "price": "Free download",
+      "github": "https://github.com/abutun/appetit",
+      "homepage": "https://thekryovant.com/",
+      "language": "C# / Unity",
+      "features": [
+        "3D space flight and combat",
+        "Exploration and resource gathering",
+        "Ship progression and upgrades",
+        "Mission-based gameplay"
+      ],
+      "screenshots": [],
+      "sourceAvailable": false,
+      "developer": "Cosmic Meta Digital",
+      "_source": "abutun/appetit",
+      "_owner": "abutun",
+      "_developer": "Cosmic Meta Digital",
+      "_store": "Cosmic Meta Digital",
+      "_storeUrl": "https://apps.ahmet.sh",
+      "stars": 1,
+      "forks": 0
     },
     {
       "id": "trace",
@@ -18830,7 +19131,7 @@
       "subtitle": "URL Shortener with Analytics",
       "description": "A fast, developer-friendly URL shortener with QR code generation, click tracking analytics, and a public API.",
       "longDescription": "u2m.io is a sleek URL shortening platform that turns long URLs into short, shareable links. Features include QR code generation for every shortened URL, click tracking and analytics dashboard, a public API with documentation for programmatic access, and bulk URL management. Built for developers and marketers who need reliable link shortening with insights.",
-      "icon": "https://buhane.ams3.cdn.digitaloceanspaces.com/vynix/icons/u2m-512x512.png",
+      "icon": "https://apps.ahmet.sh/icons/u2m.png",
       "iconEmoji": "🔗",
       "category": [
         "web",
@@ -18851,12 +19152,13 @@
         "Developer-friendly with programmatic access"
       ],
       "screenshots": [],
+      "sourceAvailable": false,
+      "developer": "Buhane Information Technologies",
       "_source": "abutun/appetit",
       "_owner": "abutun",
       "_developer": "Cosmic Meta Digital",
       "_store": "Cosmic Meta Digital",
       "_storeUrl": "https://apps.ahmet.sh",
-      "developer": "Cosmic Meta Digital",
       "stars": 1,
       "forks": 0
     },
@@ -19171,7 +19473,7 @@
       "subtitle": "AI Studio",
       "description": "Vynix AI Studio — a powerful mobile AI creation platform for generating and transforming content with cutting-edge AI models.",
       "longDescription": "Vynix AI Studio puts the power of AI in your pocket. Create stunning images, transform photos, generate text, and explore AI capabilities — all from your mobile device. Available on both iOS and Android with a beautiful, intuitive interface designed for creators.",
-      "icon": "https://buhane.ams3.cdn.digitaloceanspaces.com/vynix/icons/vynix-512.png",
+      "icon": "https://apps.ahmet.sh/icons/vynix.png",
       "category": [
         "ios",
         "android",
@@ -19180,7 +19482,7 @@
         "productivity"
       ],
       "platform": "iOS & Android",
-      "price": "Free",
+      "price": "Free download",
       "github": "https://github.com/abutun/appetit",
       "homepage": "https://vynix.app",
       "language": "Kotlin",
@@ -19192,12 +19494,13 @@
         "Multiple AI model support"
       ],
       "screenshots": [],
+      "sourceAvailable": false,
+      "developer": "Buhane Information Technologies",
       "_source": "abutun/appetit",
       "_owner": "abutun",
       "_developer": "Cosmic Meta Digital",
       "_store": "Cosmic Meta Digital",
       "_storeUrl": "https://apps.ahmet.sh",
-      "developer": "Cosmic Meta Digital",
       "stars": 1,
       "forks": 0
     },
@@ -19398,7 +19701,7 @@
       "subtitle": "AI-Powered Global Intelligence Dashboard",
       "description": "A real-time global intelligence dashboard aggregating news, geopolitical events, and infrastructure monitoring across 170+ curated feeds.",
       "longDescription": "World Monitor is an AI-powered situational awareness platform that aggregates 170+ curated feeds across 15 categories. Features include 45+ toggleable data layers (conflicts, military bases, ports, undersea cables, cyber threats), AI-synthesized briefings with local LLM support, dual map engines (3D globe and WebGL flat map), Country Instability Index scoring, 21-language localization, and 70+ live video streams. Available as a native desktop app via Tauri and as a PWA.",
-      "icon": null,
+      "icon": "https://apps.ahmet.sh/icons/worldmonitor.png",
       "iconEmoji": "🌍",
       "category": [
         "web",
@@ -19409,7 +19712,7 @@
       "platform": "Web / macOS / Windows / Linux",
       "price": "Free",
       "github": "https://github.com/abutun/worldmonitor",
-      "homepage": "https://monitor.cosmicmeta.ai",
+      "homepage": "https://monitor.thecosmicmeta.com/",
       "language": "TypeScript",
       "features": [
         "170+ curated intelligence feeds across 15 categories",
@@ -19428,8 +19731,7 @@
       "_storeUrl": "https://apps.ahmet.sh",
       "developer": "Cosmic Meta Digital",
       "stars": 1,
-      "forks": 0,
-      "_generatedIcon": "https://raw.githubusercontent.com/f/wvw.dev/master/assets/icons/worldmonitor.jpg"
+      "forks": 0
     },
     {
       "id": "wow-signal",
