@@ -254,7 +254,7 @@
         "Satirical task pool with realistic adult responsibilities",
         "Task completion counter and score tracking",
         "Share progress via social media",
-        "Bilingual (EN/FR)",
+        "Available in English and French",
         "PWA with offline support"
       ],
       "_source": "presquecool/apps",
@@ -837,7 +837,7 @@
         "Export as receipt, square 1080 x 1080 or story 1080 x 1920 PNG",
         "Share a read-only link without an account",
         "Keyboard shortcuts and reduced motion support",
-        "Bilingual (EN/FR)",
+        "Available in English, French, and German",
         "PWA with offline support"
       ],
       "_source": "presquecool/apps",
@@ -970,7 +970,7 @@
         "Pause the scene or hide the controls",
         "Share your aquarium by link and keep your own settings",
         "High contrast, reduced motion and keyboard controls",
-        "Available in English and French",
+        "Available in English, French, and German",
         "Installable and available offline after the first visit"
       ],
       "_source": "presquecool/apps",
@@ -1045,7 +1045,8 @@
         "Part locks and randomization",
         "Expressions and idle animations",
         "PNG, GIF, and sprite-sheet exports",
-        "Shareable robot links"
+        "Shareable robot links",
+        "Available in English, French, and German"
       ],
       "_source": "presquecool/apps",
       "_owner": "presquecool",
@@ -1335,6 +1336,7 @@
       "features": [
         "Play five games, each with three lives",
         "Get film titles in English or French",
+        "Available in English and French",
         "Share your score without revealing the films",
         "Resume a game and check your stats on the same device",
         "Play without signing up"
@@ -1702,7 +1704,7 @@
         "PNG export (512/720/1024px)",
         "URL-based sharing",
         "Keyboard shortcuts",
-        "Bilingual (EN/FR)",
+        "Available in English and French",
         "PWA with offline support"
       ],
       "_source": "presquecool/apps",
@@ -2044,7 +2046,7 @@
         "Intelligent autocomplete",
         "Filterable roll history",
         "Dice presets for quick access",
-        "Bilingual (EN/FR)",
+        "Available in English and French",
         "PWA with offline support"
       ],
       "_source": "presquecool/apps",
@@ -15180,7 +15182,7 @@
         "Square, rounded and circular frames",
         "Shareable links that reopen the same robot",
         "SVG export and PNGs from 256 to 2,048 pixels",
-        "Available in English and French",
+        "Available in English, French, and German",
         "Works offline after the first visit"
       ],
       "_source": "presquecool/apps",
@@ -15434,8 +15436,8 @@
       "id": "kao-z",
       "name": "Kao-Z",
       "subtitle": "Japanese-inspired avatar generator",
-      "description": "Japanese-inspired avatar generator with 3,598 SVG elements across 12 categories. 5-channel color system, URL sharing, PNG/SVG export.",
-      "longDescription": "Kao-Z is a Japanese-inspired avatar generator with 3,598 hand-crafted SVG elements across 12 categories. Customize faces, hair, eyes, accessories, and more with a 5-channel color system. Share via compact binary URL encoding, or export as PNG or SVG.",
+      "description": "Pick a face, move the eyes and recolor an illustrated avatar. Share an editable link or download a PNG.",
+      "longDescription": "Choose the face, hair, eyes and accessories, then adjust their position and colors. Save the avatar on your device, share a link someone else can edit or download the finished portrait as a PNG.",
       "icon": "https://presque.cool/kao-z/icons/icon-512.png",
       "category": [
         "web",
@@ -15456,9 +15458,9 @@
         "5-channel color system with 36 presets",
         "Position controls: X/Y offset, zoom, closeup mode",
         "9 avatar save slots with local persistence",
-        "Export as PNG (multiple sizes) or SVG",
+        "Download a PNG in a choice of sizes",
         "URL sharing for avatar states",
-        "Bilingual (EN/FR)",
+        "Available in English, French, and German",
         "PWA with offline support"
       ],
       "_source": "presquecool/apps",
@@ -15483,7 +15485,7 @@
       "platform": "Web",
       "requirements": "Any modern browser",
       "price": "Free",
-      "github": "https://github.com/presquecool/k60",
+      "github": "https://github.com/presquecool/keyb60",
       "homepage": "https://presque.cool/keyb60/",
       "screenshots": [
         "https://raw.githubusercontent.com/presquecool/apps/main/docs/screenshots/keyb60/typing-test.jpg",
@@ -15498,7 +15500,7 @@
         "Multiple keyboard color schemes (Carbon, Frost, Military, Cherry)",
         "Mechanical keypress sounds with volume control",
         "Share results via native share or clipboard",
-        "Bilingual (EN/FR)",
+        "Available in English and French",
         "The app works offline. The radio needs an internet connection."
       ],
       "_source": "presquecool/apps",
@@ -15537,7 +15539,7 @@
         "Pause the pond or hide the controls",
         "Share the starting arrangement and pond settings by link",
         "High contrast, reduced motion and keyboard controls",
-        "Available in English and French",
+        "Available in English, French, and German",
         "Installable and available offline after the first visit"
       ],
       "_source": "presquecool/apps",
@@ -15968,7 +15970,8 @@
         "Separate notebooks for faces and specimens",
         "Generated ballpoint strokes and ruled paper",
         "Redraw one doodle or the whole page",
-        "PNG export and shareable page links"
+        "PNG export and shareable page links",
+        "Available in English and French"
       ],
       "_source": "presquecool/apps",
       "_owner": "presquecool",
@@ -16455,7 +16458,8 @@
         "Volume percentage, mute and keyboard controls",
         "Favorites, last station and volume saved on this device",
         "Direct playback without visualizations if the audio relay is unavailable",
-        "Installable with an English interface"
+        "Installable",
+        "Available in English"
       ],
       "_source": "presquecool/apps",
       "_owner": "presquecool",
@@ -16532,7 +16536,7 @@
         "Picture of a month to save or share, without your texts",
         "JSON backup that never overwrites a memory",
         "Light and dark themes",
-        "English, French and German",
+        "Available in English, French and German",
         "Works offline after the first visit"
       ],
       "_source": "presquecool/apps",
@@ -17254,8 +17258,8 @@
       "github": "https://github.com/f/prompts.chat",
       "homepage": "https://prompts.chat",
       "language": "TypeScript",
-      "stars": 181852,
-      "forks": 22978,
+      "stars": 181855,
+      "forks": 22977,
       "requirements": "Any modern browser",
       "features": [
         "151K+ GitHub stars",
@@ -17298,8 +17302,8 @@
       "homepage": "https://prompts.chat/book",
       "buyUrl": "https://donate.stripe.com/aFa8wO4NF2S96jDfn4dMI09",
       "language": "TypeScript",
-      "stars": 181852,
-      "forks": 22978,
+      "stars": 181855,
+      "forks": 22977,
       "requirements": "Any modern browser",
       "features": [
         "25 interactive chapters",
@@ -17439,7 +17443,7 @@
         "Use pattern guides to tell colours apart",
         "Save a painting as a PNG, framed or on its own, or as a phone wallpaper",
         "Play offline after the first visit",
-        "Available in English and French"
+        "Available in English, French, and German"
       ],
       "_source": "presquecool/apps",
       "_owner": "presquecool",
@@ -17879,7 +17883,7 @@
         "Steer with a keyboard, touch buttons or swipes",
         "Choose a paint colour and turn on the optional internet radio",
         "High contrast and reduced motion settings",
-        "Available in English and French",
+        "Available in English, French, and German",
         "Play offline once the game is cached. Radio requires a connection."
       ],
       "_source": "presquecool/apps",
@@ -18289,6 +18293,35 @@
       "forks": 1
     },
     {
+      "id": "shape-of-hour",
+      "name": "The Shape of the Hour",
+      "subtitle": "A painting of the weather in each city",
+      "description": "Choose a city and turn its weather into a gouache painting. A double line crosses the picture from left to right as local time passes.",
+      "icon": "https://presque.cool/shape-of-hour/icons/icon-512.png",
+      "category": [
+        "web",
+        "graphics-design"
+      ],
+      "platform": "Web",
+      "requirements": "Any modern browser",
+      "price": "Free",
+      "github": "https://github.com/presquecool/shape-of-hour",
+      "homepage": "https://presque.cool/shape-of-hour/",
+      "language": "TypeScript",
+      "features": [
+        "Compare the weather and local time across cities",
+        "Share a link that reopens the same painting",
+        "Download a PNG or print a poster or double-sided postcard",
+        "Available in English and French"
+      ],
+      "_source": "presquecool/apps",
+      "_owner": "presquecool",
+      "_developer": "Tristan Hubert",
+      "_store": "presque.cool",
+      "_storeUrl": "",
+      "developer": "Tristan Hubert"
+    },
+    {
       "id": "shelf",
       "name": "Shelf",
       "subtitle": "Multiple Floating Docks for macOS",
@@ -18425,7 +18458,7 @@
       "platform": "Web",
       "requirements": "Any modern browser",
       "price": "Free",
-      "github": "https://github.com/presquecool/slide-n-sorcery",
+      "github": "https://github.com/presquecool/slide-sorcery",
       "homepage": "https://presque.cool/slide-sorcery/",
       "screenshots": [
         "https://raw.githubusercontent.com/presquecool/apps/main/docs/screenshots/slide-sorcery/dungeon-board.jpg"
@@ -18697,7 +18730,7 @@
       ],
       "language": "TypeScript",
       "features": [
-        "35 events covering movies, series, games and fan celebrations",
+        "Events covering films, games and fan celebrations",
         "Animated Yavin radar with an orbital progress indicator",
         "Previous and next event controls",
         "A shareable link for each event in each language",
@@ -18754,7 +18787,7 @@
       "id": "sunlap",
       "name": "Sunlap",
       "subtitle": "One lap around the Sun, every year",
-      "description": "Drag Earth to your birthday or watch the planets move through a whole year in 30 seconds. The Moon changes phase along the way.",
+      "description": "Drag Earth around the Sun to see the planets and the Moon on any date. Add your own markers to the solar, lunar and civil calendars.",
       "longDescription": "The December solstice sits at the top of the dial. January 1 is a few ticks farther along. Jump to the solstice and see how much of the year is left. Switch on the lunar calendar to find a full moon, then add a date of your own. For a quieter view, hide the controls and leave the planets running on local time.",
       "icon": "https://presque.cool/sunlap/icons/icon-512.png",
       "category": [
@@ -18779,7 +18812,7 @@
         "Independent solar, lunar and civil layers",
         "Personal dates stored on your device, with optional yearly repeats",
         "Keyboard controls, high contrast and reduced motion",
-        "English and French",
+        "Available in English, French, and German",
         "Works offline after the first visit"
       ],
       "_source": "presquecool/apps",
@@ -18985,7 +19018,7 @@
       "github": "https://github.com/f/textream",
       "homepage": "https://textream.fka.dev",
       "language": "Swift",
-      "stars": 4621,
+      "stars": 4622,
       "forks": 347,
       "brew": "brew install f/textream/textream",
       "downloadUrl": "https://github.com/f/textream/releases/latest",
@@ -19071,7 +19104,7 @@
         "Save up to 24 portraits on your device and share editable links",
         "Download an SVG or a square PNG at 540, 1080 or 2160 pixels",
         "Animate the face or the light in a 48-frame GIF",
-        "Available in English and French",
+        "Available in English, French, and German",
         "Works offline once the portrait model is cached"
       ],
       "_source": "presquecool/apps",
@@ -19376,7 +19409,7 @@
         "Share a link that includes the planet seed",
         "Warden/Player view distinction in shared links",
         "Per-field re-rolls without full regeneration",
-        "Bilingual (EN/FR)",
+        "Available in English and French",
         "PWA with offline support"
       ],
       "_source": "presquecool/apps",
@@ -19761,7 +19794,7 @@
         "Lock individual settings across prints",
         "Share a link to the exact composition",
         "Export a 2160 × 2160 PNG or a 720 × 720 animated GIF with a 12-second loop",
-        "Available in English and French",
+        "Available in English, French, and German",
         "Installable and available offline after the first visit"
       ],
       "_source": "presquecool/apps",
