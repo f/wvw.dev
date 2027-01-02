@@ -712,7 +712,7 @@
       "_storeUrl": "",
       "developer": "Mustafa Ergisi",
       "stars": 4139,
-      "forks": 667,
+      "forks": 666,
       "_generatedIcon": "https://raw.githubusercontent.com/f/wvw.dev/master/assets/icons/awesome-openclaw-agents.jpg"
     },
     {
@@ -1774,7 +1774,7 @@
       "_storeUrl": "",
       "developer": "Mustafa Ergisi",
       "stars": 4139,
-      "forks": 667,
+      "forks": 666,
       "_generatedIcon": "https://raw.githubusercontent.com/f/wvw.dev/master/assets/icons/crewclaw.jpg"
     },
     {
@@ -17258,8 +17258,8 @@
       "github": "https://github.com/f/prompts.chat",
       "homepage": "https://prompts.chat",
       "language": "TypeScript",
-      "stars": 181923,
-      "forks": 22988,
+      "stars": 181935,
+      "forks": 22990,
       "requirements": "Any modern browser",
       "features": [
         "151K+ GitHub stars",
@@ -17302,8 +17302,8 @@
       "homepage": "https://prompts.chat/book",
       "buyUrl": "https://donate.stripe.com/aFa8wO4NF2S96jDfn4dMI09",
       "language": "TypeScript",
-      "stars": 181923,
-      "forks": 22988,
+      "stars": 181935,
+      "forks": 22990,
       "requirements": "Any modern browser",
       "features": [
         "25 interactive chapters",
@@ -19018,7 +19018,7 @@
       "github": "https://github.com/f/textream",
       "homepage": "https://textream.fka.dev",
       "language": "Swift",
-      "stars": 4625,
+      "stars": 4627,
       "forks": 350,
       "brew": "brew install f/textream/textream",
       "downloadUrl": "https://github.com/f/textream/releases/latest",
